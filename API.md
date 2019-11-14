@@ -15,6 +15,22 @@ Base URL of the Api is http://localhost:3000/api/internal
 
 **Response**: ...  
 
+## 1.2 Read tweets    
+
+**Status**: Not specified / Prototype implemented  
+
+**Request**: ...  
+
+**Response**: ...  
+
+## 1.3 Delete tweets    
+
+**Status**: Not specified / Prototype implemented  
+
+**Request**: ...  
+
+**Response**: ...  
+
 ---
 # 2 DWD Data
 ## 2.1 WFS for areas of extreme weather events
