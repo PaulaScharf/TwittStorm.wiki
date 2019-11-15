@@ -25,7 +25,7 @@ POST /add
 HTTP 1.1 200 OK
 {  
     error: 0,  
-    msg: "item mit der ID " + <id of item> + " angelegt."  
+    msg: "item with the ID " + <id of item> + " is saved."  
 }  
 ```   
 *On Error*:  
@@ -66,9 +66,19 @@ show error page
 
 **Status**: Not specified / Prototype implemented  
 
-**Request**: ...  
+**Request**: 
+```
+DELETE /delete
+{
+   _id: <id of item>
+}
+```
 
-**Response**: ...  
+**Response**: 
+*On Success*:  
+```
+HTTP 1.1 200 OK
+```
 
 ---
 # 2 Twitter
