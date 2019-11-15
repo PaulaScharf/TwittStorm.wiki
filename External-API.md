@@ -4,6 +4,11 @@ FORMAT: 1A
 
 TwittStorm API is an API to interact with our TwittStorm server.
 
+
+## Base URL  
+
+Base URL of the Api is http://localhost:3000/api/v1
+
 ## get map [/mapbox/{timestamp}]
 
 - Request
