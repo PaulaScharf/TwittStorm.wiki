@@ -22,6 +22,7 @@ POST /add
 **Response**:   
 *On success*:  
 ```
+HTTP 1.1 200 OK
 {  
     error: 0,  
     msg: "item mit der ID " + <id of item> + " angelegt."  
@@ -45,6 +46,7 @@ POST /
 ```   
 
 **Response**: 
+*On Success*:  
 ```
 HTTP 1.1 200 OK
 {
@@ -56,7 +58,9 @@ HTTP 1.1 200 OK
         <item n>
    }
 }
-```
+```  
+*On Error*:  
+show error page
 
 ## 1.3 Delete items
 
