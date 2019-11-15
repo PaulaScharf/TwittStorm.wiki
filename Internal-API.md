@@ -61,7 +61,14 @@ HTTP 1.1 200 OK
 ```  
 *On Error*:  
 show error page
-
+  
+**Example Request**: 
+```  
+POST /
+{
+   type: "Tweet"
+}
+``` 
 ## 1.3 Delete items
 
 **Status**: Not specified / Prototype implemented  
@@ -116,5 +123,14 @@ HTTP 1.1 200 OK
 ```   
 *On Error*:  
 
-show Error page
+show Error page  
+
+**Example Request**: 
+ ```  
+POST twitter/search
+{
+   q: "jesus",
+   ...
+}
+``` 
 
