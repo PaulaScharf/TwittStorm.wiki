@@ -39,7 +39,7 @@ show Error page
 
 **Request**: 
 ```  
-POST /
+POST /get
 {
    <attributes of the item>
 }
