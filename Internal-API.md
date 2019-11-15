@@ -13,7 +13,7 @@ Base URL of the Api is http://localhost:3000/api/internal
 
 **Request**: 
 ```  
-POST /add
+POST db/add
 {
    <attributes of the item>
 }
@@ -39,7 +39,7 @@ show Error page
 
 **Request**: 
 ```  
-POST /get
+POST db/get
 {
    <attributes of the item>
 }
@@ -64,7 +64,7 @@ show error page
   
 **Example Request**: 
 ```  
-POST /
+POST db/get
 {
    type: "Tweet"
 }
@@ -75,7 +75,7 @@ POST /
 
 **Request**: 
 ```
-DELETE /delete
+DELETE db/delete
 {
    _id: <id of item>
 }
