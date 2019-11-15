@@ -15,7 +15,7 @@ Base URL of the Api is http://localhost:3000/api/internal
 ```  
 POST /add
 {
-<attributes of the item>
+   <attributes of the item>
 }
 ```  
 
@@ -24,9 +24,13 @@ POST /add
 ```
 {  
     error: 0,  
-    msg: "item mit der ID " + result.insertedId + " angelegt."  
+    msg: "item mit der ID " + <id of item> + " angelegt."  
 }  
 ```   
+*On Error*:  
+```
+Error page
+```
 
 ## 1.2 Read items
 
