@@ -8,7 +8,11 @@ TwittStorm API is an API to interact with our TwittStorm server.
 
 Resources related to getting data.
 
-## get map [/mapbox]
+## get map [/mapbox/{timestamp}]
+
++ Parameters
+
++ timestamp (type) - exact time for which data should be displayed
 
 ### our main UI page [GET]
 
