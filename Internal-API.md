@@ -133,4 +133,34 @@ POST twitter/search
    ...
 }
 ``` 
+---
 
+# 2 Animation
+
+## 2.1 Get previous
+
+**Status**: Not specified / Prototype implemented  
+
+**Request**: 
+```  
+POST animation/get
+{
+   <attribute for query>:<value>,
+   ...
+}
+```  
+
+**Response**:   
+*On success*:  
+```
+HTTP 1.1 200 OK
+...
+```   
+*On Error*:  
+
+show Error page  
+
+**Example Request**: 
+ ```  
+...
+``` 
