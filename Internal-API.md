@@ -11,9 +11,15 @@ Base URL of the Api is http://localhost:3000/api/internal
 
 **Status**: Not specified / Prototype implemented  
 
-**Request**: POST /add
+**Request**: 
+```  
+POST /add
+{
+<attributes of the item>
+}
+```  
 
-**Response**: 
+**Response**:   
 *On success*:  
 ```
 {  
