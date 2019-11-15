@@ -11,9 +11,16 @@ Base URL of the Api is http://localhost:3000/api/internal
 
 **Status**: Not specified / Prototype implemented  
 
-**Request**: ...  
+**Request**: POST /add
 
-**Response**: ...  
+**Response**: 
+*On success*:  
+'''
+{
+    error: 0,
+    msg: "item mit der ID " + result.insertedId + " angelegt."
+}
+'''
 
 ## 1.2 Read items
 
