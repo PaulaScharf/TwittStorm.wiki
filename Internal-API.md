@@ -15,12 +15,12 @@ Base URL of the Api is http://localhost:3000/api/internal
 
 **Response**: 
 *On success*:  
-'''
-{
-    error: 0,
-    msg: "item mit der ID " + result.insertedId + " angelegt."
-}
-'''
+```
+{  
+    error: 0,  
+    msg: "item mit der ID " + result.insertedId + " angelegt."  
+}  
+```   
 
 ## 1.2 Read items
 
