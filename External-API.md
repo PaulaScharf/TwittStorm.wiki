@@ -13,6 +13,7 @@ GET /external/v1/mapbox/{timestamp}
 {
      aoi: { [40,50],
             [50,60]
+          }
 }
 ```
 
@@ -21,7 +22,8 @@ GET /external/v1/mapbox/{timestamp}
 
 - Response 200 (application/json)
 
-```HTTP 200 {
+```
+HTTP 200 {
 		"weatherPolygons": 
 			[
 				{ 
@@ -41,4 +43,5 @@ GET /external/v1/mapbox/{timestamp}
 				"_id": "5gfv...",
 				"timestamp": ...,
 			}
-	  }```
+	  }
+```
