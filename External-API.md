@@ -12,7 +12,7 @@ Resources related to getting data.
 
 + Parameters
 
-+ timestamp (type) - exact time for which data should be displayed
+++ timestamp (type) - exact time for which data should be displayed
 
 ### our main UI page [GET]
 
