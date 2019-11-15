@@ -28,17 +28,35 @@ POST /add
 }  
 ```   
 *On Error*:  
-```
-Error page
-```
 
-## 1.2 Read items
+show Error page
+
+
+## 1.2 Read all items (with a query)
 
 **Status**: Not specified / Prototype implemented  
 
-**Request**: ...  
+**Request**: 
+```  
+POST /
+{
+   <attributes of the item>
+}
+```   
 
-**Response**: ...  
+**Response**: 
+```
+HTTP 1.1 200 OK
+{
+   {
+       <item 1>
+   },
+   ...
+   {
+        <item n>
+   }
+}
+```
 
 ## 1.3 Delete items
 
