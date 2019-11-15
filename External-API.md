@@ -4,20 +4,23 @@ FORMAT: 1A
 
 TwittStorm API is an API to interact with our TwittStorm server.
 
-# Group Data
-
-Resources related to getting data.
-
 ## get map [/mapbox/{timestamp}]
+
+- Request
+`GET /external/v1/mapbox/{timestamp}
+
+{
+     aoi: { [40,50],
+            [50,60]
+}
+`
 
 + Parameters
     + timestamp (type) - exact time for which data should be displayed
 
-### our main UI page [GET]
-
 - Response 200 (application/json)
 
-	{
+`HTTP 200 {
 		"weatherPolygons": 
 			[
 				{ 
@@ -37,4 +40,4 @@ Resources related to getting data.
 				"_id": "5gfv...",
 				"timestamp": ...,
 			}
-	}
+	  }`
