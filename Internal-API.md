@@ -78,7 +78,43 @@ DELETE /delete
 *On Success*:  
 ```
 HTTP 1.1 200 OK
-```
+```  
+
+*On Error*:  
+show error page  
 
 ---
 # 2 Twitter
+
+## 2.1 Search API   
+
+**Status**: Not specified / Prototype implemented  
+
+**Request**: 
+```  
+POST twitter/search
+{
+   <attribute for query>:<value>,
+   ...
+}
+```  
+
+**Response**:   
+*On success*:  
+```
+HTTP 1.1 200 OK
+{  
+    "statuses": [
+        {
+            "created_at": "Tue Nov 05 13:20:47 +0000 2019",
+            "id": 1191706927539064835,
+            ...
+        },
+        ...
+    ]
+}  
+```   
+*On Error*:  
+
+show Error page
+
