@@ -5,25 +5,22 @@ FORMAT: 1A
 TwittStorm API is an API to interact with our TwittStorm server.
 
 
-## Base URL  
+### Base URL  
 
 Base URL of the Api is http://localhost:3000/api/v1
 
-## get map [/mapbox/{timestamp}]
+## Kartenanzeige [/map]
 
 - Request
 ```
-GET /external/v1/mapbox/{timestamp}
-
-{
-     aoi: { [40,50],
-            [50,60]
-          }
-}
+GET /api/v0/map/{timestamp}
 ```
 
 + Parameters
     + timestamp (type) - exact time for which data should be displayed
+    + aoi - area of interest
+    + wtype - type of weather to display
+    + base - type of basemap
 
 - Response 200 (application/json)
 
@@ -48,5 +45,24 @@ HTTP 200 {
 				"_id": "5gfv...",
 				"timestamp": ...,
 			}
+	  }
+```
+---
+
+## Animation der letzten Zeitschritte [/animation]
+
+- Request
+```
+GET /api/v0/animation/
+```
+
++ Parameters
+    + time - Start und Endzeitpunkt
+
+- Response 200 (application/json)
+
+```
+HTTP 200 {
+                ???
 	  }
 ```
