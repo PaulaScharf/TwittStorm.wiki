@@ -41,7 +41,8 @@ show Error page
 ```  
 POST db/get
 {
-   <attributes of the item>
+   <attribute for query>:<value>,
+   ...
 }
 ```   
 
