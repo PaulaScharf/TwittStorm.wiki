@@ -31,6 +31,10 @@ HTTP 1.1 200 OK
 *On Error*:  
 show error-page
 
+**Example Request**: 
+```  
+
+``` 
 
 ## 1.2 Read all items (with a query)
 
@@ -90,6 +94,10 @@ HTTP 1.1 200 OK
 *On Error*:  
 show error-page  
 
+**Example Request**: 
+```  
+
+``` 
 ---
 # 2 Twitter
 
