@@ -2,7 +2,7 @@
 Version 0.1
 
 ### Base URL
-Base URL of the Api is http://localhost:3000/api/internal
+Base URL of the API is http://localhost:3000/api/internal
 
 ---
 # 1 Database
@@ -29,7 +29,6 @@ HTTP 1.1 200 OK
 }  
 ```   
 *On Error*:  
-
 show Error page
 
 
@@ -123,7 +122,6 @@ HTTP 1.1 200 OK
 }  
 ```   
 *On Error*:  
-
 show Error page  
 
 **Example Request**: 
