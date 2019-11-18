@@ -140,3 +140,45 @@ POST twitter/search
    ...
 }
 ``` 
+---
+# 3 dwd rain radar
+
+## 3.1 GET raster polygons
+
+**Status**: Not specified / Prototype implemented  
+
+**Request**: 
+```  
+POST /raster/{image} ...
+{
+   <attribute for query>:<value>,
+   ...
+}
+```  
+
+**Response**:   
+*On success*:  
+```
+HTTP 1.1 200 OK
+{  
+    "statuses": [
+        {
+            "created_at": "Tue Nov 05 13:20:47 +0000 2019",
+            "id": 1191706927539064835,
+            ...
+        },
+        ...
+    ]
+}  
+```   
+*On error*:  
+show Error-page  
+
+**Example Request**: 
+ ```  
+POST twitter/search
+{
+   q: "jesus",
+   ...
+}
+``` 
