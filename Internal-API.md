@@ -33,7 +33,7 @@ show error-page
 
 **Example Request**: 
 ```  
-
+test
 ``` 
 
 ## 1.2 Read all items (with a query)
