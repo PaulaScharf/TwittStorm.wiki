@@ -28,7 +28,7 @@ HTTP 1.1 200 OK
     msg: "item with the ID " + <id of item> + " is saved."  
 }  
 ```   
-*On Error*:  
+*On error*:  
 show error-page
 
 **Example Request**: 
@@ -63,7 +63,7 @@ HTTP 1.1 200 OK
    }
 }
 ```  
-*On Error*:  
+*On error*:  
 show error-page
   
 **Example Request**: 
@@ -91,7 +91,7 @@ DELETE db/delete
 HTTP 1.1 200 OK
 ```  
 
-*On Error*:  
+*On error*:  
 show error-page  
 
 **Example Request**: 
@@ -129,7 +129,7 @@ HTTP 1.1 200 OK
     ]
 }  
 ```   
-*On Error*:  
+*On error*:  
 show Error-page  
 
 **Example Request**: 
