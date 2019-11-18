@@ -29,7 +29,7 @@ HTTP 1.1 200 OK
 }  
 ```   
 *On Error*:  
-show Error page
+show error-page
 
 
 ## 1.2 Read all items (with a query)
@@ -60,7 +60,7 @@ HTTP 1.1 200 OK
 }
 ```  
 *On Error*:  
-show error page
+show error-page
   
 **Example Request**: 
 ```  
@@ -88,7 +88,7 @@ HTTP 1.1 200 OK
 ```  
 
 *On Error*:  
-show error page  
+show error-page  
 
 ---
 # 2 Twitter
@@ -122,7 +122,7 @@ HTTP 1.1 200 OK
 }  
 ```   
 *On Error*:  
-show Error page  
+show Error-page  
 
 **Example Request**: 
  ```  
