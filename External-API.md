@@ -53,7 +53,7 @@ HTTP 200 {
 
 - Request
 ```
-GET /api/v0/animation/
+GET /api/v0/animation/{time}
 ```
 
 + Parameters
