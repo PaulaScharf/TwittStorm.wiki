@@ -1,5 +1,5 @@
 Welcome to the TwittStorm wiki!
 
 ### Contents
-- [[Documentaion for the external API|External API]]  
-- [[Documentaion for the internal API|Internal API]]
+- [[Documentation for the external API|External API]]  
+- [[Documentation for the internal API|Internal API]]
