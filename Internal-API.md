@@ -45,8 +45,8 @@ POST db/get
 }
 ```   
 
-**Response**: 
-*On Success*:  
+**Response**:   
+*On success*:  
 ```
 HTTP 1.1 200 OK
 {
@@ -81,8 +81,8 @@ DELETE db/delete
 }
 ```
 
-**Response**: 
-*On Success*:  
+**Response**:   
+*On success*:  
 ```
 HTTP 1.1 200 OK
 ```  
