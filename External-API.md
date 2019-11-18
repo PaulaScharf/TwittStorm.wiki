@@ -13,7 +13,7 @@ Base URL of the Api is http://localhost:3000/api/v1
 
 - Request
 ```
-GET /api/v0/map/{timestamp}
+GET /api/v0/map{?timestamp}
 ```
 
 + Parameters
