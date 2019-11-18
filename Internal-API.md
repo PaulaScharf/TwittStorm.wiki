@@ -141,7 +141,7 @@ POST twitter/search
 }
 ``` 
 ---
-# 3 dwd rain radar
+# 3 rain radar (DWD)
 
 ## 3.1 GET raster polygons
 
