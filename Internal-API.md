@@ -33,7 +33,7 @@ show error-page
 
 **Example Request**: 
 ```  
-test
+TODO
 ``` 
 
 ## 1.2 Read all items (with a query)
@@ -96,7 +96,7 @@ show error-page
 
 **Example Request**: 
 ```  
-
+TODO
 ``` 
 ---
 # 2 Twitter
