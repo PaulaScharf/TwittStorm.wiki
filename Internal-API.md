@@ -149,16 +149,17 @@ POST twitter/search
 
 **Request**: 
 ```  
-GET /raster/{rasterProduct}/{classification}
+GET /raster/{radarProduct}/{classification}
 ```  
 + Parameters
-    + rasterProduct (string) short radar product code
+    + radarProduct (string) short radar product code
         + see also documentation: https://www.dwd.de/DE/leistungen/radolan/produktuebersicht/radolan_produktuebersicht_pdf.pdf?__blob=publicationFile&v=7
-        + sf every 24 hours, sum
-        + rw every 60 minutes
-        + ry every 5 minutes
+        + 'sf' every 24 hours, sum
+        + 'rw' every 60 minutes
+        + 'ry' every 5 minutes
     + classification (string) classification method
-        + quantiles splits into quartiles: [min according to quantiles - 25%, 25%-median, median - 75%, 75% - max]
+        + no functionality yet
+        + planned: 'quartiles': [min according to quantiles - 25%, 25%-median, median - 75%, 75% - max]
 
 
 **Response**:   
