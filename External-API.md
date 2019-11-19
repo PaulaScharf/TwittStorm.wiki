@@ -7,7 +7,7 @@ TwittStorm API is an API to interact with our TwittStorm server.
 
 Base URL of the API is http://localhost:3000/api/v1
 
-## Kartenanzeige [/map]
+## Map [/map]
 
 - Request
 ```
@@ -47,7 +47,7 @@ HTTP 200 {
 ```
 ---
 
-## Animation der letzten Zeitschritte [/animation]
+## Animation of last timesteps [/animation]
 
 - Request
 ```
