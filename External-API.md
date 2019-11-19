@@ -64,3 +64,19 @@ HTTP 200 {
                 ???
 	  }
 ```
+---
+
+## Hilfe-Seite [/help]
+
+- Request
+```
+GET /api/v0/help
+```
+
+- Response 200 (application/json)
+
+```
+HTTP 200 {
+                ???
+	  }
+```
