@@ -153,10 +153,13 @@ GET /raster/{rasterProduct}/{classification}
 ```  
 + Parameters
     + rasterProduct (string) short radar product code
-        + sf 
-        + rw
-        + ry
-    + classification (string) classification method, for now: quantiles
+        + see also documentation: https://www.dwd.de/DE/leistungen/radolan/produktuebersicht/radolan_produktuebersicht_pdf.pdf?__blob=publicationFile&v=7
+        + sf every 24 hours, sum
+        + rw every 60 minutes
+        + ry every 5 minutes
+    + classification (string) classification method
+        + quantiles splits into quartiles: [min according to quantiles - 25%, 25%-median, median - 75%, 75% - max]
+
 
 **Response**:   
 *On success*:  
@@ -203,7 +206,4 @@ show Error-page
 **Example Request**: 
  ```  
 GET /raster/rw/quantiles
-{
- ...
-}
 ``` 
