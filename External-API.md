@@ -1,5 +1,3 @@
-FORMAT: 1A
-
 # TwittStorm API
 
 TwittStorm API is an API to interact with our TwittStorm server.
