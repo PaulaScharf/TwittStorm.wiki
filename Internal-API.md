@@ -152,14 +152,13 @@ POST twitter/search
 GET /raster/{radarProduct}/{classification}
 ```  
 + Parameters
-    + radarProduct (string) short radar product code
-        + see also documentation: https://www.dwd.de/DE/leistungen/radolan/produktuebersicht/radolan_produktuebersicht_pdf.pdf?__blob=publicationFile&v=7
-        + 'sf' every 24 hours, sum
-        + 'rw' every 60 minutes
-        + 'ry' every 5 minutes
+    + radarProduct (string) short radar product code; see documentation: https://www.dwd.de/DE/leistungen/radolan/produktuebersicht/radolan_produktuebersicht_pdf.pdf?__blob=publicationFile&v=7
+        + 'sf' sum of / every 24 hours
+        + 'rw' sum of / every 60 minutes
+        + 'ry' sum of / every 5 minutes
     + classification (string) classification method
-        + no functionality yet
-        + planned: 'quartiles': [min according to quantiles - 25%, 25%-median, median - 75%, 75% - max]
+        + 'quartiles': statistical [min - 25%, 25%-median, median - 75%, 75% - max]
+        + 'dwd': using dwd definition of classes: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906
 
 
 **Response**:   
