@@ -149,26 +149,52 @@ POST twitter/search
 
 **Request**: 
 ```  
-POST /raster/{image} ...
-{
-   <attribute for query>:<value>,
-   ...
-}
+GET /raster/{rasterProduct}/{classification}
 ```  
++ Parameters
+    + rasterProduct (string) short radar product code
+        + sf 
+        + rw
+        + ry
+    + classification (string) classification method, for now: quantiles
 
 **Response**:   
 *On success*:  
 ```
 HTTP 1.1 200 OK
-{  
-    "statuses": [
-        {
-            "created_at": "Tue Nov 05 13:20:47 +0000 2019",
-            "id": 1191706927539064835,
-            ...
-        },
-        ...
-    ]
+{
+    "type": "RainRadar",
+    "rasterMeta": ...,
+    "classBorders": ...,
+    "geometry": {
+        "type": "FeatureCollection",
+        "features": [
+            {
+                "type": "Feature",
+                "properties": {
+                "class": object.class
+                },
+                "geometry": {
+                    "type": "Polygon",
+                    "coordinates": [
+                    ...
+                    ]
+                }
+            },
+            {
+                "type": "Feature",
+                "properties": {
+                "class": object.class
+                },
+                "geometry": {
+                    "type": "Polygon",
+                    "coordinates": [
+                    ...
+                    ]
+                }
+            } 
+        ]
+    }
 }  
 ```   
 *On error*:  
@@ -176,9 +202,8 @@ show Error-page
 
 **Example Request**: 
  ```  
-POST twitter/search
+GET /raster/rw/quantiles
 {
-   q: "jesus",
-   ...
+ ...
 }
 ``` 
