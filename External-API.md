@@ -66,7 +66,7 @@ HTTP 200 {
 ```
 ---
 
-## Hilfe-Seite [/help]
+## Help-page [/help]
 
 - Request
 ```
