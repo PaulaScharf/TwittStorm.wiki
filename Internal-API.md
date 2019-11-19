@@ -141,7 +141,7 @@ POST twitter/search
 }
 ``` 
 ---
-# 3 rain radar (DWD)
+# 3 Precipitation radar (DWD)
 
 ## 3.1 GET raster polygons
 
@@ -166,7 +166,7 @@ GET /raster/{radarProduct}/{classification}
 ```
 HTTP 1.1 200 OK
 {
-    "type": "RainRadar",
+    "type": "PrecipitationRadar",
     "rasterMeta": ...,
     "classBorders": ...,
     "geometry": {
