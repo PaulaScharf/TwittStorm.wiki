@@ -17,7 +17,7 @@ GET /api/v0/map{?timestamp}{?aoi}{?wtype}{?base}
 + Parameters
     + timestamp (type) - exact time for which data should be displayed
     + aoi - area of interest
-    + wtype - type of weather to display
+    + wtype - type of weather to display (radar or warnings)
     + base - type of basemap
 
 - Response 200 (application/json)
