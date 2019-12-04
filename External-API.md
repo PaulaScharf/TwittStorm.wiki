@@ -22,6 +22,8 @@ GET /api/v0/?{timestamp}&{aoi}&{?wtype}{?base}{radprod}{radClass}
     + base - type of basemap
     + radProd - radar Product {sf,rw,ry}, rw by default
     + radClass - radar Classification method {dwd,quartiles}, dwd by default
+    + mapZoom - zoom layer of map
+    + mapCenter - center coordinates of map
 
 - Response 200 (application/json)
 
