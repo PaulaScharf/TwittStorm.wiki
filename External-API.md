@@ -12,7 +12,7 @@ Base URL of the API is http://localhost:3000/api/v1
 - Request
 ```
 GET /api/v0/map{?timestamp}{?aoi}{?wtype}{?base}
-GET /api/v0/?{timestamp}&{aoi}&{?wtype}{?base}{rasprod}{rasClass}
+GET /api/v0/?{timestamp}&{aoi}&{?wtype}{?base}{radprod}{radClass}
 ```
 
 + Parameters
@@ -20,6 +20,8 @@ GET /api/v0/?{timestamp}&{aoi}&{?wtype}{?base}{rasprod}{rasClass}
     + aoi - area of interest
     + wtype - type of weather to display (radar or warnings)
     + base - type of basemap
+    + radProd - radar Product {sf,rw,ry}, rw by default
+    + radClass - radar Classification method {dwd,quartiles}, dwd by default
 
 - Response 200 (application/json)
 
