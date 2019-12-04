@@ -12,6 +12,7 @@ Base URL of the API is http://localhost:3000/api/v1
 - Request
 ```
 GET /api/v0/map{?timestamp}{?aoi}{?wtype}{?base}
+GET /api/v0/?{timestamp}&{aoi}&{?wtype}{?base}{rasprod}{rasClass}
 ```
 
 + Parameters
