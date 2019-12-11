@@ -36,7 +36,7 @@ show error-page
 TODO
 ``` 
 
-## 1.2 Read all items (with a query)
+## 1.2 Read items (with a query)
 
 **Status**: Not specified / Prototype implemented  
 
