@@ -15,7 +15,15 @@ Base URL of the API is http://localhost:3000/api/internal
 ```  
 POST db/add
 {
-   <attributes of the item>
+   [
+      {
+         <attributes of an item>
+      },
+      {
+         <attributes of another item>
+      },
+      ...
+   ]
 }
 ```  
 
@@ -33,7 +41,14 @@ show error-page
 
 **Example Request**: 
 ```  
-TODO
+POST db/add
+{
+   [
+      {
+         name: "Pete"
+      }
+   ]
+}
 ``` 
 
 ## 1.2 Read items (with a query)
