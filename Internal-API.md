@@ -33,7 +33,7 @@ POST db/add
 HTTP 1.1 200 OK
 {  
     error: 0,  
-    msg: "item with the ID " + <id of item> + " is saved."  
+    msg: "items saved."  
 }  
 ```   
 *On error*:  
