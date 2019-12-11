@@ -9,7 +9,7 @@ Base URL of the API is http://localhost:3000/api/internal
 
 ## 1.1 Save items   
 
-**Status**: Not specified / Prototype implemented  
+**Status**: specified / implemented  
 
 **Request**: 
 ```  
@@ -38,7 +38,7 @@ TODO
 
 ## 1.2 Read items (with a query)
 
-**Status**: Not specified / Prototype implemented  
+**Status**: specified / implemented  
 
 **Request**: 
 ```  
@@ -75,7 +75,7 @@ POST db/get
 ``` 
 ## 1.3 Delete items
 
-**Status**: Not specified / Prototype implemented  
+**Status**: specified / implemented  
 
 **Request**: 
 ```
@@ -104,6 +104,12 @@ DELETE db/delete
    _id:"1234"
 }
 ``` 
+## 1.4 Update items
+
+**Status**: specified / implemented  
+
+**Request**: 
+```
 PUT db/update
 {
    query: 
