@@ -81,7 +81,10 @@ POST db/get
 ```
 DELETE db/delete
 {
-   _id: <id of item>
+   <attribute for query>:<value>,
+   ...
+   <operator>:<condition>,
+   ...
 }
 ```
 
@@ -96,8 +99,53 @@ show error-page
 
 **Example Request**: 
 ```  
-TODO
+DELETE db/delete
+{
+   _id:"1234"
+}
 ``` 
+PUT db/update
+{
+   query: 
+   {
+       <attribute for query>:<value>,
+       ...
+       <operator>:<condition>,
+       ...
+   },
+   update: 
+   {
+       <attribute which is to be updated>:<new value>,
+       ... 
+       <operator>:<condition>,
+       ...
+   }
+}
+```
+
+**Response**:   
+*On success*:  
+```
+HTTP 1.1 200 OK
+```  
+
+*On error*:  
+show error-page  
+
+**Example Request**: 
+```  
+PUT db/update
+{
+   query:
+      {
+        _id: _id
+      },
+    update:
+      {
+        "$push": '{"timestamps": 1234}'
+      }
+}
+```
 ---
 # 2 Twitter
 
