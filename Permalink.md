@@ -49,6 +49,11 @@ HTTP 200 {
 			}
 	  }
 ```
+**Example Request**:
+
+
+**Example Response**:
+
 ---
 
 ## Animation of last timesteps [/animation]
@@ -68,6 +73,11 @@ HTTP 200 {
                 ???
 	  }
 ```
+**Example Request**:
+
+**Example Response**:
+
+
 ---
 
 ## Help-page [/help]
@@ -84,3 +94,6 @@ HTTP 200 {
                 ???
 	  }
 ```
+**Example Request**:
+
+**Example Response**:
