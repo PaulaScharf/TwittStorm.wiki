@@ -110,7 +110,7 @@ HTTP 200
 ``` 
 
 ---
-## Help-page [/help]
+## Help / User documentation [/help]
 
 **Request:**
 ```
