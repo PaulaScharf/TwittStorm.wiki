@@ -49,13 +49,16 @@ HTTP 200 {
 			}
 	  }
 ```
-**Example Request**:
 
+**Example Request:**
+``` 
+```   
 
-**Example Response**:
+**Example Response:**
+``` 
+``` 
 
 ---
-
 ## Animation of last timesteps [/animation]
 
 **Request:**
@@ -73,13 +76,16 @@ HTTP 200 {
                 ???
 	  }
 ```
-**Example Request**:
 
-**Example Response**:
+**Example Request:**
+``` 
+``` 
 
+**Example Response:**
+``` 
+``` 
 
 ---
-
 ## Help-page [/help]
 
 **Request:**
@@ -94,6 +100,10 @@ HTTP 200 {
                 ???
 	  }
 ```
-**Example Request**:
+**Example Request:**
+``` 
+``` 
 
-**Example Response**:
+**Example Response:**
+``` 
+``` 
