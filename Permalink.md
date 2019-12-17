@@ -4,13 +4,14 @@
 ### Base URL  
 
 The Base URL of the App is http://localhost:3000/.
+All other URLs in this document depend on this root URL and need to be added to the end of this base URL ([...]).
 
 ## Map [/map]
 
 - Request
 ```
-GET /api/v0/map{?timestamp}{?aoi}{?wtype}{?base}
-GET /api/v0/?{timestamp}&{aoi}&{?wtype}{?base}{radprod}{radClass}
+GET /map{?timestamp}{?aoi}{?wtype}{?base}
+GET /?{timestamp}&{aoi}&{?wtype}{?base}{radprod}{radClass}
 ```
 
 + Parameters
