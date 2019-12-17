@@ -8,114 +8,48 @@ Base URL of the API is http://localhost:3000/api/[...]
 All other URLs in this document depend on this root URL and need to be added to the end of this base URL ([...]).
 
 ---
+# 1 Severe weather warnings (DWD)
 
-# 1 Tweets
+This endpoint returns severe weather warning data from the DWD on local authority level in JSON format.
 
-## 1.1 getting tweets 
-
-This endpoint searches for tweets for a specified polygon at a given time for a certain type of weather (e.g. ‘snowfall’ or ‘heavy rain’).
+## 1.1 GET severe weather warnings
 
 **Status**: Not specified / Prototype implemented  
 
 **Request**:
-Even though this is a POST method, it is GETting tweets as a response.
 ```  
-POST /twitter/tweets
+GET /warnings/{timestamp}
+```  
++ Parameters
+    + timestamp (int) a timestamp in Epoch milliseconds
+
+**Response**:   
+*On success*:  
+```
+HTTP 1.1 200 OK
 {
-   twitterSearchQuery: {
-     geometry: <geoJson>
-     searchWords: [<searchWord>, <searchWord>,...]
+ "type": "SevereWeatherWarnings",
+ "events": {
+  [
+   {
+     "_id": <id>,
+     "type": "Unwetter",
+     "dwd_id": <dwd_id>,
+     "timestamps": [<timestamp>, <timestamp>, ...],
+     "geometry": <geoJSON>,
+     "properties": {
+       <property>: <value>,
+	...
+      }
    },
-   eventID:<value>,
-   currentTimestamp:<value>
-}
-```  
-
-**Response**:   
-*On success*:  
-```
-HTTP 1.1 200 OK
-{  
-    "statuses": [
-        {
-            "created_at": "Tue Nov 05 13:20:47 +0000 2019",
-            "id": 1191706927539064835,
-            "dwd_id": 
-        },
-        ...
-    ]
-}  
-```
-  
-*On error*:
-```
-HTTP 1.1 500 
-{  
-    err_msg: <>
-}
-```
-```
-HTTP 1.1 ...
-{  
-    err_msg: <>
-}
-```
-```
-HTTP 1.1 ... 
-{  
-    err_msg: <>
-}
-```
-
-**Example Request**:
-```  
-POST twitter/tweets
-{
    ...
+  ]
+ }
 }
-```
-
-**Example Response**:
- ```  
-HTTP 1.1 200 OK
-{  
-    "statuses": [
-        {
-            "created_at": "Tue Nov 05 13:20:47 +0000 2019",
-            "id": 1191706927539064835,
-            "dwd_id": 
-        },
-        ...
-    ]
-}  
-```
-
-## 1.2 delete tweet
-
-This endpoint deletes an individual tweet.
-
-**Status**: Not specified / not implemented  
-
-**Request**:
-
-```  
-DELETE /twitter/tweet
-{
-   id: <id>
-}
-```  
-
-**Response**:   
-*On success*:  
-```
-HTTP 1.1 200 OK
-{  
-    ...
-}  
 ```   
 *On error*:
-```
-HTTP 1.1 500 
+```  
+ HTTP 1.1 500 
 {  
     err_msg: <>
 }
@@ -135,19 +69,15 @@ HTTP 1.1 ...
 
 **Example Request**:
  ```  
-DELETE twitter/tweet
-{
-      id: 1234
-}
+GET /warnings/1576582478501 
 ```
 **Example Response**:
-```
+```  
 HTTP 1.1 200 OK
-{  
+{
     ...
-}  
-```
-
+}
+``` 
 ---
 # 2 Precipitation radar (DWD)
 
@@ -252,48 +182,113 @@ HTTP 1.1 200 OK
 ```
 
 ---
-# 3 Severe weather warnings (DWD)
+# 3 Tweets
 
-This endpoint returns severe weather warning data from the DWD on local authority level in JSON format.
+## 3.1 getting tweets 
 
-## 3.1 GET severe weather warnings
+This endpoint searches for tweets for a specified polygon at a given time for a certain type of weather (e.g. ‘snowfall’ or ‘heavy rain’).
 
 **Status**: Not specified / Prototype implemented  
 
 **Request**:
+Even though this is a POST method, it is GETting tweets as a response.
 ```  
-GET /warnings/{timestamp}
+POST /twitter/tweets
+{
+   twitterSearchQuery: {
+     geometry: <geoJson>
+     searchWords: [<searchWord>, <searchWord>,...]
+   },
+   eventID:<value>,
+   currentTimestamp:<value>
+}
 ```  
-+ Parameters
-    + timestamp (int) a timestamp in Epoch milliseconds
 
 **Response**:   
 *On success*:  
 ```
 HTTP 1.1 200 OK
-{
- "type": "SevereWeatherWarnings",
- "events": {
-  [
-   {
-     "_id": <id>,
-     "type": "Unwetter",
-     "dwd_id": <dwd_id>,
-     "timestamps": [<timestamp>, <timestamp>, ...],
-     "geometry": <geoJSON>,
-     "properties": {
-       <property>: <value>,
-	...
-      }
-   },
-   ...
-  ]
- }
+{  
+    "statuses": [
+        {
+            "created_at": "Tue Nov 05 13:20:47 +0000 2019",
+            "id": 1191706927539064835,
+            "dwd_id": 
+        },
+        ...
+    ]
+}  
+```
+  
+*On error*:
+```
+HTTP 1.1 500 
+{  
+    err_msg: <>
 }
+```
+```
+HTTP 1.1 ...
+{  
+    err_msg: <>
+}
+```
+```
+HTTP 1.1 ... 
+{  
+    err_msg: <>
+}
+```
+
+**Example Request**:
+```  
+POST twitter/tweets
+{
+   ...
+}
+```
+
+**Example Response**:
+ ```  
+HTTP 1.1 200 OK
+{  
+    "statuses": [
+        {
+            "created_at": "Tue Nov 05 13:20:47 +0000 2019",
+            "id": 1191706927539064835,
+            "dwd_id": 
+        },
+        ...
+    ]
+}  
+```
+
+## 3.2 delete tweet
+
+This endpoint deletes an individual tweet.
+
+**Status**: Not specified / not implemented  
+
+**Request**:
+
+```  
+DELETE /twitter/tweet
+{
+   id: <id>
+}
+```  
+
+**Response**:   
+*On success*:  
+```
+HTTP 1.1 200 OK
+{  
+    ...
+}  
 ```   
 *On error*:
-```  
- HTTP 1.1 500 
+```
+HTTP 1.1 500 
 {  
     err_msg: <>
 }
@@ -313,12 +308,15 @@ HTTP 1.1 ...
 
 **Example Request**:
  ```  
-GET /warnings/1576582478501 
+DELETE twitter/tweet
+{
+      id: 1234
+}
 ```
 **Example Response**:
-```  
+```
 HTTP 1.1 200 OK
-{
+{  
     ...
-}
-``` 
+}  
+```
