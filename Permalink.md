@@ -3,7 +3,7 @@
 
 ### Base URL  
 
-Base URL of the App is http://localhost:3000/
+The Base URL of the App is http://localhost:3000/.
 
 ## Map [/map]
 
