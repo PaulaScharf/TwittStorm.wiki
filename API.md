@@ -66,9 +66,23 @@ HTTP 1.1 ...
  ```  
 POST twitter/tweets
 {
-   
    ...
 }
+```
+
+**Example Response**:
+ ```  
+HTTP 1.1 200 OK
+{  
+    "statuses": [
+        {
+            "created_at": "Tue Nov 05 13:20:47 +0000 2019",
+            "id": 1191706927539064835,
+            "dwd_id": 
+        },
+        ...
+    ]
+}  
 ```
 
 ## 1.2 delete tweet
