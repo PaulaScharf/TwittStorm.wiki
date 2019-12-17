@@ -1,4 +1,4 @@
-Welcome to the TwittStorm wiki!
+Welcome to the TwittStorm Wiki!
 
 ### Contents
 - [[Documentation for the Permalink|Permalink]]  
