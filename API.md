@@ -98,9 +98,9 @@ GET /radar/{radarProduct}/{classification}
 + Parameters
     + radarProduct (String) - short radar product code;  
       see documentation: https://www.dwd.de/DE/leistungen/radolan/produktuebersicht/radolan_produktuebersicht_pdf.pdf?__blob=publicationFile&v=7
-        + 'ry' sum of / every 5 minutes
-        + 'rw' sum of / every 60 minutes
-        + 'sf' sum of / every 24 hours
+        + 'ry'    sum of / every 5 minutes
+        + 'rw'    sum of / every 60 minutes
+        + 'sf'    sum of / every 24 hours
     + classification (String) - classification method
         + 'quartiles': statistical [min - 25%, 25%-median, median - 75%, 75% - max]
         + 'dwd':       using dwd definition of classes: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906
