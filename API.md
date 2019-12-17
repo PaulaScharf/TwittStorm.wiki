@@ -82,7 +82,7 @@ This endpoint deletes an individual tweet.
 ```  
 DELETE /twitter/tweet
 {
-   _id: <id>
+   id: <id>
 }
 ```  
 
@@ -114,7 +114,7 @@ HTTP 1.1 ...
  ```  
 DELETE twitter/tweet
 {
-      _id: 1234
+      id: 1234
 }
 ```
 
