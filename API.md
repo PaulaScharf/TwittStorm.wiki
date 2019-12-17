@@ -13,12 +13,12 @@ All other URLs in this document depend on this root URL and need to be added to 
 
 ## 1.1 getting tweets 
 
-This endpoint searches for tweets for a specified polygon at a given time for a certain type of weather (e.g. ‘snow’ or ‘heavy rain’).
+This endpoint searches for tweets for a specified polygon at a given time for a certain type of weather (e.g. ‘snowfall’ or ‘heavy rain’).
 
 **Status**: Not specified / Prototype implemented  
 
 **Request**:
-even though this is a POST method, it is GETting tweets as a response.
+Even though this is a POST method, it is GETting tweets as a response.
 ```  
 POST /twitter/tweets
 {
@@ -45,25 +45,30 @@ HTTP 1.1 200 OK
         ...
     ]
 }  
-```   
-*On error*:  
+```
+  
+*On error*:
+```
 HTTP 1.1 500 
 {  
     err_msg: <>
 }
-
+```
+```
 HTTP 1.1 ...
 {  
     err_msg: <>
 }
-
+```
+```
 HTTP 1.1 ... 
 {  
     err_msg: <>
 }
+```
 
 **Example Request**:
- ```  
+```  
 POST twitter/tweets
 {
    ...
@@ -108,21 +113,25 @@ HTTP 1.1 200 OK
     ...
 }  
 ```   
-*On error*:  
+*On error*:
+```
 HTTP 1.1 500 
 {  
     err_msg: <>
 }
-
+```
+```
 HTTP 1.1 ...
 {  
     err_msg: <>
 }
-
+```
+```
 HTTP 1.1 ... 
 {  
     err_msg: <>
 }
+```
 
 **Example Request**:
  ```  
