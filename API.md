@@ -112,7 +112,7 @@ HTTP 1.1 ...
 
 **Example Request**:
  ```  
-DELETE twitter/tweets
+DELETE twitter/tweet
 {
       _id: 1234
 }
