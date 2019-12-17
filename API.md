@@ -244,13 +244,12 @@ HTTP 1.1 200 OK
      "properties": {
        <property>: <value>,
 	...
-       }
+      }
    },
    ...
   ]
  }
 }
-
 ```   
 *On error*:  
  HTTP 1.1 500 
