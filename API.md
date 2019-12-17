@@ -54,19 +54,19 @@ HTTP 1.1 200 OK
 ```  
  HTTP 1.1 500 
 {  
-    err_msg: <>
+  err_msg: <>
 }
 ```
 ```
 HTTP 1.1 ...
 {  
-    err_msg: <>
+  err_msg: <>
 }
 ```
 ```
 HTTP 1.1 ... 
 {  
-    err_msg: <>
+  err_msg: <>
 }
 ```
 
@@ -78,7 +78,7 @@ GET /warnings/1576582478501
 ```  
 HTTP 1.1 200 OK
 {
-    ...
+  ...
 }
 ``` 
 ---
@@ -157,19 +157,19 @@ HTTP 1.1 200 OK
 ``` 
 HTTP 1.1 500 
 {  
-    err_msg: <>
+  err_msg: <>
 }
 ```
 ```
 HTTP 1.1 ...
 {  
-    err_msg: <>
+  err_msg: <>
 }
 ```
 ```
 HTTP 1.1 ... 
 {  
-    err_msg: <>
+  err_msg: <>
 }
 ```
 
@@ -181,7 +181,7 @@ GET /radar/rw/dwd
 ```  
 HTTP 1.1 200 OK
 {
-    ...
+  ...
 }
 ```
 
@@ -228,19 +228,19 @@ HTTP 1.1 200 OK
 ```
 HTTP 1.1 500 
 {  
-    err_msg: <>
+  err_msg: <>
 }
 ```
 ```
 HTTP 1.1 ...
 {  
-    err_msg: <>
+  err_msg: <>
 }
 ```
 ```
 HTTP 1.1 ... 
 {  
-    err_msg: <>
+  err_msg: <>
 }
 ```
 
@@ -248,7 +248,7 @@ HTTP 1.1 ...
 ```  
 POST twitter/tweets
 {
-   ...
+  ...
 }
 ```
 
