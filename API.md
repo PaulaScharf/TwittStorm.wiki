@@ -146,12 +146,6 @@ HTTP 1.1 200 OK
 {  
     ...
 }  
-``` 
-  
-DELETE twitter/tweet
-{
-      id: 1234
-}
 ```
 
 ---
