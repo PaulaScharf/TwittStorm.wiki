@@ -153,16 +153,15 @@ HTTP 1.1 200 OK
    "product":"SF",
    "location":"10000",
    "id_vs":"VS",
-   "radolan_version":"   2.21.0",
+   "radolan_version":"2.21.0",
    "precision":0.1,
    "interval_minutes":1440,
    "dim":[900,900],
-   "radius_format":" 3",
-    "radars": [
+   "radius_format":"3",
+   "radars": [
 "asb","boo","ros","hnr","umd","pro","ess","fld","drs","neu","nhb","oft","eis","tur","isn","fbg","mem"
                   ],
-"radarn": [
-                   "asb 24","boo 22","drs 24","eis 24","ess 24","fbg 24","fld 24","hnr 24","isn 24","mem 24","neu 24","nhb 24","oft 24","pro 24","ros 24","tur 24","umd 24"
+"radarn": ["asb 24","boo 22","drs 24","eis 24","ess 24","fbg 24","fld 24","hnr 24","isn 24","mem 24","neu 24","nhb 24","oft 24","pro 24","ros 24","tur 24","umd 24"
                ]
                        },
 "classBorders": {
