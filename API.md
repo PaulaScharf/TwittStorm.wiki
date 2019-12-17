@@ -3,7 +3,8 @@ Version 0.1
 
 This is the API for our TwittStorm - dynamic weather data system. It consists of our three main data parts: social media data from Twitter, precipitation radar data from the DWD and severe weather events and warning data also from the DWD.
 
-### Base URL
+### Base URL  
+
 Base URL of the API is http://localhost:3000/api/[...]
 All other URLs in this document depend on this root URL and need to be added to the end of this base URL ([...]).
 ---
