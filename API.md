@@ -103,7 +103,7 @@ GET /radar/{radarProduct}/{classification}
         + 'sf'&nbsp;&nbsp;sum of / every 24 hours
     + classification (String) - classification method
         + 'quartiles':&nbsp;&nbsp;statistical [min - 25%, 25%-median, median - 75%, 75% - max]
-        + 'dwd':&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;using dwd definition of classes: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906
+        + 'dwd':&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;using dwd definition of classes: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906
 
 
 **Response**:   
