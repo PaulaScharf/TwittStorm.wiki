@@ -1,5 +1,11 @@
-# 0 Preface  
-
+# 0 Preface
+ 
+This is the Permalink documentation for our TwittStorm - dynamic weather data system.
+This documentation consists of our four main pages (animation as page?):
+1. Map
+2. Animation
+3. Configuration
+4. User documentation
 
 ### Base URL  
 
@@ -7,7 +13,7 @@ The Base URL of the App is http://localhost:3000/.
 All other URLs in this document depend on this root URL and need to be added to the end of this base URL.
 
 ---
-## Map [/map]
+# 1 Map [/map]
 
 **Request:**
 ```
@@ -59,7 +65,7 @@ NICHT AKTUELL, FALSCH
 ``` 
 
 ---
-## Animation of last timesteps [/animation]
+# 2 Animation of last timesteps [/animation]
 
 **Request:**
 ```
@@ -87,7 +93,7 @@ HTTP 200
 ``` 
 
 ---
-## Configuration [/config]
+# 3 Configuration [/config]
 
 **Request:**
 ```
@@ -111,7 +117,7 @@ HTTP 200
 ``` 
 
 ---
-## User documentation / Help [/help]
+# 4 User documentation / Help [/help]
 
 **Request:**
 ```
