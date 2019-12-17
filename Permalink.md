@@ -28,6 +28,7 @@ GET /?{timestamp}&{aoi}&{?wtype}{?base}{radprod}{radClass}
 
 ```
 HTTP 200
+NICHT AKTUELL, FALSCH
 {
   "weatherPolygons": 
     [
