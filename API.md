@@ -225,7 +225,7 @@ This endpoint returns severe weather warning data from the DWD on local authorit
 GET /warnings/{timestamp}
 ```  
 + Parameters
-    + timestamp (int) a timestamp as Epoch milliseconds
+    + timestamp (int) a timestamp in Epoch milliseconds
 
 **Response**:   
 *On success*:  
