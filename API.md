@@ -184,7 +184,7 @@ HTTP 1.1 200 OK
 ---
 # 3 Tweets
 
-## 3.1 getting tweets 
+## 3.1 GET tweets 
 
 This endpoint searches for tweets for a specified polygon at a given time for a certain type of weather (e.g. ‘snowfall’ or ‘heavy rain’).
 
@@ -263,7 +263,7 @@ HTTP 1.1 200 OK
 }  
 ```
 
-## 3.2 delete tweet
+## 3.2 DELETE tweet
 
 This endpoint deletes an individual tweet.
 
