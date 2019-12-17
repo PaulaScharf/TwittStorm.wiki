@@ -219,31 +219,35 @@ HTTP 1.1 200 OK
 "coordinates":[[[10.7075,54.6657],[10.7211,54.6657],[10.7211,54.6571],[10.7075,54.6571],[10.7075,54.6657]]]}},
 ```
 
-
-*On error*:  
+*On error*:
+``` 
 HTTP 1.1 500 
 {  
     err_msg: <>
 }
-
+```
+```
 HTTP 1.1 ...
 {  
     err_msg: <>
 }
-
+```
+```
 HTTP 1.1 ... 
 {  
     err_msg: <>
 }
+```
 
 **Example Request**:
- ```  
+```  
 GET /radar/rw/dwd
 ```
 **Example Response**:
 ```  
 HTTP 1.1 200 OK
 {
+    ...
 }
 ```
 
@@ -287,21 +291,25 @@ HTTP 1.1 200 OK
  }
 }
 ```   
-*On error*:  
+*On error*:
+```  
  HTTP 1.1 500 
 {  
     err_msg: <>
 }
-
+```
+```
 HTTP 1.1 ...
 {  
     err_msg: <>
 }
-
+```
+```
 HTTP 1.1 ... 
 {  
     err_msg: <>
 }
+```
 
 **Example Request**:
  ```  
