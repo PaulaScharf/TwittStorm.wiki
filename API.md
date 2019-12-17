@@ -315,3 +315,12 @@ HTTP 1.1 ...
  ```  
 GET /warnings/1576582478501 
 ```
+**Example Response**:
+```  
+```
+HTTP 1.1 200 OK
+{
+    ...
+}
+``` 
+```
