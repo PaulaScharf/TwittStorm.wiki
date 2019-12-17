@@ -7,7 +7,7 @@ This is the API for our TwittStorm - dynamic weather data system. It consists of
 3. social media data from Twitter
 
 ### Base URL  
-Base URL of the API is http://localhost:3000/api/[...]
+Base URL of the API is http://localhost:3000/api/ [...]
 All other URLs in this document depend on this root URL and need to be added to the end of this base URL ([...]).
 
 ---
