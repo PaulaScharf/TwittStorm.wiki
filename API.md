@@ -95,7 +95,7 @@ This endpoint returns precipitation radar data from the DWD in JSON format conta
 GET /radar/{radarProduct}/{classification}
 ```  
 + Parameters
-    + radarProduct (String) - short radar product code;
+    + radarProduct (String) - short radar product code;  
       see documentation: https://www.dwd.de/DE/leistungen/radolan/produktuebersicht/radolan_produktuebersicht_pdf.pdf?__blob=publicationFile&v=7
         + 'ry' sum of / every 5 minutes
         + 'rw' sum of / every 60 minutes
