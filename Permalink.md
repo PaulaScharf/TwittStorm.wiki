@@ -27,27 +27,25 @@ GET /?{timestamp}&{aoi}&{?wtype}{?base}{radprod}{radClass}
 **Response:** 200 (application/json)
 
 ```
-HTTP 200 {
-		"weatherPolygons": 
-			[
-				{ 
-					"_id": "5bce...",
-					"name": "rainEvents"
-				},
-				{ 
-					"_id": "5bcf...",
-					"name": "thunderEvents"
-				}
-			],
-		"tweetCollection":
-			[
-			],
-		"rainRadar":
-			{
-				"_id": "5gfv...",
-				"timestamp": ...,
-			}
-	  }
+HTTP 200
+{
+  "weatherPolygons": 
+    [
+      { 
+        "_id": "5bce...",
+        "name": "rainEvents"
+      },
+      { 
+        "_id": "5bcf...",
+        "name": "thunderEvents"
+      }
+    ],
+  "tweetCollection": [ ],
+  "rainRadar": {
+    "_id": "5gfv...",
+    "timestamp": ...,
+  }
+}
 ```
 
 **Example Request:**
@@ -72,9 +70,10 @@ GET /api/v0/animation/{time}
 **Response:** 200 (application/json)
 
 ```
-HTTP 200 {
-                ???
-	  }
+HTTP 200
+{
+  ...
+}
 ```
 
 **Example Request:**
@@ -96,9 +95,10 @@ GET /api/v0/help
 **Response:** 200 (application/json)
 
 ```
-HTTP 200 {
-                ???
-	  }
+HTTP 200
+{
+  ...
+}
 ```
 **Example Request:**
 ``` 
