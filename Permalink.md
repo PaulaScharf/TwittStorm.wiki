@@ -6,6 +6,7 @@
 The Base URL of the App is http://localhost:3000/.
 All other URLs in this document depend on this root URL and need to be added to the end of this base URL.
 
+---
 ## Map [/map]
 
 **Request:**
