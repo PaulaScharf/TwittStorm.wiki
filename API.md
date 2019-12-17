@@ -1,7 +1,7 @@
 # 0 Preface  
 Version 0.1
 
-This is the API for our TwittStorm - dynamic weather data system.
+This is the API for our TwittStorm - dynamic weather data system.  
 It consists of our three main data parts:
 1. severe weather warning events from the DWD
 2. precipitation radar data from the DWD
