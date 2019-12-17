@@ -62,7 +62,7 @@ NICHT AKTUELL, FALSCH
 
 **Request:**
 ```
-GET /api/v0/animation/{time}
+GET /animation/{time}
 ```
 
 + Parameters
@@ -90,7 +90,7 @@ HTTP 200
 
 **Request:**
 ```
-GET /api/v0/help
+GET /help
 ```
 
 **Response:** 200 (application/json)
