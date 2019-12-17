@@ -8,7 +8,7 @@ All other URLs in this document depend on this root URL and need to be added to 
 
 ## Map [/map]
 
-Request
+**Request:**
 ```
 GET /map{?timestamp}{?aoi}{?wtype}{?base}
 GET /?{timestamp}&{aoi}&{?wtype}{?base}{radprod}{radClass}
@@ -24,7 +24,7 @@ GET /?{timestamp}&{aoi}&{?wtype}{?base}{radprod}{radClass}
     + mapZoom - zoom layer of map
     + mapCenter - center coordinates of map
 
-Response 200 (application/json)
+**Response:** 200 (application/json)
 
 ```
 HTTP 200 {
@@ -53,7 +53,7 @@ HTTP 200 {
 
 ## Animation of last timesteps [/animation]
 
-Request
+**Request:**
 ```
 GET /api/v0/animation/{time}
 ```
@@ -61,7 +61,7 @@ GET /api/v0/animation/{time}
 + Parameters
     + time - Start und Endzeitpunkt
 
-Response 200 (application/json)
+**Response:** 200 (application/json)
 
 ```
 HTTP 200 {
@@ -72,12 +72,12 @@ HTTP 200 {
 
 ## Help-page [/help]
 
-Request
+**Request:**
 ```
 GET /api/v0/help
 ```
 
-Response 200 (application/json)
+**Response:** 200 (application/json)
 
 ```
 HTTP 200 {
