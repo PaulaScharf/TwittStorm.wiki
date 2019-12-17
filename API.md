@@ -24,7 +24,7 @@ This endpoint returns severe weather warning data from the DWD on local authorit
 GET /warnings/{timestamp}
 ```  
 + Parameters
-    + timestamp (int) a timestamp in Epoch milliseconds
+    + timestamp (int) - a timestamp in Epoch milliseconds
 
 **Response**:   
 *On success*:  
@@ -95,13 +95,14 @@ This endpoint returns precipitation radar data from the DWD in JSON format conta
 GET /radar/{radarProduct}/{classification}
 ```  
 + Parameters
-    + radarProduct (string) short radar product code; see documentation: https://www.dwd.de/DE/leistungen/radolan/produktuebersicht/radolan_produktuebersicht_pdf.pdf?__blob=publicationFile&v=7
-        + 'sf' sum of / every 24 hours
-        + 'rw' sum of / every 60 minutes
+    + radarProduct (String) - short radar product code;
+      see documentation: https://www.dwd.de/DE/leistungen/radolan/produktuebersicht/radolan_produktuebersicht_pdf.pdf?__blob=publicationFile&v=7
         + 'ry' sum of / every 5 minutes
-    + classification (string) classification method
+        + 'rw' sum of / every 60 minutes
+        + 'sf' sum of / every 24 hours
+    + classification (String) - classification method
         + 'quartiles': statistical [min - 25%, 25%-median, median - 75%, 75% - max]
-        + 'dwd': using dwd definition of classes: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906
+        + 'dwd':       using dwd definition of classes: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906
 
 
 **Response**:   
@@ -187,7 +188,7 @@ HTTP 1.1 200 OK
 ---
 # 3 Tweets
 
-## 3.1 POST/GET (wie nennen?) tweets 
+## 3.1 POST/GET (?) tweets 
 
 This endpoint searches for tweets for a specified polygon at a given time for a certain type of weather (e.g. ‘snowfall’ or ‘heavy rain’).
 
