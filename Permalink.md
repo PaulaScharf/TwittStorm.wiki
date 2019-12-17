@@ -19,7 +19,7 @@ GET /?{timestamp}&{aoi}&{?wtype}{?base}{radprod}{radClass}
     + aoi - area of interest
     + wtype - type of weather to display (radar or warnings)
     + base - type of basemap
-    + radProd - radar Product {sf,rw,ry}, rw by default
+    + radProd - radar Product {ry,rw,sf}, rw by default
     + radClass - radar Classification method {dwd,quartiles}, dwd by default
     + mapZoom - zoom layer of map
     + mapCenter - center coordinates of map
