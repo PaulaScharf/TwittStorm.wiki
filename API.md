@@ -31,23 +31,23 @@ GET /warnings/{timestamp}
 ```
 HTTP 1.1 200 OK
 {
- "type": "SevereWeatherWarnings",
- "events": {
-  [
-   {
-     "_id": <id>,
-     "type": "Unwetter",
-     "dwd_id": <dwd_id>,
-     "timestamps": [<timestamp>, <timestamp>, ...],
-     "geometry": <geoJSON>,
-     "properties": {
-       <property>: <value>,
-	...
-      }
-   },
-   ...
-  ]
- }
+  "type": "SevereWeatherWarnings",
+  "events": {
+    [
+      {
+        "_id": <id>,
+        "type": "Unwetter",
+        "dwd_id": <dwd_id>,
+        "timestamps": [<timestamp>, <timestamp>, ...],
+        "geometry": <geoJSON>,
+        "properties": {
+          <property>: <value>,
+          ...
+          }
+      },
+      ...
+    ]
+  }
 }
 ```   
 *On error*:
