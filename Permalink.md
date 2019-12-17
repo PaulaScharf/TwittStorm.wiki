@@ -1,6 +1,6 @@
 # 0 Preface
  
-This is the Permalink documentation for our TwittStorm - dynamic weather data system.    
+This is the Permalink documentation for our TwittStorm - dynamic weather data system.  
 This documentation consists of our four main pages (animation as page?):
 1. Map
 2. Animation
