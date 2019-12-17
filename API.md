@@ -199,12 +199,12 @@ Even though this is a POST method, it is GETting tweets as a response.
 ```  
 POST /twitter/tweets
 {
-   twitterSearchQuery: {
-     geometry: <geoJson>
-     searchWords: [<searchWord>, <searchWord>,...]
-   },
-   eventID:<value>,
-   currentTimestamp:<value>
+  twitterSearchQuery: {
+    geometry: <geoJson>
+    searchWords: [<searchWord>, <searchWord>,...]
+  },
+  eventID:<value>,
+  currentTimestamp:<value>
 }
 ```  
 
@@ -213,14 +213,14 @@ POST /twitter/tweets
 ```
 HTTP 1.1 200 OK
 {  
-    "statuses": [
-        {
-            "created_at": "Tue Nov 05 13:20:47 +0000 2019",
-            "id": 1191706927539064835,
-            "dwd_id": 
-        },
-        ...
-    ]
+  "statuses": [
+    {
+      "created_at": "Tue Nov 05 13:20:47 +0000 2019",
+      "id": 1191706927539064835,
+      "dwd_id": 
+    },
+    ...
+  ]
 }  
 ```
   
@@ -256,14 +256,14 @@ POST twitter/tweets
  ```  
 HTTP 1.1 200 OK
 {  
-    "statuses": [
-        {
-            "created_at": "Tue Nov 05 13:20:47 +0000 2019",
-            "id": 1191706927539064835,
-            "dwd_id": 
-        },
-        ...
-    ]
+  "statuses": [
+    {
+      "created_at": "Tue Nov 05 13:20:47 +0000 2019",
+      "id": 1191706927539064835,
+      "dwd_id": 
+    },
+    ...
+  ]
 }  
 ```
 
@@ -278,7 +278,7 @@ This endpoint deletes an individual tweet.
 ```  
 DELETE /twitter/tweet
 {
-   id: <id>
+  id: <id>
 }
 ```  
 
@@ -287,26 +287,26 @@ DELETE /twitter/tweet
 ```
 HTTP 1.1 200 OK
 {  
-    ...
+  ...
 }  
 ```   
 *On error*:
 ```
 HTTP 1.1 500 
 {  
-    err_msg: <>
+  err_msg: <>
 }
 ```
 ```
 HTTP 1.1 ...
 {  
-    err_msg: <>
+  err_msg: <>
 }
 ```
 ```
 HTTP 1.1 ... 
 {  
-    err_msg: <>
+  err_msg: <>
 }
 ```
 
@@ -314,13 +314,13 @@ HTTP 1.1 ...
  ```  
 DELETE twitter/tweet
 {
-      id: 1234
+  id: 1234
 }
 ```
 **Example Response**:
 ```
 HTTP 1.1 200 OK
 {  
-    ...
+  ...
 }  
 ```
