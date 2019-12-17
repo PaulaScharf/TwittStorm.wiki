@@ -1,11 +1,10 @@
-# TwittStorm API
+# TwittStorm TwittStorm
 
-TwittStorm API is an API to interact with our TwittStorm server.
 
 
 ### Base URL  
 
-Base URL of the API is http://localhost:3000/api/v1
+Base URL of the App is http://localhost:3000/
 
 ## Map [/map]
 
