@@ -131,6 +131,19 @@ DELETE twitter/tweet
       id: 1234
 }
 ```
+**Example Response**:
+```
+HTTP 1.1 200 OK
+{  
+    ...
+}  
+``` 
+  
+DELETE twitter/tweet
+{
+      id: 1234
+}
+```
 
 ---
 # 2 Precipitation radar (DWD)
@@ -223,6 +236,12 @@ HTTP 1.1 ...
 **Example Request**:
  ```  
 GET /radar/rw/dwd
+```
+**Example Response**:
+```  
+HTTP 1.1 200 OK
+{
+}
 ```
 
 ---
