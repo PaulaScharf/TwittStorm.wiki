@@ -1,185 +1,32 @@
 # 0 Preface  
 Version 0.1
 
+This is the API for our TwittStorm - dynamic weather data system. It consists of our three main data parts: social media data from Twitter, precipitation radar data from the DWD and severe weather events and warning data also from the DWD.
+
 ### Base URL
-Base URL of the API is http://localhost:3000/api/internal
-
+Base URL of the API is http://localhost:3000/api/[...]
+All other URLs in this document depend on this root URL and need to be added to the end of this base URL ([...]).
 ---
-# 1 Database
 
-## 1.1 Save items   
+# 1 Tweets
 
-**Status**: specified / implemented  
+## 1.1 getting tweets 
 
-**Request**: 
-```  
-POST db/add
-{
-   [
-      {
-         <attributes of an item>
-      },
-      {
-         <attributes of another item>
-      },
-      ...
-   ]
-}
-```  
-
-**Response**:   
-*On success*:  
-```
-HTTP 1.1 200 OK
-{  
-    error: 0,  
-    msg: "items saved."  
-}  
-```   
-*On error*:  
-show error-page
-
-**Example Request**: 
-```  
-POST db/add
-{
-   [
-      {
-         name: "Pete"
-      }
-   ]
-}
-``` 
-
-## 1.2 Read items (with a query)
-
-**Status**: specified / implemented  
-
-**Request**: 
-```  
-POST db/get
-{
-   <attribute for query>:<value>,
-   ...
-}
-```   
-
-**Response**:   
-*On success*:  
-```
-HTTP 1.1 200 OK
-{
-   {
-       <item 1>
-   },
-   ...
-   {
-        <item n>
-   }
-}
-```  
-*On error*:  
-show error-page
-  
-**Example Request**: 
-```  
-POST db/get
-{
-   type: "Tweet"
-}
-``` 
-## 1.3 Delete items
-
-**Status**: specified / implemented  
-
-**Request**: 
-```
-DELETE db/delete
-{
-   <attribute for query>:<value>,
-   ...
-   <operator>:<condition>,
-   ...
-}
-```
-
-**Response**:   
-*On success*:  
-```
-HTTP 1.1 200 OK
-```  
-
-*On error*:  
-show error-page  
-
-**Example Request**: 
-```  
-DELETE db/delete
-{
-   _id:"1234"
-}
-``` 
-## 1.4 Update items
-
-**Status**: specified / implemented  
-
-**Request**: 
-```
-PUT db/update
-{
-   query: 
-   {
-       <attribute for query>:<value>,
-       ...
-       <operator>:<condition>,
-       ...
-   },
-   update: 
-   {
-       <attribute which is to be updated>:<new value>,
-       ... 
-       <operator>:<condition>,
-       ...
-   }
-}
-```
-
-**Response**:   
-*On success*:  
-```
-HTTP 1.1 200 OK
-```  
-
-*On error*:  
-show error-page  
-
-**Example Request**: 
-```  
-PUT db/update
-{
-   query:
-      {
-        _id: _id
-      },
-    update:
-      {
-        "$push": '{"timestamps": 1234}'
-      }
-}
-```
----
-# 2 Twitter
-
-## 2.1 Search API   
+This endpoint searches for tweets for a specified polygon at a given time for a certain type of weather (e.g. ‘snow’ or ‘heavy rain’).
 
 **Status**: Not specified / Prototype implemented  
 
-**Request**: 
+**Request**:
+even though this is a POST method, it is GETting tweets as a response.
 ```  
-POST twitter/search
+POST /twitter/tweets
 {
-   <attribute for query>:<value>,
-   ...
+   twitterSearchQuery: {
+    geometry: <geoJson>
+    searchWords: [<searchWord>, <searchWord>,...]
+},
+   eventID:<value>,
+   currentTimestamp:<value>
 }
 ```  
 
@@ -199,26 +46,89 @@ HTTP 1.1 200 OK
 }  
 ```   
 *On error*:  
-show Error-page  
+HTTP 1.1 500 
+{  
+    err_msg: <>
+}
 
-**Example Request**: 
+HTTP 1.1 ...
+{  
+    err_msg: <>
+}
+
+HTTP 1.1 ... 
+{  
+    err_msg: <>
+}
+
+**Example Request**:
  ```  
-POST twitter/search
+POST twitter/tweets
 {
-   q: "jesus",
+   
    ...
 }
-``` 
----
-# 3 Precipitation radar (DWD)
+```
 
-## 3.1 GET raster polygons
+## 1.2 delete tweet
 
-**Status**: Not specified / Prototype implemented  
+This endpoint deletes an individual tweet.
 
-**Request**: 
+**Status**: Not specified / not implemented  
+
+**Request**:
+
 ```  
-GET /raster/{radarProduct}/{classification}
+DELETE /twitter/tweet
+{
+   _id: <id>
+}
+```  
+
+**Response**:   
+*On success*:  
+```
+HTTP 1.1 200 OK
+{  
+    ...
+}  
+```   
+*On error*:  
+HTTP 1.1 500 
+{  
+    err_msg: <>
+}
+
+HTTP 1.1 ...
+{  
+    err_msg: <>
+}
+
+HTTP 1.1 ... 
+{  
+    err_msg: <>
+}
+
+**Example Request**:
+ ```  
+DELETE twitter/tweets
+{
+      _id: 1234
+}
+```
+
+---
+# 2 Precipitation radar (DWD)
+
+This endpoint returns precipitation radar data from the DWD in JSON format containing i.a. classified polygons.
+
+## 2.1 GET precipitation data
+
+**Status**: Prototype implemented  
+
+**Request**:
+```  
+GET /radar/{radarProduct}/{classification}
 ```  
 + Parameters
     + radarProduct (string) short radar product code; see documentation: https://www.dwd.de/DE/leistungen/radolan/produktuebersicht/radolan_produktuebersicht_pdf.pdf?__blob=publicationFile&v=7
@@ -235,47 +145,129 @@ GET /raster/{radarProduct}/{classification}
 ```
 HTTP 1.1 200 OK
 {
-    "type": "PrecipitationRadar",
-    "rasterMeta": ...,
-    "classBorders": ...,
-    "geometry": {
-        "type": "FeatureCollection",
-        "features": [
-            {
-                "type": "Feature",
-                "properties": {
-                "class": object.class
-                },
-                "geometry": {
-                    "type": "Polygon",
-                    "coordinates": [
-                    ...
-                    ]
-                }
-            },
-            {
-                "type": "Feature",
-                "properties": {
-                "class": object.class
-                },
-                "geometry": {
-                    "type": "Polygon",
-                    "coordinates": [
-                    ...
-                    ]
-                }
-            } 
-        ]
+   "type":"RainRadar",
+   "rasterMeta": {
+   "filename":"/tmp/Rtmpb9KWdz/raa01-sf_10000-1912171050-dwd---bin",
+   "date":"2019-12-17 10:50:00",
+   "product":"SF",
+   "location":"10000",
+   "id_vs":"VS",
+   "radolan_version":"   2.21.0",
+   "precision":0.1,
+   "interval_minutes":1440,
+   "dim":[900,900],
+   "radius_format":" 3",
+    "radars": [
+"asb","boo","ros","hnr","umd","pro","ess","fld","drs","neu","nhb","oft","eis","tur","isn","fbg","mem"
+                  ],
+"radarn": [
+                   "asb 24","boo 22","drs 24","eis 24","ess 24","fbg 24","fld 24","hnr 24","isn 24","mem 24","neu 24","nhb 24","oft 24","pro 24","ros 24","tur 24","umd 24"
+               ]
+                       },
+"classBorders": {
+"classes": [
+                   [0,6,1],
+                   [6,24,2],
+                   [24,120,3],
+                   [120,10000,4]
+                ]
+                         },
+"geometry": {
+"type":"FeatureCollection",
+"features": [
+                       {
+"type":"Feature",
+"properties":{"class":2},
+"geometry":{
+"type":"Polygon",
+"coordinates":[[[11.8363,54.8797],[11.8635,54.8797],[11.8635,54.8711],[11.8363,54.8711],[11.8363,54.8797]]]}},
+{
+"type":"Feature",
+"properties":{"class":2},
+"geometry":{
+"type":"Polygon",
+"coordinates":[[[10.7075,54.6657],[10.7211,54.6657],[10.7211,54.6571],[10.7075,54.6571],[10.7075,54.6657]]]}},
+```
+
+
+*On error*:  
+HTTP 1.1 500 
+{  
+    err_msg: <>
+}
+
+HTTP 1.1 ...
+{  
+    err_msg: <>
+}
+
+HTTP 1.1 ... 
+{  
+    err_msg: <>
+}
+
+**Example Request**:
+ ```  
+GET /radar/rw/dwd
+```
+
+---
+# 3 Severe weather warnings (DWD)
+
+This endpoint returns severe weather warning data from the DWD on local authority level in JSON format.
+
+## 3.1 GET severe weather warnings
+
+**Status**: Not specified / Prototype implemented  
+
+**Request**:
+```  
+GET /warnings/{timestamp}
+```  
++ Parameters
+    + timestamp (int) a timestamp as Epoch milliseconds
+
+**Response**:   
+*On success*:  
+```
+HTTP 1.1 200 OK
+{
+    "type": "SevereWeatherWarnings",
+    "events": {
+[
+{
+    _id: <id>,
+type: "Unwetter",
+dwd_id: <dwd_id>,
+timestamps: [<timestamp>, <timestamp>, ...],
+geometry: <geoJson>,
+properties: {
+    <property>: <value>,
+    ...
+}
+},
+...
+                ]
     }
 }  
 ```   
 *On error*:  
-show Error-page  
+ HTTP 1.1 500 
+{  
+    err_msg: <>
+}
 
-**Example Request**: 
+HTTP 1.1 ...
+{  
+    err_msg: <>
+}
+
+HTTP 1.1 ... 
+{  
+    err_msg: <>
+}
+
+**Example Request**:
  ```  
-GET /raster/rw/quantiles
-``` 
-
----
-# 4 Unwetter (DWD)
+GET /warnings/1576582478501 
+```
