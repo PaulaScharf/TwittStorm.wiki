@@ -23,9 +23,9 @@ even though this is a POST method, it is GETting tweets as a response.
 POST /twitter/tweets
 {
    twitterSearchQuery: {
-    geometry: <geoJson>
-    searchWords: [<searchWord>, <searchWord>,...]
-},
+     geometry: <geoJson>
+     searchWords: [<searchWord>, <searchWord>,...]
+   },
    eventID:<value>,
    currentTimestamp:<value>
 }
