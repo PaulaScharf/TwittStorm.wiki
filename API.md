@@ -8,7 +8,7 @@ It consists of our three main data parts:
 3. social media data from Twitter
 
 ### Base URL  
-Base URL of the API is http://localhost:3000/api/ [...]
+The Base URL of the API is http://localhost:3000/api/ [...]
 All other URLs in this document depend on this root URL and need to be added to the end of this base URL ([...]).
 
 ---
