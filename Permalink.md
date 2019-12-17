@@ -86,6 +86,30 @@ HTTP 200
 ``` 
 
 ---
+## Configuration [/config]
+
+**Request:**
+```
+GET /config
+```
+
+**Response:** 200 (application/json)
+
+```
+HTTP 200
+{
+  ...
+}
+```
+**Example Request:**
+``` 
+``` 
+
+**Example Response:**
+``` 
+``` 
+
+---
 ## Help-page [/help]
 
 **Request:**
