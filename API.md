@@ -189,7 +189,7 @@ HTTP 1.1 200 OK
 ---
 # 3 Tweets
 
-## 3.1 POST/GET (?) tweets 
+## 3.1 POST to get tweets 
 
 This endpoint searches for tweets for a specified polygon at a given time for a certain type of weather (e.g. ‘snowfall’ or ‘heavy rain’).
 
