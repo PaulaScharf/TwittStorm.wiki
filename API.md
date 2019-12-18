@@ -196,7 +196,7 @@ This endpoint searches for tweets for a specified polygon at a given time for a 
 **Status**: Not specified / Prototype implemented  
 
 **Request**:
-Even though this is a POST method, it is GETting tweets as a response.
+Even though this is a POST method, it is getting tweets as a response.
 ```  
 POST /twitter/tweets
 {
