@@ -42,8 +42,12 @@ HTTP 1.1 200 OK
         "timestamps": [<timestamp>, <timestamp>, ...],
         "geometry": <geoJSON>,
         "properties": {
-          <property>: <value>,
+          <event>: <value>,
+          <ec_ii>: <value>,
           ...
+          <onset>: <timestamp>,
+          <effective>: <timestamp>,
+          <expires>: <timestamp>
           }
       },
       ...
