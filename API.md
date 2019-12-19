@@ -329,3 +329,37 @@ HTTP 1.1 200 OK
   ...
 }  
 ```
+
+# 4 Config
+
+This endpoint updates the config
+
+## 1.1 POST config
+
+**Status**: Not specified / Prototype implemented  
+
+**Request**:
+```  
+POST /config/
+{
+   "map.center": <array with two elements (x and y extent)>
+   "map.zoom": <zoomlevel>
+   "max_age_tweets": <milliseconds>
+}
+```  
+
+**Response**:   
+*On success*:  
+```
+HTTP 1.1 200 OK
+{
+  "msg": "success"
+}
+```   
+*On error*:
+```  
+ HTTP 1.1 500 
+{  
+  err_msg: <>
+}
+```
