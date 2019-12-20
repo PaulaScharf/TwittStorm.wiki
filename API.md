@@ -342,9 +342,10 @@ This endpoint updates the config
 ```  
 POST /config/
 {
-   "map.center": <array with two elements (x and y extent)>
-   "map.zoom": <zoomlevel>
-   "max_age_tweets": <milliseconds>
+   "map.center": <array with two elements (x and y extent)>,
+   "map.zoom": <zoomlevel>,
+   "max_age_tweets": <milliseconds>,
+   "current_time": <epoch timestamp>
 }
 ```  
 
@@ -363,3 +364,12 @@ HTTP 1.1 200 OK
   err_msg: <>
 }
 ```
+**Example Request**:
+ ```  
+POST /config/
+{
+  "current_time": 500000
+}
+```
+note:
+If you put in different attributes than the ones specified (map.zoom, max_age_tweets,...), they will be ignored.
