@@ -389,13 +389,8 @@ HTTP 1.1 200 OK
 ```
 **Example Request**:
  ```  
-POST /config/
-{
-  "current_time": 500000
-}
+GET /previousWeather/rainRadar/1576847372
 ```
-note:
-If you put in different attributes than the ones specified (map.zoom, max_age_tweets,...), they will be ignored.
 ---
 
 # 5 Config
