@@ -329,12 +329,80 @@ HTTP 1.1 200 OK
   ...
 }  
 ```
+---
+# 4 Animation
 
-# 4 Config
+This endpoint retrieves past weather information. It will retrieve weather info for up to 10 old timestamps that are at most 50 minutes old.
+## 4.1 GET previousWeather
+
+**Status**: Not specified / Prototype implemented  
+
+**Request**:
+```  
+GET /previousWeather/{wType}/{currentTimestamp}
+```  
++ Parameters
+   + wType (String) - weather type (either "SevereWeatherWarnings" or "rainRadar")
+   + currentTimestamp (number) - current time as epoch timestamp
+
+**Response**:   
+*On success*:  
+```
+HTTP 1.1 200 OK
+{
+   "type": "SevereWeatherWarnings" || "rainRadar",
+   <timestamp 1>: [
+       {
+            "_id": <id>,
+            "type": "Unwetter" || "Radar",
+            ...
+       },
+       {
+            "_id": <id>,
+            "type": "Unwetter" || "Radar",
+            ...
+       },
+       ...
+   ],
+   ...
+   <timestamp 10>: [
+       {
+            "_id": <id>,
+            "type": "Unwetter" || "Radar",
+            ...
+       },
+       {
+            "_id": <id>,
+            "type": "Unwetter" || "Radar",
+            ...
+       },
+       ...
+   ]
+}
+```   
+*On error*:
+```  
+ HTTP 1.1 500 
+{  
+  err_msg: <>
+}
+```
+**Example Request**:
+ ```  
+POST /config/
+{
+  "current_time": 500000
+}
+```
+note:
+If you put in different attributes than the ones specified (map.zoom, max_age_tweets,...), they will be ignored.
+---
+
+# 5 Config
 
 This endpoint updates the config
 
-## 1.1 POST config
+## 5.1 POST config
 
 **Status**: Not specified / Prototype implemented  
 
