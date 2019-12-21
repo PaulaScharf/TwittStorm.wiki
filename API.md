@@ -208,7 +208,7 @@ POST /twitter/tweets
     geometry: <geoJson>
     searchWords: [<searchWord>, <searchWord>,...]
   },
-  eventID: <value>,
+  dwd_id: <value>,
   currentTimestamp: <value>
 }
 ```  
