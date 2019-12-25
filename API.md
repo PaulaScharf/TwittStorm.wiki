@@ -293,29 +293,29 @@ DELETE /twitter/tweet
 *On success*:  
 ```
 HTTP 1.1 200 OK
-{  
-  ...
-}  
 ```   
 *On error*:
-```
-HTTP 1.1 500 
+- in case the reqest attributes contain errors
+```  
+ HTTP 1.1 422
 {  
-  err_msg: <>
+  err_msg: <error message:string>
 }
-```
-```
-HTTP 1.1 ...
+```  
+- in case of a server error
+```  
+ HTTP 1.1 500
 {  
-  err_msg: <>
+  err_msg: <error message:string>
 }
-```
-```
-HTTP 1.1 ... 
+``` 
+- in case of not found
+```  
+ HTTP 1.1 404
 {  
-  err_msg: <>
+  err_msg: "Not found"
 }
-```
+```  
 
 **Example Request**:
  ```  
@@ -327,9 +327,6 @@ DELETE twitter/tweet
 **Example Response**:
 ```
 HTTP 1.1 200 OK
-{  
-  ...
-}  
 ```
 ---
 # 4 Animation
