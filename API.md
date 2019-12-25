@@ -6,6 +6,8 @@ This documentation consists of our three main data parts:
 1. severe weather warning events from the DWD
 2. precipitation radar data from the DWD
 3. social media data from Twitter
+4. animation
+5. configuration
 
 ### Base URL  
 The Base URL of the API is http://localhost:3000/api/ [...]
@@ -381,12 +383,27 @@ HTTP 1.1 200 OK
 }
 ```   
 *On error*:
+- in case the reqest attributes contain errors
 ```  
- HTTP 1.1 500 
+ HTTP 1.1 422
 {  
-  err_msg: <>
+  err_msg: <error message:string>
 }
-```
+```  
+- in case of a server error
+```  
+ HTTP 1.1 500
+{  
+  err_msg: <error message:string>
+}
+``` 
+- in case of not found
+```  
+ HTTP 1.1 404
+{  
+  err_msg: "Not found"
+}
+```  
 **Example Request**:
  ```  
 GET /previousWeather/rainRadar/1576847372
