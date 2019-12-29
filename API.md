@@ -76,6 +76,9 @@ HTTP 1.1 200 OK
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
+{
+   err_msg: "Not Found"
+}
 ```  
 
 **Example Request**:
@@ -179,6 +182,9 @@ HTTP 1.1 200 OK
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
+{
+   err_msg: "Not Found"
+}
 ```  
 
 **Example Request**:
@@ -250,6 +256,9 @@ HTTP 1.1 200 OK
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
+{
+   err_msg: "Not Found"
+}
 ```  
 
 **Example Request**:
@@ -313,6 +322,9 @@ HTTP 1.1 200 OK
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
+{
+   err_msg: "Not Found"
+}
 ```  
 
 **Example Request**:
@@ -395,6 +407,9 @@ HTTP 1.1 200 OK
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
+{
+   err_msg: "Not Found"
+}
 ```  
 **Example Request**:
  ```  
@@ -447,6 +462,9 @@ HTTP 1.1 200 OK
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
+{
+   err_msg: "Not Found"
+}
 ```  
 **Example Request**:
  ```  
