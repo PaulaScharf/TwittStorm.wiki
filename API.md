@@ -76,23 +76,6 @@ HTTP 1.1 200 OK
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
-<!-- Project: TwittStorm, Geosoftware 2, WiSe 2019/2020 -->
-<!-- Authors: Jonathan Bahlmann, Katharina Poppinga, Benjamin Rieke, Paula Scharf -->
-
-<h1>Not Found</h1>
-<h2>404</h2>
-<pre>NotFoundError: Not Found
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\app.js:198:8
-    at Layer.handle [as handle_request] (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\layer.js:95:5)
-    at trim_prefix (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:317:13)
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:284:7
-    at Function.process_params (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:335:12)
-    at next (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:275:10)
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:635:15
-    at next (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:260:14)
-    at Function.handle (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:174:3)
-    at router (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:47:12)</pre>
-
 ```  
 
 **Example Request**:
@@ -196,23 +179,6 @@ HTTP 1.1 200 OK
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
-<!-- Project: TwittStorm, Geosoftware 2, WiSe 2019/2020 -->
-<!-- Authors: Jonathan Bahlmann, Katharina Poppinga, Benjamin Rieke, Paula Scharf -->
-
-<h1>Not Found</h1>
-<h2>404</h2>
-<pre>NotFoundError: Not Found
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\app.js:198:8
-    at Layer.handle [as handle_request] (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\layer.js:95:5)
-    at trim_prefix (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:317:13)
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:284:7
-    at Function.process_params (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:335:12)
-    at next (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:275:10)
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:635:15
-    at next (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:260:14)
-    at Function.handle (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:174:3)
-    at router (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:47:12)</pre>
-
 ```  
 
 **Example Request**:
@@ -284,23 +250,6 @@ HTTP 1.1 200 OK
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
-<!-- Project: TwittStorm, Geosoftware 2, WiSe 2019/2020 -->
-<!-- Authors: Jonathan Bahlmann, Katharina Poppinga, Benjamin Rieke, Paula Scharf -->
-
-<h1>Not Found</h1>
-<h2>404</h2>
-<pre>NotFoundError: Not Found
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\app.js:198:8
-    at Layer.handle [as handle_request] (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\layer.js:95:5)
-    at trim_prefix (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:317:13)
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:284:7
-    at Function.process_params (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:335:12)
-    at next (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:275:10)
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:635:15
-    at next (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:260:14)
-    at Function.handle (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:174:3)
-    at router (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:47:12)</pre>
-
 ```  
 
 **Example Request**:
@@ -364,23 +313,6 @@ HTTP 1.1 200 OK
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
-<!-- Project: TwittStorm, Geosoftware 2, WiSe 2019/2020 -->
-<!-- Authors: Jonathan Bahlmann, Katharina Poppinga, Benjamin Rieke, Paula Scharf -->
-
-<h1>Not Found</h1>
-<h2>404</h2>
-<pre>NotFoundError: Not Found
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\app.js:198:8
-    at Layer.handle [as handle_request] (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\layer.js:95:5)
-    at trim_prefix (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:317:13)
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:284:7
-    at Function.process_params (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:335:12)
-    at next (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:275:10)
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:635:15
-    at next (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:260:14)
-    at Function.handle (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:174:3)
-    at router (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:47:12)</pre>
-
 ```  
 
 **Example Request**:
@@ -463,23 +395,6 @@ HTTP 1.1 200 OK
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
-<!-- Project: TwittStorm, Geosoftware 2, WiSe 2019/2020 -->
-<!-- Authors: Jonathan Bahlmann, Katharina Poppinga, Benjamin Rieke, Paula Scharf -->
-
-<h1>Not Found</h1>
-<h2>404</h2>
-<pre>NotFoundError: Not Found
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\app.js:198:8
-    at Layer.handle [as handle_request] (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\layer.js:95:5)
-    at trim_prefix (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:317:13)
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:284:7
-    at Function.process_params (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:335:12)
-    at next (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:275:10)
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:635:15
-    at next (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:260:14)
-    at Function.handle (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:174:3)
-    at router (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:47:12)</pre>
-
 ```  
 **Example Request**:
  ```  
@@ -532,23 +447,6 @@ HTTP 1.1 200 OK
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
-<!-- Project: TwittStorm, Geosoftware 2, WiSe 2019/2020 -->
-<!-- Authors: Jonathan Bahlmann, Katharina Poppinga, Benjamin Rieke, Paula Scharf -->
-
-<h1>Not Found</h1>
-<h2>404</h2>
-<pre>NotFoundError: Not Found
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\app.js:198:8
-    at Layer.handle [as handle_request] (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\layer.js:95:5)
-    at trim_prefix (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:317:13)
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:284:7
-    at Function.process_params (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:335:12)
-    at next (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:275:10)
-    at C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:635:15
-    at next (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:260:14)
-    at Function.handle (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:174:3)
-    at router (C:\Users\paula\OneDrive\Dokumente\NotFun\Studium\5. Semester\Geosoftware 2\TwittStorm\node_modules\express\lib\router\index.js:47:12)</pre>
-
 ```  
 **Example Request**:
  ```  
