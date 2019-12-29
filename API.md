@@ -59,24 +59,27 @@ HTTP 1.1 200 OK
 }
 ```   
 *On error*:
+- in case the reqest attributes contain errors
 ```  
- HTTP 1.1 500 
+ HTTP 1.1 422
 {  
-  err_msg: <>
+  err_msg: <error message:string>
 }
-```
-```
-HTTP 1.1 ...
+```  
+- in case of a server error
+```  
+ HTTP 1.1 500
 {  
-  err_msg: <>
+  err_msg: <error message:string>
 }
-```
-```
-HTTP 1.1 ... 
+``` 
+- in case of not found
+```  
+ HTTP 1.1 404
 {  
-  err_msg: <>
+  err_msg: "Not found"
 }
-```
+```  
 
 **Example Request**:
  ```  
@@ -162,24 +165,27 @@ HTTP 1.1 200 OK
 ```
 
 *On error*:
+- in case the reqest attributes contain errors
+```  
+ HTTP 1.1 422
+{  
+  err_msg: <error message:string>
+}
+```  
+- in case of a server error
+```  
+ HTTP 1.1 500
+{  
+  err_msg: <error message:string>
+}
 ``` 
-HTTP 1.1 500 
+- in case of not found
+```  
+ HTTP 1.1 404
 {  
-  err_msg: <>
+  err_msg: "Not found"
 }
-```
-```
-HTTP 1.1 ...
-{  
-  err_msg: <>
-}
-```
-```
-HTTP 1.1 ... 
-{  
-  err_msg: <>
-}
-```
+```  
 
 **Example Request**:
 ```  
@@ -202,8 +208,7 @@ This endpoint searches for tweets for a specified polygon at a given time for a 
 
 **Status**: Not specified / Prototype implemented  
 
-**Request**:
-Even though this is a POST method, it is getting tweets as a response.
+**Request**:  
 ```  
 POST /twitter/tweets
 {
@@ -215,6 +220,7 @@ POST /twitter/tweets
   currentTimestamp: <value>
 }
 ```  
+Note: _Even though this is a POST method, it is getting tweets as a response._
 
 **Response**:   
 *On success*:  
@@ -233,24 +239,27 @@ HTTP 1.1 200 OK
 ```
   
 *On error*:
-```
-HTTP 1.1 500 
+- in case the reqest attributes contain errors
+```  
+ HTTP 1.1 422
 {  
-  err_msg: <>
+  err_msg: <error message:string>
 }
-```
-```
-HTTP 1.1 ...
+```  
+- in case of a server error
+```  
+ HTTP 1.1 500
 {  
-  err_msg: <>
+  err_msg: <error message:string>
 }
-```
-```
-HTTP 1.1 ... 
+``` 
+- in case of not found
+```  
+ HTTP 1.1 404
 {  
-  err_msg: <>
+  err_msg: "Not found"
 }
-```
+```  
 
 **Example Request**:
 ```  
@@ -436,12 +445,27 @@ HTTP 1.1 200 OK
 }
 ```   
 *On error*:
+- in case the reqest attributes contain errors
 ```  
- HTTP 1.1 500 
+ HTTP 1.1 422
 {  
-  err_msg: <>
+  err_msg: <error message:string>
 }
-```
+```  
+- in case of a server error
+```  
+ HTTP 1.1 500
+{  
+  err_msg: <error message:string>
+}
+``` 
+- in case of not found
+```  
+ HTTP 1.1 404
+{  
+  err_msg: "Not found"
+}
+```  
 **Example Request**:
  ```  
 POST /config/
