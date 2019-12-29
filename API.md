@@ -2,12 +2,12 @@
 Version 0.1
 
 This is the API documentation for our TwittStorm - dynamic weather data system.  
-This documentation consists of our three main data parts:
-[1. severe weather warning events from the DWD](https://github.com/PaulaScharf/TwittStorm/wiki/API#1-severe-weather-warnings-dwd)
-[2. precipitation radar data from the DWD](https://github.com/PaulaScharf/TwittStorm/wiki/API#2-precipitation-radar-dwd)
-[3. social media data from Twitter](https://github.com/PaulaScharf/TwittStorm/wiki/API#3-tweets)
-[4. animation](https://github.com/PaulaScharf/TwittStorm/wiki/API#4-animation)
-[5. configuration](https://github.com/PaulaScharf/TwittStorm/wiki/API#5-config)
+This documentation consists of our three main data parts:  
+[1. severe weather warning events from the DWD](https://github.com/PaulaScharf/TwittStorm/wiki/API#1-severe-weather-warnings-dwd)  
+[2. precipitation radar data from the DWD](https://github.com/PaulaScharf/TwittStorm/wiki/API#2-precipitation-radar-dwd)  
+[3. social media data from Twitter](https://github.com/PaulaScharf/TwittStorm/wiki/API#3-tweets)  
+[4. animation](https://github.com/PaulaScharf/TwittStorm/wiki/API#4-animation)  
+[5. configuration](https://github.com/PaulaScharf/TwittStorm/wiki/API#5-config)  
 
 ### Base URL  
 The Base URL of the API is http://localhost:3000/api/ [...]
