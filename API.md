@@ -183,7 +183,7 @@ HTTP 1.1 200 OK
 ```  
  HTTP 1.1 404 Not Found
 {
-   err_msg: "Not Found"
+   err_msg: "Parameters are not valid"
 }
 ```  
 
@@ -408,7 +408,7 @@ HTTP 1.1 200 OK
 ```  
  HTTP 1.1 404 Not Found
 {
-   err_msg: "Not Found"
+   err_msg: "Parameters are not valid"
 }
 ```  
 **Example Request**:
