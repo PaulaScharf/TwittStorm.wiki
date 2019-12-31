@@ -45,12 +45,12 @@ HTTP 1.1 200 OK
         "timestamps": [<timestamp>, <timestamp>, ...],
         "geometry": <geoJSON>,
         "properties": {
-          <event>: <value>,
-          <ec_ii>: <value>,
+          "event": <value>,
+          "ec_ii": <value>,
           ...
-          <onset>: <timestamp>,
-          <effective>: <timestamp>,
-          <expires>: <timestamp>
+          "onset": <timestamp>,
+          "effective": <timestamp>,
+          "expires": <timestamp>
           }
       },
       ...
