@@ -36,7 +36,7 @@ GET /warnings/{timestamp}
 HTTP 1.1 200 OK
 {
   "type": "SevereWeatherWarnings",
-  "events": {
+  "events":
     [
       {
         "_id": <id>,
@@ -55,7 +55,6 @@ HTTP 1.1 200 OK
       },
       ...
     ]
-  }
 }
 ```   
 *On error*:
