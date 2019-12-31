@@ -68,7 +68,7 @@ HTTP 1.1 200 OK
 ```  
 - in case of a server error
 ```  
- HTTP 1.1 500
+ HTTP 1.1 500 Internal Server Error
 {  
   err_msg: <error message:string>
 }
@@ -174,7 +174,7 @@ HTTP 1.1 200 OK
 ```  
 - in case of a server error
 ```  
- HTTP 1.1 500
+ HTTP 1.1 500 Internal Server Error
 {  
   err_msg: <error message:string>
 }
@@ -248,7 +248,7 @@ HTTP 1.1 200 OK
 ```  
 - in case of a server error
 ```  
- HTTP 1.1 500
+ HTTP 1.1 500 Internal Server Error
 {  
   err_msg: <error message:string>
 }
@@ -314,7 +314,7 @@ HTTP 1.1 200 OK
 ```  
 - in case of a server error
 ```  
- HTTP 1.1 500
+ HTTP 1.1 500 Internal Server Error
 {  
   err_msg: <error message:string>
 }
@@ -399,7 +399,7 @@ HTTP 1.1 200 OK
 ```  
 - in case of a server error
 ```  
- HTTP 1.1 500
+ HTTP 1.1 500 Internal Server Error
 {  
   err_msg: <error message:string>
 }
@@ -454,7 +454,7 @@ HTTP 1.1 200 OK
 ```  
 - in case of a server error
 ```  
- HTTP 1.1 500
+ HTTP 1.1 500 Internal Server Error
 {  
   err_msg: <error message:string>
 }
