@@ -2,10 +2,10 @@
  
 This is the Permalink documentation for our TwittStorm - dynamic weather data system.  
 This documentation consists of our four main pages (animation as page?):
-1. Map
-2. Animation
-3. Configuration
-4. User documentation
+[1. Map](https://github.com/PaulaScharf/TwittStorm/wiki/Permalink#1-map-map)  
+[2. Animation](https://github.com/PaulaScharf/TwittStorm/wiki/Permalink#2-animation-of-last-timesteps-animation)
+[3. Configuration](https://github.com/PaulaScharf/TwittStorm/wiki/Permalink#3-configuration-config)
+[4. User documentation](https://github.com/PaulaScharf/TwittStorm/wiki/Permalink#4-user-documentation--help-help)
 
 ### Base URL  
 
