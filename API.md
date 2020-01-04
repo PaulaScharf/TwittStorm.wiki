@@ -58,7 +58,7 @@ HTTP 1.1 200 OK
 }
 ```   
 *On error*:
-- in case the reqest attributes contain errors
+- in case the request attributes contain errors
 ```  
  HTTP 1.1 422
 {  
@@ -164,7 +164,7 @@ HTTP 1.1 200 OK
 ```
 
 *On error*:
-- in case the reqest attributes contain errors
+- in case the request attributes contain errors
 ```  
  HTTP 1.1 422
 {  
@@ -238,7 +238,7 @@ HTTP 1.1 200 OK
 ```
   
 *On error*:
-- in case the reqest attributes contain errors
+- in case the request attributes contain errors
 ```  
  HTTP 1.1 422
 {  
@@ -304,7 +304,7 @@ DELETE /twitter/tweet
 HTTP 1.1 200 OK
 ```   
 *On error*:
-- in case the reqest attributes contain errors
+- in case the request attributes contain errors
 ```  
  HTTP 1.1 422
 {  
@@ -351,7 +351,7 @@ GET /previousWeather/{wType}/{currentTimestamp}
 ```  
 + Parameters
    + wType (String) - weather type (either "SevereWeatherWarnings" or "rainRadar")
-   + currentTimestamp (number) - current time as epoch timestamp
+   + currentTimestamp (number) - current time as Epoch timestamp
 
 **Response**:   
 *On success*:  
@@ -389,7 +389,7 @@ HTTP 1.1 200 OK
 }
 ```   
 *On error*:
-- in case the reqest attributes contain errors
+- in case the request attributes contain errors
 ```  
  HTTP 1.1 422
 {  
@@ -431,7 +431,7 @@ POST /config/
    "map.center": <array with two elements (x and y extent)>,
    "map.zoom": <zoomlevel>,
    "max_age_tweets": <milliseconds>,
-   "current_time": <epoch timestamp>
+   "current_time": <Epoch timestamp>
 }
 ```  
 
@@ -444,7 +444,7 @@ HTTP 1.1 200 OK
 }
 ```   
 *On error*:
-- in case the reqest attributes contain errors
+- in case the request attributes contain errors
 ```  
  HTTP 1.1 422
 {  
