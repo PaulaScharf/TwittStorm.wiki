@@ -94,7 +94,7 @@ HTTP 1.1 200 OK
 ---
 # 2 Precipitation radar (DWD)
 
-This endpoint returns precipitation radar data from the DWD in JSON format containing i.a. classified polygons.
+This endpoint returns precipitation radar data from the DWD in JSON format containing i.a. classified polygons. The data is classified using the definition from the DWD: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906
 
 ## 2.1 GET precipitation data
 
@@ -102,7 +102,7 @@ This endpoint returns precipitation radar data from the DWD in JSON format conta
 
 **Request**:
 ```  
-GET /radar/{radarProduct}/{classification}
+GET /radar/{radarProduct}/latest
 ```  
 + Parameters
     + radarProduct (String) - short radar product code;  
@@ -110,10 +110,6 @@ GET /radar/{radarProduct}/{classification}
         + 'ry'&nbsp;&nbsp;sum of / every &nbsp;5 minutes
         + 'rw'&nbsp;sum of / every 60 minutes
         + 'sf'&nbsp;&nbsp;sum of / every 24 hours
-    + classification (String) - classification method
-        + 'quartiles':&nbsp;&nbsp;statistical [min - 25%, 25% - median, median - 75%, 75% - max]
-        + 'dwd':&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;using DWD definition of classes: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906
-
 
 **Response**:   
 *On success*:  
