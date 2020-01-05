@@ -184,7 +184,7 @@ HTTP 1.1 200 OK
 
 **Example Request**:
 ```  
-GET /radar/rw/dwd
+GET /radar/rw/latest
 ```
 **Example Response**:
 ```  
