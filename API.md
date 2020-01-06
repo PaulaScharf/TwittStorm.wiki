@@ -82,13 +82,60 @@ HTTP 1.1 200 OK
 
 **Example Request**:
  ```  
-GET /warnings/1576582478501 
+GET /warnings/1578299486217
 ```
 **Example Response**:
 ```  
 HTTP 1.1 200 OK
 {
-  ...
+  "type":"severeWeatherWarnings",
+  "1578299486217": [
+     {
+        "_id":"5e12f05e2276022aa43b2fb6",
+        "type":"unwetter",
+        "dwd_id":"2.49.0.1.276.0.DWD.PVW.1578296520000.138ed431-3d4b-4931-bfb7-33f960924eee.DEU",
+        "timestamps":[1578299486217,1578299912201],
+        "geometry": [...]
+        "properties": {
+            "event":"NEBEL",
+            "ec_ii":"59",
+            "responseType":"Prepare",
+            "urgency":"Immediate",
+            "severity":"Minor",
+            "certainty":"Likely",
+            "description":"Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.",
+            "instruction":null,
+            "sent":1578296520000,
+            "onset":1578280140000,
+            "effective":1578296520000,
+            "expires":1578301200000
+        }
+     },
+     ...
+  ], "1578299912201": [
+     {
+        "_id":"5e12f05e2276022aa43b2fb6",
+        "type":"unwetter",
+        "dwd_id":"2.49.0.1.276.0.DWD.PVW.1578296520000.138ed431-3d4b-4931-bfb7-33f960924eee.DEU",
+        "timestamps":[1578299486217,1578299912201],
+        "geometry": [...],
+        "properties":{
+            "event":"NEBEL",
+            "ec_ii":"59",
+            "responseType":"Prepare",
+            "urgency":"Immediate",
+            "severity":"Minor",
+            "certainty":"Likely",
+            "description":"Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.",
+            "instruction":null,
+            "sent":1578296520000,
+            "onset":1578280140000,
+            "effective":1578296520000,
+            "expires":1578301200000
+        }
+     }, 
+     ...
+  ]
 }
 ``` 
 ---
