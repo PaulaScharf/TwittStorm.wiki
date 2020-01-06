@@ -182,8 +182,6 @@ HTTP 1.1 200 OK
   "radarProduct":"SF",
   "date":"2020-01-06 12:50:00",
   "timestamp":1578311400000,
-  "classBorders":{"classes":[[0,6,1],[6,24,2],[24,120,3],[120,10000,4]]},
-  "classInformation":[[0,6,1],[6,24,2],[24,120,3],[120,10000,4]],
   "geometry": {
     "type":"FeatureCollection",
     "features": [
