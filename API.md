@@ -189,7 +189,9 @@ HTTP 1.1 200 OK
     "features": [
       {
         "type":"Feature",
-        "properties":{"class":1},
+        "properties": {
+          "class":1
+        },
         "geometry": {
           "type":"Polygon",
           "coordinates": [
@@ -199,7 +201,9 @@ HTTP 1.1 200 OK
       },
       {
         "type":"Feature",
-        "properties":{"class":1},
+        "properties": {
+          "class":1
+        },
         "geometry": {
           "type":"Polygon",
           "coordinates": [
