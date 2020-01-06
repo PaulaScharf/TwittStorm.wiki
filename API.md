@@ -178,47 +178,38 @@ GET /radar/{radarProduct}/latest
 ```
 HTTP 1.1 200 OK
 {
-   "type":"RainRadar",
-   "rasterMeta": {
-   "filename":"/tmp/Rtmpb9KWdz/raa01-sf_10000-1912171050-dwd---bin",
-   "date":"2019-12-17 10:50:00",
-   "product":"SF",
-   "location":"10000",
-   "id_vs":"VS",
-   "radolan_version":"2.21.0",
-   "precision":0.1,
-   "interval_minutes":1440,
-   "dim":[900,900],
-   "radius_format":"3",
-   "radars": [
-"asb","boo","ros","hnr","umd","pro","ess","fld","drs","neu","nhb","oft","eis","tur","isn","fbg","mem"
-                  ],
-"radarn": ["asb 24","boo 22","drs 24","eis 24","ess 24","fbg 24","fld 24","hnr 24","isn 24","mem 24","neu 24","nhb 24","oft 24","pro 24","ros 24","tur 24","umd 24"
-               ]
-                       },
-"classBorders": {
-"classes": [
-                   [0,6,1],
-                   [6,24,2],
-                   [24,120,3],
-                   [120,10000,4]
-                ]
-                         },
-"geometry": {
-"type":"FeatureCollection",
-"features": [
-                       {
-"type":"Feature",
-"properties":{"class":2},
-"geometry":{
-"type":"Polygon",
-"coordinates":[[[11.8363,54.8797],[11.8635,54.8797],[11.8635,54.8711],[11.8363,54.8711],[11.8363,54.8797]]]}},
-{
-"type":"Feature",
-"properties":{"class":2},
-"geometry":{
-"type":"Polygon",
-"coordinates":[[[10.7075,54.6657],[10.7211,54.6657],[10.7211,54.6571],[10.7075,54.6571],[10.7075,54.6657]]]}},
+  "type":"rainRadar",
+  "radarProduct":"SF",
+  "date":"2020-01-06 12:50:00",
+  "timestamp":1578311400000,
+  "classBorders":{"classes":[[0,6,1],[6,24,2],[24,120,3],[120,10000,4]]},
+  "classInformation":[[0,6,1],[6,24,2],[24,120,3],[120,10000,4]],
+  "geometry": {
+    "type":"FeatureCollection",
+    "features": [
+      {
+        "type":"Feature",
+        "properties":{"class":1},
+        "geometry": {
+          "type":"Polygon",
+          "coordinates": [
+            [ [12.2987,54.1692],[12.3259,54.1692],[12.3259,54.135],[12.2987,54.135],[12.2987,54.1692] ]
+          ]
+        }
+      },
+      {
+        "type":"Feature",
+        "properties":{"class":1},
+        "geometry": {
+          "type":"Polygon",
+          "coordinates": [
+            [ [9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606] ]
+          ]
+        }
+      }
+    ]
+  }
+}
 ```
 
 *On error*:
