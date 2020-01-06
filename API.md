@@ -408,7 +408,7 @@ This endpoint retrieves past weather information. It will retrieve weather info 
 GET /previousWeather/{wType}/{currentTimestamp}
 ```  
 + Parameters
-   + wType (String) - weather type (either "SevereWeatherWarnings" or "rainRadar")
+   + wType (String) - weather type (either "warnings" or "rainRadar")
    + currentTimestamp (number) - current time as Epoch timestamp
 
 **Response**:   
@@ -470,7 +470,7 @@ HTTP 1.1 200 OK
 ```  
 **Example Request**:
  ```  
-GET /previousWeather/unwetter/1578299486217
+GET /previousWeather/warnings/1578299486217
 ```
 **Example Response**:
 ```  
