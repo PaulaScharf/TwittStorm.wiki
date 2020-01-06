@@ -435,9 +435,6 @@ POST /config/
 *On success*:  
 ```
 HTTP 1.1 200 OK
-{
-  "msg": "success"
-}
 ```   
 *On error*:
 - in case the request attributes contain errors
