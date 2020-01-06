@@ -1,7 +1,7 @@
 # 0 Preface
  
 This is the Permalink documentation for our TwittStorm - dynamic weather data system.  
-This documentation consists of our four main pages (animation as page?):  
+This documentation consists of our four main pages:  
   
 [1. Map](https://github.com/PaulaScharf/TwittStorm/wiki/Permalink#1-map-map)  
 [2. Animation](https://github.com/PaulaScharf/TwittStorm/wiki/Permalink#2-animation-of-last-timesteps-animation)  
@@ -23,7 +23,7 @@ GET /?{timestamp}&{aoi}&{?wtype}{?base}{radprod}{radClass}
 ```
 
 + Parameters
-    + timestamp (type) - exact time for which data should be displayed
+    + timestamp (type) - exact time for which data should be displayed - Epoch milliseconds
     + aoi - area of interest
     + wtype - type of weather to display (radar or warnings)
     + base - type of basemap
