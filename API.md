@@ -392,16 +392,15 @@ HTTP 1.1 200 OK
 # 4 Animation
 
 This endpoint retrieves past weather information. It will retrieve weather info for up to 10 old timestamps that are at most 50 minutes old.
-## 4.1 GET previousWeather
+## 4.1 GET previousWeather/warnings
 
-**Status**: Not specified / Prototype implemented  
+**Status**: specified / Prototype implemented  
 
 **Request**:
 ```  
-GET /previousWeather/{wType}/{currentTimestamp}
+GET /previousWeather/warnings/{currentTimestamp}
 ```  
 + Parameters
-   + wType (String) - weather type (either "warnings" or "rainRadar")
    + currentTimestamp (number) - current time as Epoch timestamp
 
 **Response**:   
@@ -409,16 +408,16 @@ GET /previousWeather/{wType}/{currentTimestamp}
 ```
 HTTP 1.1 200 OK
 {
-   "type": "SevereWeatherWarnings" || "rainRadar",
+   "type": "SevereWeatherWarnings",
    <timestamp 1>: [
        {
             "_id": <id>,
-            "type": "Unwetter" || "Radar",
+            "type": "Unwetter"
             ...
        },
        {
             "_id": <id>,
-            "type": "Unwetter" || "Radar",
+            "type": "Unwetter",
             ...
        },
        ...
@@ -427,12 +426,12 @@ HTTP 1.1 200 OK
    <timestamp 10>: [
        {
             "_id": <id>,
-            "type": "Unwetter" || "Radar",
+            "type": "Unwetter",
             ...
        },
        {
             "_id": <id>,
-            "type": "Unwetter" || "Radar",
+            "type": "Unwetter",
             ...
        },
        ...
@@ -517,6 +516,154 @@ HTTP 1.1 200 OK
      }, 
      ...
   ]
+}
+``` 
+
+## 4.2 GET previousWeather/rainRadar
+
+**Status**: Not specified / Prototype implemented  
+
+**Request**:
+```  
+GET /previousWeather/rainRadar/{currentTimestamp}
+```  
++ Parameters
+   + currentTimestamp (number) - current time as Epoch timestamp
+
+**Response**:   
+*On success*:  
+```
+HTTP 1.1 200 OK
+{
+   "type": "rainRadar",
+   <timestamp 1>: [
+       {
+            "_id": <id>,
+            "type": "rainRadar",
+            ...
+       },
+       {
+            "_id": <id>,
+            "type": "rainRadar",
+            ...
+       },
+       ...
+   ],
+   ...
+   <timestamp 10>: [
+       {
+            "_id": <id>,
+            "type": "rainRadar",
+            ...
+       },
+       {
+            "_id": <id>,
+            "type": "rainRadar",
+            ...
+       },
+       ...
+   ]
+}
+```   
+*On error*:
+- in case the request attributes contain errors
+```  
+ HTTP 1.1 422
+{  
+  err_msg: <error message:string>
+}
+```  
+- in case of a server error
+```  
+ HTTP 1.1 500 Internal Server Error
+{  
+  err_msg: <error message:string>
+}
+``` 
+- in case of not found
+```  
+ HTTP 1.1 404 Not Found
+{
+   err_msg: "Parameters are not valid"
+}
+```  
+**Example Request**:
+ ```  
+GET /previousWeather/rainRadar/1578299486217
+```
+**Example Response**:
+```  
+HTTP 1.1 200 OK
+{
+  "type":"rainRadar",
+  "1578299486217": [
+    {
+      "_id":"5e12f05e2276022aa43b2fb6",
+      "type":"rainRadar",
+      "radarProduct":"SF",
+      "date":"2020-01-06 12:50:00",
+      "timestamp":1578299486217,
+      "geometry": {
+         "type":"FeatureCollection",
+         "features": [
+           {
+             "type":"Feature",
+             "properties": {
+               "class":1
+             },
+             "geometry": {
+               "type":"Polygon",
+               "coordinates": [[ ... ]]
+             }
+           },
+           {
+             "type":"Feature",
+             "properties": {
+               "class":1
+             },
+             "geometry": {
+               "type":"Polygon",
+               "coordinates": [[ ... ]]
+             }
+           }
+         ]
+       }
+    }
+  ], "1578299912201": [
+    {
+      "_id":"5e12f05e2276022aa43b2fb6",
+      "type":"rainRadar",
+      "radarProduct":"SF",
+      "date":"2020-01-06 12:50:00",
+      "timestamp":1578299912201,
+      "geometry": {
+         "type":"FeatureCollection",
+         "features": [
+           {
+             "type":"Feature",
+             "properties": {
+               "class":1
+             },
+             "geometry": {
+               "type":"Polygon",
+               "coordinates": [[ ... ]]
+             }
+           },
+           {
+             "type":"Feature",
+             "properties": {
+               "class":1
+             },
+             "geometry": {
+               "type":"Polygon",
+               "coordinates": [[ ... ]]
+             }
+           }
+         ]
+       }
+    }
+  ],
+  ...
 }
 ``` 
 ---
