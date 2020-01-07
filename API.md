@@ -21,7 +21,7 @@ This endpoint returns severe weather warning data from the DWD on local authorit
 
 ## 1.1 GET severe weather warnings
 
-**Status**: Not specified / Prototype implemented  
+**Status**: specified / Prototype implemented  
 
 **Request**:
 ```  
@@ -256,7 +256,7 @@ HTTP 1.1 200 OK
 
 This endpoint searches for tweets for a specified polygon at a given time for a certain type of weather (e.g. ‘snowfall’ or ‘heavy rain’).
 
-**Status**: Not specified / Prototype implemented  
+**Status**: specified / Prototype implemented  
 
 **Request**:  
 ```  
@@ -338,7 +338,7 @@ HTTP 1.1 200 OK
 
 This endpoint deletes an individual tweet.
 
-**Status**: Not specified / not implemented  
+**Status**: specified / implemented  
 
 **Request**:
 
@@ -521,7 +521,7 @@ HTTP 1.1 200 OK
 
 ## 4.2 GET previousWeather/rainRadar
 
-**Status**: Not specified / Prototype implemented  
+**Status**: specified / Prototype implemented  
 
 **Request**:
 ```  
@@ -674,7 +674,7 @@ This endpoint updates the config
 
 ## 5.1 POST config
 
-**Status**: Not specified / Prototype implemented  
+**Status**: specified / Prototype implemented  
 
 **Request**:
 ```  
