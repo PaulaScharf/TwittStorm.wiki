@@ -18,7 +18,7 @@ All other URLs in this document depend on this root URL and need to be added to 
 
 **Request:**
 ```
-GET /map?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&base={base}&timestamp={timestamp}&aoi={aoi}&{radClass}
+GET /map?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&base={base}&timestamp={timestamp}&aoi={aoi}
 ```
 
 + Parameters
@@ -50,7 +50,7 @@ HTTP 200
 
 **Request:**
 ```
-GET /animation?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&base={base}&timestamp={timestamp}&{radClass}
+GET /animation?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&base={base}&timestamp={timestamp}
 ```
 
 + Parameters
