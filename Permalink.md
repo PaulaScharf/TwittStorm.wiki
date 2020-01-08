@@ -62,9 +62,7 @@ GET /animation/{time}
 
 ```
 HTTP 200
-{
-  ...
-}
+
 ```
 
 **Example Request:**
@@ -87,9 +85,7 @@ GET /config
 
 ```
 HTTP 200
-{
-  ...
-}
+
 ```
 **Example Request:**
 ``` 
@@ -111,9 +107,7 @@ GET /help
 
 ```
 HTTP 200
-{
-  ...
-}
+
 ```
 **Example Request:**
 ``` 
