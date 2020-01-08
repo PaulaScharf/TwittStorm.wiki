@@ -29,7 +29,6 @@ GET /map?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod
     + base - type of basemap {}
     + timestamp (type) - exact time for which data should be displayed - Epoch milliseconds
     + aoi - Area Of Interest for Tweet-Search
-    + radClass - radar Classification method {dwd,quartiles}, dwd by default - MUSS HERAUSGENOMMEN WERDEN
 
 **Response:** 200 (text/html)
 
