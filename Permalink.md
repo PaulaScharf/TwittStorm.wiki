@@ -51,7 +51,7 @@ HTTP 200
 
 **Request:**
 ```
-GET /animation/{time}
+GET /animation?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&base={base}&timestamp={timestamp}&{radClass}
 ```
 
 + Parameters
