@@ -18,8 +18,7 @@ All other URLs in this document depend on this root URL and need to be added to 
 
 **Request:**
 ```
-GET /map{?timestamp}{?aoi}{?wtype}{?base}
-GET /?{timestamp}&{aoi}&{?wtype}{?base}{radprod}{radClass}
+GET /map?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&{?base}&{timestamp}&{aoi}&{radClass}
 ```
 
 + Parameters
