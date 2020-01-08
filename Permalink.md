@@ -24,9 +24,9 @@ GET /map?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod
 + Parameters
     + mapZoom - zoom layer of map
     + mapCenter - center coordinates of map in format [long, lat]
-    + wtype - type of weather to display ("radar" or warnings ("unwetter"))
-    + radProd - radar Product {ry,rw,sf}, rw by default
-    + base - type of basemap
+    + wtype - type of weather to display {"radar", warnings ("unwetter")}
+    + radProd - radar product {ry,rw,sf}, rw by default
+    + base - type of basemap {}
     + timestamp (type) - exact time for which data should be displayed - Epoch milliseconds
     + aoi - Area Of Interest for Tweet-Search
     + radClass - radar Classification method {dwd,quartiles}, dwd by default - MUSS HERAUSGENOMMEN WERDEN
