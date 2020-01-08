@@ -11,7 +11,7 @@ This documentation consists of our three main data parts' endpoints plus the ani
 [5. configuration](https://github.com/PaulaScharf/TwittStorm/wiki/API#5-config)  
 
 ### Base URL  
-The Base URL of the API is http://localhost:3000/api[...]
+The Base URL of the API is http://localhost:3000/api [...]
 All other URLs in this document depend on this root URL and need to be added to the end of this base URL ([...]).
 
 ---
