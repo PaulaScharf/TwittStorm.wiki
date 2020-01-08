@@ -32,29 +32,12 @@ GET /?{timestamp}&{aoi}&{?wtype}{?base}{radprod}{radClass}
     + mapZoom - zoom layer of map
     + mapCenter - center coordinates of map
 
-**Response:** 200 (application/json)
+**Response:** 200 (text/html)
 
 ```
 HTTP 200
 NICHT AKTUELL, FALSCH
-{
-  "weatherPolygons": 
-    [
-      { 
-        "_id": "5bce...",
-        "name": "rainEvents"
-      },
-      { 
-        "_id": "5bcf...",
-        "name": "thunderEvents"
-      }
-    ],
-  "tweetCollection": [ ],
-  "rainRadar": {
-    "_id": "5gfv...",
-    "timestamp": ...,
-  }
-}
+
 ```
 
 **Example Request:**
@@ -76,7 +59,7 @@ GET /animation/{time}
 + Parameters
     + time - Start und Endzeitpunkt
 
-**Response:** 200 (application/json)
+**Response:** 200 (text/html)
 
 ```
 HTTP 200
@@ -101,7 +84,7 @@ HTTP 200
 GET /config
 ```
 
-**Response:** 200 (application/json)
+**Response:** 200 (text/html)
 
 ```
 HTTP 200
@@ -125,7 +108,7 @@ HTTP 200
 GET /help
 ```
 
-**Response:** 200 (application/json)
+**Response:** 200 (text/html)
 
 ```
 HTTP 200
