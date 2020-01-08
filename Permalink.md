@@ -50,11 +50,15 @@ HTTP 200
 
 **Request:**
 ```
-GET /animation?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&base={base}&timestamp={timestamp}
+GET /animation?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&base={base}
 ```
 
 + Parameters
-    + time - Start und Endzeitpunkt
+    + mapZoom - zoom layer of map
+    + mapCenter - center coordinates of map in format [long, lat]
+    + wtype - type of weather to display {"radar", warnings ("unwetter")}
+    + radProd - radar product {ry,rw,sf}, rw by default
+    + base - type of basemap {}
 
 **Response:** 200 (text/html)
 
