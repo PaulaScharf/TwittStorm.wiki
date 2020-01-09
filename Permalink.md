@@ -27,7 +27,7 @@ GET /map?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod
     + wtype - type of weather to display {"radar", warnings ("unwetter")}
     + radProd - radar product {ry,rw,sf}, rw by default
     + base - type of basemap {}
-    + timestamp (type) - exact time for which data should be displayed - Epoch milliseconds
+    + timestamp - exact time for which data should be displayed - Epoch milliseconds
     + aoi - Area Of Interest for Tweet-Search
 
 **Response:** 200 (text/html)
