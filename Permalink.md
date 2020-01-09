@@ -18,15 +18,15 @@ All other URLs in this document depend on this root URL and need to be added to 
 
 **Request:**
 ```
-GET /map?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&base={base}&timestamp={timestamp}&aoi={aoi}
+GET /map?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&timestamp={timestamp}&aoi={aoi}
 ```
 
 + Parameters
+    + base - type of basemap {}
     + mapZoom - zoom layer of map
     + mapCenter - center coordinates of map in format [long, lat]
     + wtype - type of weather to display {"radar", warnings ("unwetter")}
     + radProd - radar product {ry,rw,sf}, rw by default
-    + base - type of basemap {}
     + timestamp - exact time for which data should be displayed - Epoch milliseconds
     + aoi - Area Of Interest for Tweet-Search
 
@@ -50,15 +50,15 @@ HTTP 200
 
 **Request:**
 ```
-GET /animation?mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&base={base}
+GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}
 ```
 
 + Parameters
+    + base - type of basemap {}
     + mapZoom - zoom layer of map
     + mapCenter - center coordinates of map in format [long, lat]
     + wtype - type of weather to display {"radar", warnings ("unwetter")}
     + radProd - radar product {ry,rw,sf}, rw by default
-    + base - type of basemap {}
 
 **Response:** 200 (text/html)
 
