@@ -30,11 +30,9 @@ GET /map?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radP
     + timestamp - exact time for which data should be displayed - Epoch milliseconds
     + aoi - Area Of Interest for Tweet-Search
 
-**Response:** 200 (text/html)
+**Response:** HTTP 200 (text/html)
 
 ```
-HTTP 200
-
 <!-- Project: TwittStorm, Geosoftware 2, WiSe 2019/2020 -->
 <!-- Authors: Jonathan Bahlmann, Katharina Poppinga, Benjamin Rieke, Paula Scharf -->
 
