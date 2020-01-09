@@ -36,6 +36,7 @@ GET /map?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radP
 ```
 
 **Example Request:**
+AKTUALISIEREN!
 ``` 
 http://localhost:3000/map?base=streets&mapZoom=5&mapCenter=[10.5, 51.2]&wtype=unwetter
 
