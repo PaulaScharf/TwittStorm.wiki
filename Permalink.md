@@ -31,8 +31,17 @@ GET /map?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radP
     + aoi - Area Of Interest for Tweet-Search
 
 **Response:** HTTP 200 (text/html)
+```
 
 ```
+
+**Example Request:**
+``` 
+
+```   
+
+**Example Response:** HTTP 200 (text/html)
+``` 
 <!-- Project: TwittStorm, Geosoftware 2, WiSe 2019/2020 -->
 <!-- Authors: Jonathan Bahlmann, Katharina Poppinga, Benjamin Rieke, Paula Scharf -->
 
@@ -208,15 +217,6 @@ GET /map?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radP
   <script src="/javascripts/mapInteraction.js"></script>
   <script src="/javascripts/mapboxDraw.js"></script>
   <script src="/javascripts/mapbox.js"></script>
-
-```
-
-**Example Request:**
-``` 
-```   
-
-**Example Response:**
-``` 
 ``` 
 
 ---
