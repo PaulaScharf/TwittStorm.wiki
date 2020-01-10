@@ -23,11 +23,11 @@ GET /map?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radP
 
 + Parameters
     + base - type of basemap {"streets", "satellite"}
-    + mapZoom - zoom layer of map
+    + mapZoom - zoom layer of map (a single number between ... and ...)
     + mapCenter - center coordinates of map in format [long,lat]
     + wtype - type of weather to display {"radar", warnings ("unwetter")}
     + radProd - radar product {ry,rw,sf}, rw by default
-    + timestamp - exact time for which data should be displayed - Epoch milliseconds
+    + timestamp - exact time for which data should be displayed (a number in Epoch milliseconds)
     + aoi - polygon that represents the Area Of Interest for Tweet-Search in format [[long,lat],[long,lat],[long,lat],...] with [long,lat] being the coordinates of a single point of the polygon
 
 **Example Request:**
