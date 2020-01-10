@@ -44,7 +44,7 @@ Screenshot einfügen, da HTML-Code hier keinen Mehrwert bietet
 ---
 # 2 Animation of last timesteps [/animation]
 
-**Request:**
+**URL-Struktur:**
 ```
 GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}
 ```
@@ -56,61 +56,43 @@ GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype
     + wtype - type of weather to display {"radar", warnings ("unwetter")}
     + radProd - radar product {ry,rw,sf}, rw by default
 
-**Response:** 200 (text/html)
-
-```
-HTTP 200
-
-```
 
 **Example Request:**
 ``` 
 ``` 
 
-**Example Response:**
+**Example Response:** HTTP 200 (text/html)
 ``` 
 ``` 
 
 ---
 # 3 Configuration [/config]
 
-**Request:**
+**URL-Struktur:**
 ```
 GET /config
 ```
 
-**Response:** 200 (text/html)
-
-```
-HTTP 200
-
-```
 **Example Request:**
 ``` 
 ``` 
 
-**Example Response:**
+**Example Response:** HTTP 200 (text/html)
 ``` 
 ``` 
 
 ---
 # 4 User documentation / Help [/help]
 
-**Request:**
+**URL-Struktur:**
 ```
 GET /help
 ```
 
-**Response:** 200 (text/html)
-
-```
-HTTP 200
-
-```
 **Example Request:**
 ``` 
 ``` 
 
-**Example Response:**
+**Example Response:** HTTP 200 (text/html)
 ``` 
 ``` 
