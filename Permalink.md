@@ -63,6 +63,7 @@ GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype
 
 **Example Response:** HTTP 200 (text/html)
 ``` 
+Screenshot einfügen, da HTML-Code hier keinen Mehrwert bietet
 ``` 
 
 ---
@@ -79,6 +80,7 @@ GET /config
 
 **Example Response:** HTTP 200 (text/html)
 ``` 
+Screenshot einfügen, da HTML-Code hier keinen Mehrwert bietet
 ``` 
 
 ---
@@ -95,4 +97,5 @@ GET /help
 
 **Example Response:** HTTP 200 (text/html)
 ``` 
+Screenshot einfügen, da HTML-Code hier keinen Mehrwert bietet
 ``` 
