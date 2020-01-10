@@ -158,6 +158,7 @@ HTTP 1.1 200 OK
 
 This endpoint returns precipitation radar data from the DWD in JSON format containing i.a. classified polygons. The data is classified using the definition from the DWD: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906
 
+Working on: 
 Implementing this as /radar/:radProd/:timestamp to be able to access historic data...
 
 ## 2.1 GET precipitation data
