@@ -156,18 +156,15 @@ HTTP 1.1 200 OK
 ---
 # 2 Precipitation radar (DWD)
 
-This endpoint returns precipitation radar data from the DWD in JSON format containing i.a. classified polygons. The data is classified using the definition from the DWD: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906
-
-Working on: 
-Implementing this as /radar/:radProd/:timestamp to be able to access historic data...
+This endpoint returns precipitation radar data from the DWD in JSON format containing i.a. classified polygons. The data is classified using the precipitation definition from the DWD: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906. 
 
 ## 2.1 GET precipitation data
 
-**Status**: Prototype implemented  
+**Status**: implemented  
 
 **Request**:
 ```  
-GET /radar/{radarProduct}/latest
+GET /radar/{radarProduct}/{timestamp}
 ```  
 + Parameters
     + radarProduct (String) - short radar product code;  
@@ -175,6 +172,7 @@ GET /radar/{radarProduct}/latest
         + 'ry'&nbsp;&nbsp;sum of / every &nbsp;5 minutes
         + 'rw'&nbsp;sum of / every 60 minutes
         + 'sf'&nbsp;&nbsp;sum of / every 24 hours
+    + timestamp - timestamp in epoch milliseconds
 
 **Response**:   
 *On success*:  
@@ -232,7 +230,7 @@ HTTP 1.1 200 OK
   err_msg: <error message:string>
 }
 ``` 
-- in case of not found
+- in case that the data product is not found
 ```  
  HTTP 1.1 404 Not Found
 {
