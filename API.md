@@ -172,7 +172,7 @@ GET /radar/{radarProduct}/{timestamp}
         + 'ry'&nbsp;&nbsp;sum of / every &nbsp;5 minutes
         + 'rw'&nbsp;sum of / every 60 minutes
         + 'sf'&nbsp;&nbsp;sum of / every 24 hours
-    + timestamp - timestamp in epoch milliseconds
+    + timestamp - timestamp in Epoch milliseconds
 
 **Response**:   
 *On success*:  
