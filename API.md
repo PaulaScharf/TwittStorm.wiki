@@ -274,12 +274,12 @@ POST /twitter/tweets
 ```  
 *body parameters*:  
   
-| **Name**        | **type**           | **description**  |
-| ------------- | ------------- | ----- |
-| geometry      | geoJson | only tweets in the given polygon will be returned |
-| searchWords      | array of strings      |   searchwords for the search request to twitter |
-| dwd_id | string      |    all found tweets will be referenced to the weather event they belong to, with this id |
-| currentTimestamp | number      |    the time for the request (if there are already tweets in the database, within 5 minutes of the given timestamp, they will be returned. Otherwise new tweets will be requested from twitter) |
+| **Name**        | **type**           | **description**  | **required** |
+| ------------- | ------------- | ----- | -----|
+| geometry | geoJson | only tweets in the given polygon will be returned | yes |
+| searchWords | array of strings      |   searchwords for the search request to twitter | yes |
+| dwd_id | string | all found tweets will be referenced to the weather event they belong to, with this id | yes |
+| currentTimestamp | number      |    the time for the request (if there are already tweets in the database, within 5 minutes of the given timestamp, they will be returned. Otherwise new tweets will be requested from twitter) | yes |
 
 
 **Response**:   
@@ -367,9 +367,9 @@ DELETE /twitter/tweet
 ```  
 *body parameters:  *
   
-| **Name**        | **type**           | **description**  |
-| ------------- | ------------- | ----- |
-| idstr | string| the id of a status/tweet, as given by twitter |
+| **Name**        | **type**           | **description**  | **required** |
+| ------------- | ------------- | ----- | ----- |
+| idstr | string| the id of a status/tweet, as given by twitter | yes |
 
 **Response**:   
 *On success*:  
@@ -707,7 +707,17 @@ POST /config/
    "max_age_tweets": <milliseconds>,
    "current_time": <Epoch timestamp>
 }
-```  
+``` 
+*body parameters:  *
+  
+| **Name**        | **type**           | **description**  | **required** |
+| ------------- | ------------- | ----- | ----- |
+| map.center | array | Default map location, as an array of a latitude and a longitude | no | 
+| map.zoom | number | Default map zoom | no | 
+| max_age_tweets | number| How far back tweets are being searched from now (in minutes). 
+Maximum and default is one week back. If the value is 'null' the default is used. | no | 
+| current_time | number | Current time as a timestamp in Epoch milliseconds. 
+If you put in 'null', the actual local current time will be used. | no | 
 
 **Response**:   
 *On success*:  
