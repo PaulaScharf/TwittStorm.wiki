@@ -274,6 +274,7 @@ POST /twitter/tweets
 ```  
 body parameters:
 | **Name** | **type** | **description**|
+|----------|----------|----------------|
 |geometry|geoJson|only tweets in the given polygon will be returned|
 |searchWords|array of strings|searchwords for the search request to twitter|
 |dwd_id|string|all found tweets will be referenced to the weather event they belong to, with this id|
