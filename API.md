@@ -280,11 +280,12 @@ body parameters:
 |dwd_id|string|all found tweets will be referenced to the weather event they belong to, with this id|  
 |currentTimestamp|number|the time for the request (if there are already tweets in the database, within 5 minutes of the given timestamp, they will be returned. Otherwise new tweets will be requested from twitter)|  
 
-| Tables        | Are           | Cool  |
+| **Name**        | **type**           | **description**  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| geometry      | geoJson | $1600 |
+| searchWords      | array of strings      |   $12 |
+| dwd_id | string      |    $1 |
+| currentTimestamp | number      |    $1 |
 
 
 **Response**:   
