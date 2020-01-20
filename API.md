@@ -273,6 +273,7 @@ POST /twitter/tweets
 }
 ```  
 body parameters:  
+  
 | **Name**        | **type**           | **description**  |
 | ------------- | ------------- | ----- |
 | geometry      | geoJson | only tweets in the given polygon will be returned |
