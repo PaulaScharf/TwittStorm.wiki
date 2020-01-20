@@ -273,7 +273,7 @@ POST /twitter/tweets
 }
 ```  
 body parameters:  
-| **Name** | **type** | **description**|  
+| **Name** | **type** | **description**|
 |----------|----------|----------------|  
 |geometry|geoJson|only tweets in the given polygon will be returned|  
 |searchWords|array of strings|searchwords for the search request to twitter|  
