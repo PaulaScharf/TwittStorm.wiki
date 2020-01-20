@@ -272,7 +272,7 @@ POST /twitter/tweets
   currentTimestamp: <value>
 }
 ```  
-body parameters:  
+*body parameters*:  
   
 | **Name**        | **type**           | **description**  |
 | ------------- | ------------- | ----- |
@@ -362,9 +362,14 @@ This endpoint deletes an individual tweet.
 ```  
 DELETE /twitter/tweet
 {
-  id: <id>
+  idstr: <id: string>
 }
 ```  
+*body parameters:  *
+  
+| **Name**        | **type**           | **description**  |
+| ------------- | ------------- | ----- |
+| idstr | string| the id of a status/tweet, as given by twitter |
 
 **Response**:   
 *On success*:  
