@@ -256,6 +256,7 @@ HTTP 1.1 200 OK
 ## 3.1 POST to get tweets 
 
 This endpoint searches for tweets for a specified polygon at a given time for a certain type of weather (e.g. ‘snowfall’ or ‘heavy rain’).
+Note: _Even though this is a POST method, it is getting tweets as a response._
 
 **Status**: specified / Prototype implemented  
 
@@ -264,14 +265,20 @@ This endpoint searches for tweets for a specified polygon at a given time for a 
 POST /twitter/tweets
 {
   twitterSearchQuery: {
-    geometry: <geoJson>
+    geometry: <polygon: geoJson>
     searchWords: [<searchWord>, <searchWord>,...]
   },
-  dwd_id: <value>,
+  dwd_id: <dwd_id: String>,
   currentTimestamp: <value>
 }
 ```  
-Note: _Even though this is a POST method, it is getting tweets as a response._
+body parameters:
+| **Name** | **type** | **description**|
+|geometry|geoJson|only tweets in the given polygon will be returned|
+|searchWords|array of strings|searchwords for the search request to twitter|
+|dwd_id|string|all found tweets will be referenced to the weather event they belong to, with this id|
+|currentTimestamp|number|the time for the request (if there are already tweets in the database, within 5 minutes of the given timestamp, they will be returned. Otherwise new tweets will be requested from twitter)|
+
 
 **Response**:   
 *On success*:  
@@ -317,7 +324,12 @@ HTTP 1.1 200 OK
 ```  
 POST twitter/tweets
 {
-  ...
+  "twitterSearchQuery": {     
+		"geometry": {"coordinates":[[[[7.55859375,53.51418452077113],[6.2841796875,50.261253827584724],[7.8662109375,47.69497434186282],[12.7001953125,47.78363463526376],[14.809570312499998,51.31688050404585],[13.7109375,54.059387886623576],[9.3603515625,54.77534585936447],[7.55859375,53.51418452077113]]]]},     
+		"searchWords": ["Liebe", "Gott"]   
+		},   
+	"dwd_id": "2.49.0.1.276.0.DWD.PVW.1578258960000.cb58f881-c10e-4eae-a2b5-9634c367813c.DEU",   
+	"currentTimestamp": 1578303864352
 }
 ```
 
