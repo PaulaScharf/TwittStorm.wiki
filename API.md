@@ -282,10 +282,10 @@ body parameters:
 
 | **Name**        | **type**           | **description**  |
 | ------------- |:-------------:| -----:|
-| geometry      | geoJson | $1600 |
-| searchWords      | array of strings      |   $12 |
-| dwd_id | string      |    $1 |
-| currentTimestamp | number      |    $1 |
+| geometry      | geoJson | only tweets in the given polygon will be returned |
+| searchWords      | array of strings      |   searchwords for the search request to twitter |
+| dwd_id | string      |    all found tweets will be referenced to the weather event they belong to, with this id |
+| currentTimestamp | number      |    the time for the request (if there are already tweets in the database, within 5 minutes of the given timestamp, they will be returned. Otherwise new tweets will be requested from twitter) |
 
 
 **Response**:   
