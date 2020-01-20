@@ -17,9 +17,9 @@ All other URLs in this document depend on this root URL and need to be added to 
 ---
 # 1 Severe weather warnings (DWD)
 
-This endpoint returns severe weather warning data from the DWD on local authority level in JSON format.
-
 ## 1.1 GET severe weather warnings
+
+This endpoint returns severe weather warning data from the DWD on local authority level in JSON format.  
 
 **Status**: specified / Prototype implemented  
 
@@ -156,9 +156,9 @@ HTTP 1.1 200 OK
 ---
 # 2 Precipitation radar (DWD)
 
-This endpoint returns precipitation radar data from the DWD in JSON format containing i.a. classified polygons. The data is classified using the precipitation definition from the DWD: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906. 
-
 ## 2.1 GET precipitation data
+
+This endpoint returns precipitation radar data from the DWD in JSON format containing i.a. classified polygons. The data is classified using the precipitation definition from the DWD: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906. 
 
 **Status**: implemented  
 
