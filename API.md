@@ -192,6 +192,8 @@ HTTP 1.1 200 OK
   "radarProduct": <radarProduct>,
   "date": <date>,
   "timestamp": <timestamp>,
+  "timestampOfRequest": <timestampOfRequest>,
+  "timestampOfAvailability": <timestampOfAvailability>,
   "geometry": <geoJSON FeatureCollection>
 }
 ```
@@ -229,8 +231,10 @@ HTTP 1.1 200 OK
 {
   "type":"rainRadar",
   "radarProduct":"SF",
-  "date":"2020-01-06 12:50:00",
-  "timestamp":1578311400000,
+  "date":"2020-01-22 20:50:00",
+  "timestamp":1579722600000,
+  "timestampOfRequest":1579729710315,
+  "timestampOfAvailability":1579728180000,
   "geometry": {
     "type":"FeatureCollection",
     "features": [
