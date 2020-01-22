@@ -698,7 +698,7 @@ HTTP 1.1 200 OK
 
 # 5 Config
 
-This endpoint updates the config.
+This endpoint updates the config.yaml.
 
 ## 5.1 POST config
 
