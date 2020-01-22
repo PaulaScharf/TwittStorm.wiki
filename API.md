@@ -698,7 +698,7 @@ HTTP 1.1 200 OK
 
 # 5 Config
 
-This endpoint updates the config
+This endpoint updates the config.
 
 ## 5.1 POST config
 
@@ -706,7 +706,7 @@ This endpoint updates the config
 
 **Request**:
 ```  
-POST /api/v1/config/
+POST /api/v1/config
 {
    "map.center": <array with two elements (x and y extent)>,
    "map.zoom": <zoomlevel>,
@@ -752,7 +752,7 @@ HTTP 1.1 200 OK
 ```  
 **Example Request**:
  ```  
-POST /api/v1/config/
+POST /api/v1/config
 {
   "current_time": 500000
 }
