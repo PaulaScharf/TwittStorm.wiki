@@ -52,7 +52,7 @@ HTTP 1.1 200 OK
                "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
            },
            ...
-        ]
+        ],
         "properties": {
           "event": <value>,
           "ec_ii": <value>,
