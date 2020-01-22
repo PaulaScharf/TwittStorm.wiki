@@ -106,7 +106,7 @@ HTTP 1.1 200 OK
         "timestamps":[1578303864352],
         "geometry": [
            {
-               "type":"MultiPolygon","coordinates":[[[[],[...],[...],...]]]
+               "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
            }, 
            {
                "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
