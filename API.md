@@ -26,7 +26,7 @@ TODO: genauere Beschreibung, Erklärung, dass nicht immer DWD angefragt wird (ab
 
 **Request**:
 ```  
-GET /warnings/{timestamp}
+GET /api/v1/warnings/{timestamp}
 ```  
 + Parameters
     + timestamp (int) - a timestamp in Epoch milliseconds
@@ -83,7 +83,7 @@ HTTP 1.1 200 OK
 
 **Example Request**:
  ```  
-GET /warnings/1578303864352
+GET /api/v1/warnings/1578303864352
 ```
 **Example Response**:
 ```  
@@ -165,7 +165,7 @@ This endpoint returns precipitation radar data from the DWD in JSON format conta
 
 **Request**:
 ```  
-GET /radar/{radarProduct}/{timestamp}
+GET /api/v1/radar/{radarProduct}/{timestamp}
 ```  
 + Parameters
     + radarProduct (String) - short radar product code;  
@@ -213,7 +213,7 @@ HTTP 1.1 200 OK
 
 **Example Request**:
 ```  
-GET /radar/sf/1578311400000
+GET /api/v1/radar/sf/1578311400000
 ```
 **Example Response**:
 ```  
@@ -267,7 +267,7 @@ Note: _Even though this is a POST method, it is getting tweets as a response._
 
 **Request**:  
 ```  
-POST /twitter/tweets
+POST /api/v1/twitter/tweets
 {
   twitterSearchQuery: {
     geometry: <polygon: geoJson>
@@ -330,7 +330,7 @@ HTTP 1.1 200 OK
 
 **Example Request**:
 ```  
-POST twitter/tweets
+POST /api/v1/twitter/tweets
 {
   "twitterSearchQuery": {     
 		"geometry": {"coordinates":[[[[7.55859375,53.51418452077113],[6.2841796875,50.261253827584724],[7.8662109375,47.69497434186282],[12.7001953125,47.78363463526376],[14.809570312499998,51.31688050404585],[13.7109375,54.059387886623576],[9.3603515625,54.77534585936447],[7.55859375,53.51418452077113]]]]},     
@@ -366,7 +366,7 @@ This endpoint deletes an individual tweet.
 **Request**:
 
 ```  
-DELETE /twitter/tweet
+DELETE /api/v1/twitter/tweet
 {
   idstr: <id: string>
 }
@@ -407,7 +407,7 @@ HTTP 1.1 200 OK
 
 **Example Request**:
  ```  
-DELETE twitter/tweet
+DELETE /api/v1/twitter/tweet
 {
   id: 1234
 }
@@ -426,7 +426,7 @@ This endpoint retrieves past weather information. It will retrieve weather info 
 
 **Request**:
 ```  
-GET /previousWeather/warnings/{currentTimestamp}
+GET /api/v1/previousWeather/warnings/{currentTimestamp}
 ```  
 + Parameters
    + currentTimestamp (number) - current time as Epoch timestamp
@@ -490,7 +490,7 @@ HTTP 1.1 200 OK
 ```  
 **Example Request**:
  ```  
-GET /previousWeather/warnings/1578299486217
+GET /api/v1/previousWeather/warnings/1578299486217
 ```
 **Example Response**:
 ```  
@@ -553,7 +553,7 @@ HTTP 1.1 200 OK
 
 **Request**:
 ```  
-GET /previousWeather/rainRadar/{currentTimestamp}
+GET /api/v1/previousWeather/rainRadar/{currentTimestamp}
 ```  
 + Parameters
    + currentTimestamp (number) - current time as Epoch timestamp
@@ -617,7 +617,7 @@ HTTP 1.1 200 OK
 ```  
 **Example Request**:
  ```  
-GET /previousWeather/rainRadar/1578299486217
+GET /api/v1/previousWeather/rainRadar/1578299486217
 ```
 **Example Response**:
 ```  
@@ -706,7 +706,7 @@ This endpoint updates the config
 
 **Request**:
 ```  
-POST /config/
+POST /api/v1/config/
 {
    "map.center": <array with two elements (x and y extent)>,
    "map.zoom": <zoomlevel>,
@@ -752,7 +752,7 @@ HTTP 1.1 200 OK
 ```  
 **Example Request**:
  ```  
-POST /config/
+POST /api/v1/config/
 {
   "current_time": 500000
 }
