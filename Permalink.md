@@ -46,7 +46,7 @@ Screenshot einfügen, da HTML-Code hier keinen Mehrwert bietet
 
 **URL-Struktur:**
 ```
-GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}
+GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&timestamp={timestamp}
 ```
 
 + Parameters
@@ -55,6 +55,7 @@ GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype
     + mapCenter - center coordinates of map in format [long, lat]
     + wtype - type of weather to display {"radar", warnings ("unwetter")}
     + radProd - radar product {ry,rw,sf}, rw by default
+    + timestamp - exact time for which data should be displayed (a number in Epoch milliseconds)
 
 
 **Example Request:**
@@ -76,6 +77,7 @@ GET /config
 
 **Example Request:**
 ``` 
+GET /config
 ``` 
 
 **Example Response:** HTTP 200 (text/html)
@@ -92,7 +94,8 @@ GET /help
 ```
 
 **Example Request:**
-``` 
+```
+GET /help 
 ``` 
 
 **Example Response:** HTTP 200 (text/html)
