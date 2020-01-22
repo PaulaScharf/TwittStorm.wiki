@@ -177,6 +177,38 @@ GET /radar/{radarProduct}/{timestamp}
 **Response**:   
 *On success*:  
 ```
+
+```
+
+*On error*:
+- in case the request attributes contain errors
+```  
+ HTTP 1.1 422
+{  
+  err_msg: <error message:string>
+}
+```  
+- in case of a server error
+```  
+ HTTP 1.1 500 Internal Server Error
+{  
+  err_msg: <error message:string>
+}
+``` 
+- in case that the data product is not found
+```  
+ HTTP 1.1 404 Not Found
+{
+   err_msg: "Parameters are not valid"
+}
+```  
+
+**Example Request**:
+```  
+GET /radar/sf/1578311400000
+```
+**Example Response**:
+```  
 HTTP 1.1 200 OK
 {
   "type":"rainRadar",
@@ -212,41 +244,6 @@ HTTP 1.1 200 OK
       }
     ]
   }
-}
-```
-
-*On error*:
-- in case the request attributes contain errors
-```  
- HTTP 1.1 422
-{  
-  err_msg: <error message:string>
-}
-```  
-- in case of a server error
-```  
- HTTP 1.1 500 Internal Server Error
-{  
-  err_msg: <error message:string>
-}
-``` 
-- in case that the data product is not found
-```  
- HTTP 1.1 404 Not Found
-{
-   err_msg: "Parameters are not valid"
-}
-```  
-
-**Example Request**:
-```  
-GET /radar/rw/latest
-```
-**Example Response**:
-```  
-HTTP 1.1 200 OK
-{
-  ...
 }
 ```
 
