@@ -366,7 +366,7 @@ DELETE /twitter/tweet
   idstr: <id: string>
 }
 ```  
-*body parameters:  *
+*body parameters:*
   
 | **Name**        | **type**           | **description**  | **required** |
 | ------------- | ------------- | ----- | ----- |
@@ -709,11 +709,11 @@ POST /config/
    "current_time": <Epoch timestamp>
 }
 ``` 
-*body parameters:  *
+*body parameters:*
   
 | **Name**        | **type**           | **description**  | **required** |
 | ------------- | ------------- | ----- | ----- |
-| map.center | array | Default map location, as an array of a latitude and a longitude | no | 
+| map.center | Array | Default map location, as an array of a latitude and a longitude | no | 
 | map.zoom | number | Default map zoom | no | 
 | max_age_tweets | number| How far back tweets are being searched from now (in minutes). Maximum and default is one week back. If the value is 'null' the default is used. | no | 
 | current_time | number | Current time as a timestamp in Epoch milliseconds. If you put in 'null', the actual local current time will be used. | no | 
