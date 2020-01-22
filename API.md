@@ -177,7 +177,42 @@ GET /radar/{radarProduct}/{timestamp}
 **Response**:   
 *On success*:  
 ```
-
+HTTP 1.1 200 OK
+{
+  "type":"rainRadar",
+  "radarProduct":"SF",
+  "date":"2020-01-06 12:50:00",
+  "timestamp":1578311400000,
+  "geometry": {
+    "type":"FeatureCollection",
+    "features": [
+      {
+        "type":"Feature",
+        "properties": {
+          "class":1
+        },
+        "geometry": {
+          "type":"Polygon",
+          "coordinates": [
+            [ [12.2987,54.1692],[12.3259,54.1692],[12.3259,54.135],[12.2987,54.135],[12.2987,54.1692] ]
+          ]
+        }
+      },
+      {
+        "type":"Feature",
+        "properties": {
+          "class":1
+        },
+        "geometry": {
+          "type":"Polygon",
+          "coordinates": [
+            [ [9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606] ]
+          ]
+        }
+      }
+    ]
+  }
+}
 ```
 
 *On error*:
