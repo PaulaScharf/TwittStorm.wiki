@@ -44,7 +44,15 @@ HTTP 1.1 200 OK
         "type": "Unwetter",
         "dwd_id": <dwd_id>,
         "timestamps": [<timestamp>, <timestamp>, ...],
-        "geometry": <geoJSON>,
+        "geometry": [
+           {
+               "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
+           }, 
+           {
+               "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
+           },
+           ...
+        ]
         "properties": {
           "event": <value>,
           "ec_ii": <value>,
