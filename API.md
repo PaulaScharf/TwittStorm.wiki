@@ -20,6 +20,7 @@ All other URLs in this document depend on this root URL and need to be added to 
 ## 1.1 GET severe weather warnings
 
 This endpoint returns severe weather warning data from the DWD on local authority level in JSON format.  
+TODO: genauere Beschreibung, Erklärung, dass nicht immer DWD angefragt wird (abhängig von refresh_rate etc), Demodaten
 
 **Status**: specified / Prototype implemented  
 
