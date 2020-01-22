@@ -276,9 +276,9 @@ POST /twitter/tweets
   
 | **Name**        | **type**           | **description**  | **required** |
 | ------------- | ------------- | ----- | -----|
-| twitterSearchQuery | Object | only this attribute is used for request to twitter. it contains geometry and searchWords | yes |
-| geometry | geoJson | only tweets in the given polygon will be returned | yes |
-| searchWords | array of strings      |   searchwords for the search request to twitter | yes |
+| twitterSearchQuery | Object | Only this attribute is used for the request to twitter. It contains geometry and searchWords, described below. | yes |
+| geometry | Object | This Object contains the coordinates part of a GeoJSON. Only tweets in the given polygon will be returned. | yes |
+| searchWords | array of strings      |   Each String contains a searchword or -phrase for the request to twitter. The request will only return tweets that contain at least one of the given searchstrings.  | yes |
 | dwd_id | string | all found tweets will be referenced to the weather event they belong to, with this id | yes |
 | currentTimestamp | number      |    the time for the request (if there are already tweets in the database, within 5 minutes of the given timestamp, they will be returned. Otherwise new tweets will be requested from twitter) | yes |
 
