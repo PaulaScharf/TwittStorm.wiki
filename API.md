@@ -98,7 +98,7 @@ HTTP 1.1 200 OK
         "timestamps":[1578303864352],
         "geometry": [
            {
-               "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
+               "type":"MultiPolygon","coordinates":[[[[],[...],[...],...]]]
            }, 
            {
                "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
@@ -127,7 +127,7 @@ HTTP 1.1 200 OK
         "timestamps":[1578303864352],
         "geometry": [
            {
-               "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
+               "type":"MultiPolygon","coordinates":[[[[13.1324,50.6722],[...],[...],...]]]
            }, 
            {
                "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
@@ -282,7 +282,7 @@ POST /twitter/tweets
 | **Name**        | **type**           | **description**  | **required** |
 | ------------- | ------------- | ----- | -----|
 | twitterSearchQuery | Object | Only this attribute is used for the request to twitter. It contains geometry and searchWords, described below. | yes |
-| geometry | Object | This Object contains the coordinates part of a GeoJSON. Only tweets in the given polygon will be returned. | yes |
+| geometry | Object | This Object contains the coordinates part of a GeoJSON-Polygon. Only tweets in the given polygon will be returned. | yes |
 | searchWords | Array of Strings      |   Each String contains a searchword or -phrase for the request to twitter. The request will only return tweets that contain at least one of the given searchstrings.  | yes |
 | dwd_id | String | all found tweets will be referenced to the weather event they belong to, with this id | yes |
 | currentTimestamp | number      |    the time for the request (if there are already tweets in the database, within 5 minutes of the given timestamp, they will be returned. Otherwise new tweets will be requested from twitter) | yes |
