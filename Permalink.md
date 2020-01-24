@@ -29,7 +29,7 @@ GET /map?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radP
     + wtype - type of weather to display {"radar", warnings ("unwetter")}
     + radProd - radar product {ry,rw,sf}, rw by default
     + timestamp - exact time for which the data should be displayed (a number in Epoch milliseconds)
-    + aoi - coordinates of polygon that represents the Area Of Interest for tweet-search in format [[long,lat],[long,lat],[long,lat],...] - permissible length of the URL must not be exceeded
+    + aoi - coordinates of polygon that represents the Area Of Interest for tweet-search in format [[long,lat],[long,lat],[long,lat],...] - consider that the permissible length of the URL must not be exceeded
 
 **Example Request:**
 AKTUALISIEREN!
