@@ -576,6 +576,8 @@ GET /api/v1/previousWeather/rainRadar/{currentTimestamp}
 HTTP 1.1 200 OK
 {
    "type": "rainRadar",
+   "length": <length of answer>,
+   "radProd": <product code>,
    <timestamp 1>: [
        {
             "_id": <id>,
@@ -636,6 +638,8 @@ GET /api/v1/previousWeather/rainRadar/1578299486217
 HTTP 1.1 200 OK
 {
   "type":"rainRadar",
+  "length": 2,
+  "radProd": RY,
   "1578299486217": [
     {
       "_id":"5e12f05e2276022aa43b2fb6",
