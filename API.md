@@ -469,7 +469,7 @@ HTTP 1.1 200 OK
  ```  
 DELETE /api/v1/twitter/tweet
 {
-  id: 1234
+  id: 12345
 }
 ```
 **Example Response**:
