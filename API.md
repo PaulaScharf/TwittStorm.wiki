@@ -159,8 +159,7 @@ HTTP 1.1 200 OK
             "event":"GLÄTTE",
             "ec_ii":"84",
             "certainty":"Likely",
-            "description":"Es muss vor allem auf Nebenstraßen und Brücken mit Glätte durch verbreitet überfrierende  
-                             Nässe gerechnet werden.",
+            "description":"Es muss vor allem auf Nebenstraßen und Brücken mit Glätte durch verbreitet überfrierende Nässe gerechnet werden.",               
             "instruction":null,
             "sent":1578258960000,
             "onset":1578250800000,
