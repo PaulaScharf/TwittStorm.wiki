@@ -105,65 +105,71 @@ GET /api/v1/warnings/1578303864352
 HTTP 1.1 200 OK
 {
   "type":"SevereWeatherWarnings",
-  "events":[
-     {
+  "events":
+    [
+      {
         "_id":"5e1301784599a422908c4a3d",
         "type":"unwetter",
         "dwd_id":"2.49.0.1.276.0.DWD.PVW.1578301740000.6dd05c81-69f4-4864-a7da-c7c2357dd1d8.DEU",
         "timestamps":[1578303864352],
-        "geometry": [
-           {
-               "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
-           }, 
-           {
-               "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
-           },
-           ...
-        ],
-        "properties": {
-           "event":"NEBEL",
-           "ec_ii":"59",
-           "certainty":"Likely",
-           "description":"Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.",
-           "instruction":null,
-           "sent":1578301740000,
-           "onset":1578301740000,
-           "effective":1578301740000,
-           "expires":1578308400000
-         }
-    },
-    {
+        "geometry":
+          [
+            {
+              "type":"MultiPolygon",
+              "coordinates":[[[[...],[...],[...],...]]]
+            }, 
+            {
+              "type":"MultiPolygon",
+              "coordinates":[[[[...],[...],[...],...]]]
+            },
+            ...
+          ],
+        "properties":
+          {
+            "event":"LEICHTER SCHNEEFALL",
+            "ec_ii":"70",
+            "certainty":"Likely",
+            "description":"TODO!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!.",
+            "instruction":null,
+            "sent":1578301740000,
+            "onset":1578301740000,
+            "effective":1578301740000,
+            "expires":1578308400000
+          }
+      },
+      {
         "_id":"5e1301784599a422908c4a3e",
         "type":"unwetter",
         "dwd_id":"2.49.0.1.276.0.DWD.PVW.1578258960000.cb58f881-c10e-4eae-a2b5-9634c367813c.DEU",
         "timestamps":[1578303864352],
-        "geometry": [
-           {
-               "type":"MultiPolygon","coordinates":[[[[13.1324,50.6722],[...],[...],...]]]
-           }, 
-           {
-               "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
-           },
-           ...
-        ],
-        "properties": {
-           "event":"GLÄTTE",
-           "ec_ii":"84",
-           "responseType":"Prepare",
-           "urgency":"Immediate",
-           "severity":"Minor",
-           "certainty":"Likely",
-           "description":"Es muss vor allem auf Nebenstraßen und Brücken mit Glätte durch verbreitet überfrierende  
+        "geometry":
+          [
+            {
+              "type":"MultiPolygon",
+              "coordinates":[[[[13.1324,50.6722],[...],[...],...]]]
+            }, 
+            {
+              "type":"MultiPolygon",
+              "coordinates":[[[[...],[...],[...],...]]]
+            },
+            ...
+          ],
+        "properties": 
+          {
+            "event":"GLÄTTE",
+            "ec_ii":"84",
+            "certainty":"Likely",
+            "description":"Es muss vor allem auf Nebenstraßen und Brücken mit Glätte durch verbreitet überfrierende  
                              Nässe gerechnet werden.",
-           "instruction":null,
-           "sent":1578258960000,
-           "onset":1578250800000,
-           "effective":1578258960000,
-           "expires":1578304800000
-        }
-     },
-     ...
-  ]
+            "instruction":null,
+            "sent":1578258960000,
+            "onset":1578250800000,
+            "effective":1578258960000,
+            "expires":1578304800000
+          }
+      },
+      ...
+    ]
 }
 ``` 
 ---
