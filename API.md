@@ -442,7 +442,11 @@ HTTP 1.1 200 OK
 ---
 # 4 Animation
 
-This endpoint retrieves past weather information, either severe weather warnings (see 4.1) or precipitaion radar data (see 4.2). It will retrieve weather info for up to 10 old timestamps.
+This endpoint retrieves past weather information, either 
+[past severe weather warnings (see 4.1)](https://github.com/PaulaScharf/TwittStorm/wiki/API#41-get-previousweatherwarnings)  
+or 
+[past precipitaion radar data (see 4.2)](https://github.com/PaulaScharf/TwittStorm/wiki/API#42-get-previousweatherrainradar).
+It will retrieve weather info for up to 10 old timestamps.
 ## 4.1 GET previousWeather/warnings
 
 **Status**: specified / Prototype implemented  
