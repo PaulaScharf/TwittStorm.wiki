@@ -209,32 +209,32 @@ HTTP 1.1 200 OK
     {
       "type": "FeatureCollection",
       "features":
-      [
-        {
-          "type": "Feature",
-          "properties":
-            {
-              "class": <number>
-            },
-          "geometry":
-            {
-              "type": "Polygon",
-              "coordinates": [[[<coordinate>, <coordinate>],[...],[...]]]
-            }
-        },
-        {
-          "type": "Feature",
-          "properties":
-            {
-              "class": <number>
-            },
-          "geometry":
-            {
-              "type": "Polygon",
-              "coordinates": [[[<coordinate>, <coordinate>],[...],[...]]]
-            }
-        },
-      ]
+        [
+          {
+            "type": "Feature",
+            "properties":
+              {
+                "class": <number>
+              },
+            "geometry":
+              {
+                "type": "Polygon",
+                "coordinates": [[[<coordinate>, <coordinate>],[...],[...]]]
+              }
+          },
+          {
+            "type": "Feature",
+            "properties":
+              {
+                "class": <number>
+              },
+            "geometry":
+              {
+                "type": "Polygon",
+                "coordinates": [[[<coordinate>, <coordinate>],[...],[...]]]
+              }
+          },
+        ]
     }
 }
 ```
@@ -278,34 +278,34 @@ HTTP 1.1 200 OK
   "timestampOfAvailability": 1579728180000,
   "geometry":
     {
-    "type": "FeatureCollection",
-    "features":
-      [
-        {
-          "type": "Feature",
-          "properties":
-            {
-              "class": 1
-            },
-          "geometry":
-            {
-              "type": "Polygon",
-              "coordinates": [[ [12.2987,54.1692],[12.3259,54.1692],[12.3259,54.135],[12.2987,54.135],[12.2987,54.1692]]]
-            }
-        },
-        {
-          "type": "Feature",
-          "properties":
-            {
-              "class": 1
-            },
-          "geometry":
-            {
-              "type": "Polygon",
-              "coordinates": [[[9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606]]]
-            }
-        }
-      ]
+      "type": "FeatureCollection",
+      "features":
+        [
+          {
+            "type": "Feature",
+            "properties":
+              {
+                "class": 1
+              },
+            "geometry":
+              {
+                "type": "Polygon",
+                "coordinates": [[ [12.2987,54.1692],[12.3259,54.1692],[12.3259,54.135],[12.2987,54.135],[12.2987,54.1692]]]
+              }
+          },
+          {
+            "type": "Feature",
+            "properties":
+              {
+                "class": 1
+              },
+            "geometry":
+              {
+                "type": "Polygon",
+                "coordinates": [[[9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606]]]
+              }
+          }
+        ]
     }
 }
 ```
