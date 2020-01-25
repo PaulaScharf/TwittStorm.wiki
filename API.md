@@ -788,7 +788,7 @@ POST /api/v1/config
 | **Name**        | **type**           | **description**  | **required** |
 | ------------- | ------------- | ----- | ----- |
 | map.center | Array | Default map location, in format [long, lat]. | no | 
-| map.zoom | number | Default map zoom, should be between 0.5507467649252522 and 22. | no | 
+| map.zoom | number | Default map zoom (reasonable values for mapbox are between 0.5507467649252522 and 22). | no | 
 | max_age_tweets | number| How far back tweets are being searched from now (in minutes). Maximum and default is one week back. If the value is 'null', the default is used. | no | 
 | current_time | number | Current time as a timestamp in Epoch milliseconds. If you put in 'null', the actual local current time will be used. | no | 
 
