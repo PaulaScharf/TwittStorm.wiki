@@ -24,7 +24,7 @@ All other URLs in this document depend on this root URL and need to be added to 
 This endpoint returns severe weather warning data (rain, snowfall, thunderstorm and black ice events) from the DWD on local authority level in JSON format.  
 **TODO:** genauere Beschreibung, Erklärung, dass nicht immer DWD angefragt wird (abhängig von refresh_rate etc), ob current warnings oder Demodaten
 
-**Status**: specified / Prototype implemented  
+**Status**: specified / implemented  
 
 **Request**:
 ```  
@@ -180,7 +180,7 @@ HTTP 1.1 200 OK
 
 This endpoint returns precipitation radar data from the DWD in JSON format containing GeoJSON collection of classified polygons. The data is classified using the precipitation definition from the DWD: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906. 
 
-**Status**: implemented  
+**Status**: specified / implemented  
 
 **Request**:
 ```  
@@ -318,7 +318,7 @@ HTTP 1.1 200 OK
 This endpoint searches for tweets lying in specified polygon at a given time for a certain type of weather (e.g. ‘snowfall’ or ‘heavy rain’).
 Note: _Even though this is a POST method, it is getting tweets as a response._
 
-**Status**: specified / Prototype implemented  
+**Status**: specified / implemented  
 
 **Request**:  
 ```  
@@ -487,7 +487,7 @@ It will retrieve weather data for up to 10 old timestamps.
 
 ## 4.1 GET previousWeather/warnings
 
-**Status**: specified / Prototype implemented  
+**Status**: specified / implemented  
 
 **Request**:
 ```  
@@ -614,7 +614,7 @@ HTTP 1.1 200 OK
 
 ## 4.2 GET previousWeather/rainRadar
 
-**Status**: specified / Prototype implemented  
+**Status**: specified / implemented  
 
 **Request**:
 ```  
@@ -771,7 +771,7 @@ This endpoint updates the config.yaml.
 
 ## 5.1 POST config
 
-**Status**: specified / Prototype implemented  
+**Status**: specified / implemented  
 
 **Request**:
 ```  
