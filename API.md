@@ -49,12 +49,12 @@ HTTP 1.1 200 OK
         "geometry":
           [
             {
-              "type":"MultiPolygon",
-              "coordinates":[[[[<coordinate>, <coordinate>],[...],[...],...]]]
+              "type": "MultiPolygon",
+              "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
             }, 
             {
-              "type":"MultiPolygon",
-              "coordinates":[[[[<coordinate>, <coordinate>],[...],[...],...]]]
+              "type": "MultiPolygon",
+              "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
             },
             ...
           ],
@@ -106,67 +106,67 @@ GET /api/v1/warnings/1578303864352
 ```  
 HTTP 1.1 200 OK
 {
-  "type":"SevereWeatherWarnings",
+  "type": "SevereWeatherWarnings",
   "events":
     [
       {
-        "_id":"5e1301784599a422908c4a3d",
-        "type":"unwetter",
-        "dwd_id":"2.49.0.1.276.0.DWD.PVW.1578301740000.6dd05c81-69f4-4864-a7da-c7c2357dd1d8.DEU",
-        "timestamps":[1578303864352],
+        "_id": "5e1301784599a422908c4a3d",
+        "type": "unwetter",
+        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1578301740000.6dd05c81-69f4-4864-a7da-c7c2357dd1d8.DEU",
+        "timestamps": [1578303864352],
         "geometry":
           [
             {
-              "type":"MultiPolygon",
-              "coordinates":[[[[TODO!!!!!!],[...],[...],...]]]
+              "type": "MultiPolygon",
+              "coordinates": [[[[TODO!!!!!!],[...],[...],...]]]
             }, 
             {
-              "type":"MultiPolygon",
-              "coordinates":[[[[TODO!!!!!!],[...],[...],...]]]
+              "type": "MultiPolygon",
+              "coordinates": [[[[TODO!!!!!!],[...],[...],...]]]
             },
             ...
           ],
         "properties":
           {
-            "event":"LEICHTER SCHNEEFALL",
-            "ec_ii":"70",
-            "certainty":"Likely",
-            "description":"TODO!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!.",
-            "instruction":null,
-            "sent":1578301740000,
-            "onset":1578301740000,
-            "effective":1578301740000,
-            "expires":1578308400000
+            "event": "LEICHTER SCHNEEFALL",
+            "ec_ii": "70",
+            "certainty": "Likely",
+            "description": "TODO!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!.",
+            "instruction": null,
+            "sent": 1578301740000,
+            "onset": 1578301740000,
+            "effective": 1578301740000,
+            "expires": 1578308400000
           }
       },
       {
-        "_id":"5e1301784599a422908c4a3e",
-        "type":"unwetter",
-        "dwd_id":"2.49.0.1.276.0.DWD.PVW.1578258960000.cb58f881-c10e-4eae-a2b5-9634c367813c.DEU",
-        "timestamps":[1578303864352],
+        "_id": "5e1301784599a422908c4a3e",
+        "type": "unwetter",
+        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1578258960000.cb58f881-c10e-4eae-a2b5-9634c367813c.DEU",
+        "timestamps": [1578303864352],
         "geometry":
           [
             {
-              "type":"MultiPolygon",
-              "coordinates":[[[[10.0138, 53.8399],[9.9919, 53.8268],[9.9844, 53.8267],...]]]
+              "type": "MultiPolygon",
+              "coordinates": [[[[10.0138, 53.8399],[9.9919, 53.8268],[9.9844, 53.8267],...]]]
             }, 
             {
-              "type":"MultiPolygon",
-              "coordinates":[[[[7.0976, 53.5125],[7.1281, 53.4969],[7.1606, 53.5004],...]]]
+              "type": "MultiPolygon",
+              "coordinates": [[[[7.0976, 53.5125],[7.1281, 53.4969],[7.1606, 53.5004],...]]]
             },
             ...
           ],
         "properties": 
           {
-            "event":"GLÄTTE",
-            "ec_ii":"84",
-            "certainty":"Likely",
-            "description":"Es muss vor allem auf Nebenstraßen und Brücken mit Glätte durch verbreitet überfrierende Nässe gerechnet werden.",               
-            "instruction":null,
-            "sent":1578258960000,
-            "onset":1578250800000,
-            "effective":1578258960000,
-            "expires":1578304800000
+            "event": "GLÄTTE",
+            "ec_ii": "84",
+            "certainty": "Likely",
+            "description": "Es muss vor allem auf Nebenstraßen und Brücken mit Glätte durch verbreitet überfrierende Nässe gerechnet werden.",               
+            "instruction": null,
+            "sent": 1578258960000,
+            "onset": 1578250800000,
+            "effective": 1578258960000,
+            "expires": 1578304800000
           }
       },
       ...
@@ -199,13 +199,18 @@ GET /api/v1/radar/{radarProduct}/{timestamp}
 ```
 HTTP 1.1 200 OK
 {
-  "type":"rainRadar",
+  "type": "rainRadar",
   "radarProduct": <radarProduct>,
   "date": <date>,
   "timestamp": <timestamp>,
   "timestampOfRequest": <timestampOfRequest>,
   "timestampOfAvailability": <timestampOfAvailability>,
-  "geometry": <GeoJSON FeatureCollection>
+  "geometry":
+    {
+      "type":"Polygon",
+      "coordinates":
+        [[ [9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606] ]]
+    }
 }
 ```
 
