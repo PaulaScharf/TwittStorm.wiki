@@ -270,37 +270,34 @@ GET /api/v1/radar/sf/1578311400000
 ```  
 HTTP 1.1 200 OK
 {
-  "type":"rainRadar",
-  "radarProduct":"SF",
-  "date":"2020-01-22 20:50:00",
-  "timestamp":1579722600000,
-  "timestampOfRequest":1579729710315,
-  "timestampOfAvailability":1579728180000,
+  "type": "rainRadar",
+  "radarProduct": "SF",
+  "date": "2020-01-22 20:50:00",
+  "timestamp": 1579722600000,
+  "timestampOfRequest": 1579729710315,
+  "timestampOfAvailability": 1579728180000,
   "geometry": {
-    "type":"FeatureCollection",
-    "features": [
-      {
-        "type":"Feature",
-        "properties": {
-          "class":1
+    "type": "FeatureCollection",
+    "features":
+      [
+        {
+          "type": "Feature",
+          "properties":
+            {
+              "class": 1
         },
         "geometry": {
-          "type":"Polygon",
-          "coordinates": [
-            [ [12.2987,54.1692],[12.3259,54.1692],[12.3259,54.135],[12.2987,54.135],[12.2987,54.1692] ]
-          ]
-        }
+          "type": "Polygon",
+          "coordinates": [[ [12.2987,54.1692],[12.3259,54.1692],[12.3259,54.135],[12.2987,54.135],[12.2987,54.1692]]]                }
       },
       {
-        "type":"Feature",
+        "type": "Feature",
         "properties": {
-          "class":1
+          "class": 1
         },
         "geometry": {
-          "type":"Polygon",
-          "coordinates": [
-            [ [9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606] ]
-          ]
+          "type": "Polygon",
+          "coordinates": [[[9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606]]]
         }
       }
     ]
