@@ -205,7 +205,7 @@ HTTP 1.1 200 OK
   "timestamp": <timestamp>,
   "timestampOfRequest": <timestampOfRequest>,
   "timestampOfAvailability": <timestampOfAvailability>,
-  "geometry": <geoJSON FeatureCollection>
+  "geometry": <GeoJSON FeatureCollection>
 }
 ```
 
@@ -293,7 +293,7 @@ Note: _Even though this is a POST method, it is getting tweets as a response._
 POST /api/v1/twitter/tweets
 {
   twitterSearchQuery: {
-    geometry: <polygon: geoJson>
+    geometry: <polygon: GeoJSON>
     searchWords: [<searchWord>, <searchWord>,...]
   },
   dwd_id: <dwd_id: String>,
