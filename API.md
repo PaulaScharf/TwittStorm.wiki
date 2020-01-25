@@ -1,6 +1,7 @@
 # 0 Preface  
 Version 1
 
+TODO: Example Request der Tweets aktualisieren (SearchWords)
 TODO: DWD RESPONSE AUF LÜCKEN IN COORDINATES ARRAY PRÜFEN
 
 This is the API documentation for our TwittStorm - dynamic weather data system.  
