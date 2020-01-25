@@ -739,6 +739,9 @@ POST /api/v1/config
 | max_age_tweets | number| How far back tweets are being searched from now (in minutes). Maximum and default is one week back. If the value is 'null' the default is used. | no | 
 | current_time | number | Current time as a timestamp in Epoch milliseconds. If you put in 'null', the actual local current time will be used. | no | 
 
+note:
+If you put in different attributes than the ones specified (map.zoom, max_age_tweets,...), they will be ignored.
+
 **Response**:   
 *On success*:  
 ```
@@ -773,5 +776,6 @@ POST /api/v1/config
   "current_time": 500000
 }
 ```
-note:
-If you put in different attributes than the ones specified (map.zoom, max_age_tweets,...), they will be ignored.
+**Example Response**:
+```  
+```
