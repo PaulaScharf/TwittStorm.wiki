@@ -56,16 +56,17 @@ HTTP 1.1 200 OK
             },
             ...
           ],
-        "properties": {
-          "event": <value>,
-          "ec_ii": <value>,
-          "certainty": <value>,
-          "description": <value>,
-          "instruction": <value>,
-          "sent": <timestamp>
-          "onset": <timestamp>,
-          "effective": <timestamp>,
-          "expires": <timestamp>
+        "properties":
+          {
+            "event": <value>,
+            "ec_ii": <value>,
+            "certainty": <value>,
+            "description": <value>,
+            "instruction": <value>,
+            "sent": <timestamp>
+            "onset": <timestamp>,
+            "effective": <timestamp>,
+            "expires": <timestamp>
           }
       },
       ...
