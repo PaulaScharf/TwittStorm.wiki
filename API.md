@@ -272,7 +272,7 @@ HTTP 1.1 200 OK
 
 ## 3.1 POST to get tweets 
 
-This endpoint searches for tweets for a specified polygon at a given time for a certain type of weather (e.g. ‘snowfall’ or ‘heavy rain’).
+This endpoint searches for tweets lying in specified polygon at a given time for a certain type of weather (e.g. ‘snowfall’ or ‘heavy rain’).
 Note: _Even though this is a POST method, it is getting tweets as a response._
 
 **Status**: specified / Prototype implemented  
