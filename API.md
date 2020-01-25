@@ -207,31 +207,31 @@ HTTP 1.1 200 OK
   "timestampOfAvailability": <timestampOfAvailability>,
   "geometry":
     {
-      "type":"FeatureCollection",
+      "type": "FeatureCollection",
       "features":
       [
         {
-          "type":"Feature",
+          "type": "Feature",
           "properties":
             {
-              "class":1
+              "class": <number>
             },
           "geometry":
             {
-              "type":"Polygon",
-              "coordinates": [[ [9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606] ]]
+              "type": "Polygon",
+              "coordinates": [[[<coordinate>, <coordinate>],[...],[...]]]
             }
         },
         {
-          "type":"Feature",
+          "type": "Feature",
           "properties":
             {
-              "class":1
+              "class": <number>
             },
           "geometry":
             {
-              "type":"Polygon",
-              "coordinates": [[ [9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606] ]]
+              "type": "Polygon",
+              "coordinates": [[[<coordinate>, <coordinate>],[...],[...]]]
             }
         },
       ]
