@@ -325,12 +325,13 @@ Note: _Even though this is a POST method, it is getting tweets as a response._
 ```  
 POST /api/v1/twitter/tweets
 {
-  twitterSearchQuery: {
-    geometry: <polygon: GeoJSON>
-    searchWords: [<searchWord>, <searchWord>,...]
-  },
+  twitterSearchQuery:
+    {
+      geometry: <polygon: GeoJSON>,
+      searchWords: [<searchWord>, <searchWord>,...]
+    },
   dwd_id: <dwd_id: String>,
-  currentTimestamp: <value>
+  currentTimestamp: <timestamp: number>
 }
 ```  
 *body parameters*:  
@@ -349,15 +350,16 @@ POST /api/v1/twitter/tweets
 ```
 HTTP 1.1 200 OK
 {  
-  "statuses": [
-    {
-      "_id": 12345
-      "created_at": "Tue Nov 05 13:20:47 +0000 2019",
-      "id": 1191706927539064835,
-      "dwd_id": 
-    },
-    ...
-  ]
+  "statuses":
+    [
+      {
+        "_id": <number>
+        "created_at": <Date>,
+        "id": <number>,
+        "dwd_id": <dwd_id>
+      },
+      ...
+    ]
 }  
 ```
   
@@ -388,8 +390,9 @@ HTTP 1.1 200 OK
 ```  
 POST /api/v1/twitter/tweets
 {
-  "twitterSearchQuery": {     
-		"geometry": {"coordinates":[[[[7.55859375,53.51418452077113],[6.2841796875,50.261253827584724],[7.8662109375,47.69497434186282],[12.7001953125,47.78363463526376],[14.809570312499998,51.31688050404585],[13.7109375,54.059387886623576],[9.3603515625,54.77534585936447],[7.55859375,53.51418452077113]]]]},     
+  "twitterSearchQuery":
+    {     
+      "geometry": {"coordinates":[[[[7.55859375,53.51418452077113],[6.2841796875,50.261253827584724],[7.8662109375,47.69497434186282],[12.7001953125,47.78363463526376],[14.809570312499998,51.31688050404585],[13.7109375,54.059387886623576],[9.3603515625,54.77534585936447],[7.55859375,53.51418452077113]]]]},     
 		"searchWords": ["Liebe", "Gott"]   
 		},   
 	"dwd_id": "2.49.0.1.276.0.DWD.PVW.1578258960000.cb58f881-c10e-4eae-a2b5-9634c367813c.DEU",   
@@ -401,15 +404,16 @@ POST /api/v1/twitter/tweets
  ```  
 HTTP 1.1 200 OK
 {  
-  "statuses": [
-    {
-      "_id": 12345
-      "created_at": "Tue Nov 05 13:20:47 +0000 2019",
-      "id": 1191706927539064835,
-      "dwd_id": 
-    },
-    ...
-  ]
+  "statuses":
+    [
+      {
+        "_id": 12345,
+        "created_at": "Tue Nov 05 13:20:47 +0000 2019",
+        "id": 1191706927539064835,
+        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1578258960000.cb58f881-c10e-4eae-a2b5-9634c367813c.DEU"
+      },
+      ...
+    ]
 }  
 ```
 
