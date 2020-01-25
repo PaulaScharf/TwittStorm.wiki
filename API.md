@@ -41,7 +41,7 @@ HTTP 1.1 200 OK
     [
       {
         "_id": <id>,
-        "type": "Unwetter",
+        "type": "unwetter",
         "dwd_id": <dwd_id>,
         "timestamps": [<timestamp>, <timestamp>, ...],
         "geometry": [
