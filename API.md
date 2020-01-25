@@ -207,9 +207,20 @@ HTTP 1.1 200 OK
   "timestampOfAvailability": <timestampOfAvailability>,
   "geometry":
     {
-      "type":"Polygon",
-      "coordinates": [[ [9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606] ]]
-TODO: !!!!!!!!!!!!! überprüfen, in radar.js steht "type": "FeatureCollection", "features": []
+      "type":"FeatureCollection",
+      "features":
+      [
+        {
+          "type":"Feature",
+          "properties":
+            {
+              "class":1
+            },
+          "geometry":
+            {
+              "type":"Polygon",
+              "coordinates": [[ [9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606] ]]
+
     }
 }
 ```
