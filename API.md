@@ -276,7 +276,8 @@ HTTP 1.1 200 OK
   "timestamp": 1579722600000,
   "timestampOfRequest": 1579729710315,
   "timestampOfAvailability": 1579728180000,
-  "geometry": {
+  "geometry":
+    {
     "type": "FeatureCollection",
     "features":
       [
@@ -285,23 +286,27 @@ HTTP 1.1 200 OK
           "properties":
             {
               "class": 1
+            },
+          "geometry":
+            {
+              "type": "Polygon",
+              "coordinates": [[ [12.2987,54.1692],[12.3259,54.1692],[12.3259,54.135],[12.2987,54.135],[12.2987,54.1692]]]
+            }
         },
-        "geometry": {
-          "type": "Polygon",
-          "coordinates": [[ [12.2987,54.1692],[12.3259,54.1692],[12.3259,54.135],[12.2987,54.135],[12.2987,54.1692]]]                }
-      },
-      {
-        "type": "Feature",
-        "properties": {
-          "class": 1
-        },
-        "geometry": {
-          "type": "Polygon",
-          "coordinates": [[[9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606]]]
+        {
+          "type": "Feature",
+          "properties":
+            {
+              "class": 1
+            },
+          "geometry":
+            {
+              "type": "Polygon",
+              "coordinates": [[[9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606]]]
+            }
         }
-      }
-    ]
-  }
+      ]
+    }
 }
 ```
 
