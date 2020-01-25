@@ -387,7 +387,7 @@ DELETE /api/v1/twitter/tweet
   
 | **Name**        | **type**           | **description**  | **required** |
 | ------------- | ------------- | ----- | ----- |
-| idstr | String| the id of a status/tweet, as given by twitter | yes |
+| idstr | String| the ID of a tweet (called status), as given by twitter | yes |
 
 **Response**:   
 *On success*:  
