@@ -209,7 +209,7 @@ HTTP 1.1 200 OK
     {
       "type":"Polygon",
       "coordinates": [[ [9.8779,54.1692],[9.9323,54.1692],[9.9323,54.1606] ]]
-<b>TODO: überprüfen, in radar.js steht "type": "FeatureCollection", "features": []</b>
+TODO: !!!!!!!!!!!!! überprüfen, in radar.js steht "type": "FeatureCollection", "features": []
     }
 }
 ```
