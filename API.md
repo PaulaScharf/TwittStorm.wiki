@@ -442,7 +442,7 @@ HTTP 1.1 200 OK
 ---
 # 4 Animation
 
-This endpoint retrieves past weather information. It will retrieve weather info for up to 10 old timestamps that are at most 50 minutes old.
+This endpoint retrieves past weather information, either severe weather warnings (see 4.1) or precipitaion radar data (see 4.2). It will retrieve weather info for up to 10 old timestamps.
 ## 4.1 GET previousWeather/warnings
 
 **Status**: specified / Prototype implemented  
