@@ -48,11 +48,11 @@ HTTP 1.1 200 OK
           [
             {
               "type":"MultiPolygon",
-              "coordinates":[[[[...],[...],[...],...]]]
+              "coordinates":[[[[<coordinate>, <coordinate>],[...],[...],...]]]
             }, 
             {
               "type":"MultiPolygon",
-              "coordinates":[[[[...],[...],[...],...]]]
+              "coordinates":[[[[<coordinate>, <coordinate>],[...],[...],...]]]
             },
             ...
           ],
