@@ -44,7 +44,8 @@ HTTP 1.1 200 OK
         "type": "unwetter",
         "dwd_id": <dwd_id>,
         "timestamps": [<timestamp>, <timestamp>, ...],
-        "geometry": [
+        "geometry":
+        [
            {
                "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
            }, 
