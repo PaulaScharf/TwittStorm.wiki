@@ -59,7 +59,10 @@ HTTP 1.1 200 OK
         "properties": {
           "event": <value>,
           "ec_ii": <value>,
-          ...
+          "certainty": <value>,
+          "description": <value>,
+          "instruction": <value>,
+          "sent": <timestamp>
           "onset": <timestamp>,
           "effective": <timestamp>,
           "expires": <timestamp>
@@ -119,9 +122,6 @@ HTTP 1.1 200 OK
         "properties": {
            "event":"NEBEL",
            "ec_ii":"59",
-           "responseType":"Prepare",
-           "urgency":"Immediate",
-           "severity":"Minor",
            "certainty":"Likely",
            "description":"Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.",
            "instruction":null,
