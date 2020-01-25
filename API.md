@@ -45,15 +45,17 @@ HTTP 1.1 200 OK
         "dwd_id": <dwd_id>,
         "timestamps": [<timestamp>, <timestamp>, ...],
         "geometry":
-        [
-           {
-               "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
-           }, 
-           {
-               "type":"MultiPolygon","coordinates":[[[[...],[...],[...],...]]]
-           },
-           ...
-        ],
+          [
+            {
+              "type":"MultiPolygon",
+              "coordinates":[[[[...],[...],[...],...]]]
+            }, 
+            {
+              "type":"MultiPolygon",
+              "coordinates":[[[[...],[...],[...],...]]]
+            },
+            ...
+          ],
         "properties": {
           "event": <value>,
           "ec_ii": <value>,
