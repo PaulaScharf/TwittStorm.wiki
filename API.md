@@ -476,14 +476,12 @@ DELETE /api/v1/twitter/tweet
   
 | **Name**        | **type**           | **description**  | **required** |
 | ------------- | ------------- | ----- | ----- |
-| idstr | String| the ID of a tweet (called status), as given by twitter | yes |
+| idstr | String | the ID of a tweet (called status), as given by twitter | yes |
 
 **Response**:   
 *On success*:  
 ```
 HTTP 1.1 200 OK
-
-
 ```   
 *On error*:
 - in case the request attributes contain errors
@@ -512,7 +510,7 @@ HTTP 1.1 200 OK
  ```  
 DELETE /api/v1/twitter/tweet
 {
-  "idstr": 12345
+  "idstr": "1221553456500150272"
 }
 ```
 **Example Response**:
