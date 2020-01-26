@@ -531,7 +531,8 @@ HTTP 1.1 200 OK
             "sent": <timestamp>
             "onset": <timestamp>,
             "effective": <timestamp>,
-            "expires": <timestamp>
+            "expires": <timestamp>,
+            "class": <timestamp>
           }
       },
       ...
@@ -565,7 +566,8 @@ HTTP 1.1 200 OK
             "sent": <timestamp>
             "onset": <timestamp>,
             "effective": <timestamp>,
-            "expires": <timestamp>
+            "expires": <timestamp>,
+            "class": <timestamp>
           }
       },
       ...
@@ -663,7 +665,7 @@ TODO: anpassen und ... entfernen
             "onset": 1580062380000,
             "effective": 1580062380000,
             "expires": 1580108400000,
-            "class": "1580066394232" ??????
+            "class": "1580066694689" ??????
           }
       }
     ]
