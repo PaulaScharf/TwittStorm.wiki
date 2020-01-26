@@ -89,15 +89,15 @@ Must contain:
 * `mapbox` - keys for mapbox
    * `access_key`
   
-### Example
+### Example (not real keys)
 ```yaml
 keys:
   twitter:
-    consumer_key: 6Fj10fMp8EMNJPA5DzdE1RASs
-    consumer_secret: NEWEkcmMyAKHCDUMTnzOCQkAX898lLpZYk13DtFVFFW1HncEBs
-    access_token_key: 1219561525809164322-0OOX3rRj84BsXedBhscV4d7gEOIAsk
-    access_token_secret: QEhuKDgcqWo9X8VgG34LvWo4J1Hxp2hV8dDWoiZb1nw4t
+    consumer_key: 6Fj10fMp8EMNJPA5DzdE1RASa
+    consumer_secret: NEWEkcmMyAKHCDUMTnzOCQkAX898lLpZYk13DtFVFFW1HncEBa
+    access_token_key: 1219561525809164322-0OOX3rRj84BsXedBhscV4d7gEOIAak
+    access_token_secret: QEhuKDgcqWo9X8VgG34LvWo4J1Hxp2hV8dDWoiZb1nw3t
   mapbox:
     access_key: >-
-      pk.eyJ1Ijoib3VhZ2Fkb3Vnb3UiLCJhIjoiY2pvZTNodGRzMnY4cTNxbmx2eXF6czExcCJ9.pqbCaR8fTaR9q1dipdthAA
+      pk.eyJ1Ijoib3VhZ2Fkb3Vnb3UiLCJhIjoiX2pvZTNodGRzMnY4cTNxbmx2eXF6czExcCJ9.pqbCaR8fTaR9q1dipdthAA
 ```
