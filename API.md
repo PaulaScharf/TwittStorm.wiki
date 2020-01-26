@@ -614,7 +614,13 @@ TODO: anpassen und ... entfernen
         "type": "unwetter",
         "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580062380000.ae18eb92-70f6-42df-8bc6-dfdba2034f85.DEU",
         "timestamps": [1580066394232],
-        "geometry": [...]
+        "geometry":
+          [
+            {
+              "type": "MultiPolygon",
+              "coordinates": [[[[12.9637, 49.104],[12.9514, 49.1247],[12.9235, 49.134],...]]]
+            }
+          ],
         "properties": {
             "event": "GLÄTTE",
             "ec_ii": "84",
