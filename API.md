@@ -731,36 +731,32 @@ GET /api/v1/previousWeather/rainRadar/{currentTimestamp}
 ```
 HTTP 1.1 200 OK
 {
-   "type": "rainRadar",
-   "length": <length of answer>,
-   "radProd": <product code>,
-   <timestamp 1>: [
-       {
-            "_id": <id>,
-            "type": "rainRadar",
-            ...
-       },
-       {
-            "_id": <id>,
-            "type": "rainRadar",
-            ...
-       },
-       ...
-   ],
-   ...
-   <timestamp 10>: [
-       {
-            "_id": <id>,
-            "type": "rainRadar",
-            ...
-       },
-       {
-            "_id": <id>,
-            "type": "rainRadar",
-            ...
-       },
-       ...
-   ]
+  "type": "previousRainRadar",
+  "length": <length of answer>,
+  "radProd": <radarProduct>,
+  <timestamp 1>:
+    [
+      {
+        "_id": <id>,
+        "type": "rainRadar",
+        "radarProduct": <radarProduct>,
+        "date": <date>,
+        "timestamp": <timestamp>,
+        "geometry":
+          {
+            "type": "FeatureCollection",
+            "features":
+              [
+              ...
+              ]
+          }
+      }
+    ],
+  <timestamp 2>:
+
+
+
+
 }
 ```   
 *On error*:
