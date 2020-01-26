@@ -20,7 +20,7 @@ mongodb:
   
 ---
 ## `map`  
-Default configuration for the map. Will be overwritten by parameters in the URL if present. 
+Default configuration for the map. Will be overwritten by parameters in the URL if present.  
 Must contain:
 * `center` - coordinates to the center of the map (first longitude than latitude)
 * `zoom` - level of zoom
@@ -42,4 +42,62 @@ Rate at which new weather events are requested from the server as milliseconds
 ```yaml
 refresh_rate: 300000
 ```
+    
+---
+## `timestamp_last_warnings_request`  
+Timestamp of the last request for new severe weather warnings from the dwd
   
+### Example
+```yaml
+timestamp_last_warnings_request: 1537514469040
+```
+    
+---
+## `max_age_tweets`  
+How far back tweets are being searched from now in minutes. Maximum and default is one week back. the default is used if the value is `null`.
+  
+### Example
+```yaml
+max_age_tweets: null
+```
+    
+---
+## `demo`  
+Configuration for the demo data.  
+Must contain:
+* `timestamp_start` - beginning of the demo data as an epoch timestamp
+* `timestamp_end` - end of the demo data as an epoch timestamp
+* `location` - location of the demo data relative to the location of the repository
+  
+### Example
+```yaml
+demo:
+  timestamp_start: 1537513200000
+  timestamp_end: 1537524006000
+  location: ../demo/
+```
+    
+---
+## `keys`  
+User keys for third party libraries.
+Must contain:
+* `twitter` - keys for twitter authentication
+   * `consumer_key`
+   * `consumer_secret`
+   * `access_token_key`
+   * `access_token_secret`
+* `mapbox` - keys for mapbox
+   * `access_key`
+  
+### Example
+```yaml
+keys:
+  twitter:
+    consumer_key: 6Fj10fMp8EMNJPA5DzdE1RASs
+    consumer_secret: NEWEkcmMyAKHCDUMTnzOCQkAX898lLpZYk13DtFVFFW1HncEBs
+    access_token_key: 1219561525809164322-0OOX3rRj84BsXedBhscV4d7gEOIAsk
+    access_token_secret: QEhuKDgcqWo9X8VgG34LvWo4J1Hxp2hV8dDWoiZb1nw4t
+  mapbox:
+    access_key: >-
+      pk.eyJ1Ijoib3VhZ2Fkb3Vnb3UiLCJhIjoiY2pvZTNodGRzMnY4cTNxbmx2eXF6czExcCJ9.pqbCaR8fTaR9q1dipdthAA
+```
