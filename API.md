@@ -102,7 +102,7 @@ HTTP 1.1 200 OK
 
 **Example Request**:
  ```  
-GET /api/v1/warnings/1578303864352
+GET /api/v1/warnings/1578303930000
 ```
 **Example Response**:
 ```  
