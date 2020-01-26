@@ -319,13 +319,19 @@ Note: _Even though this is a POST method, it is getting tweets as a response._
 ```  
 POST /api/v1/twitter/tweets
 {
-  twitterSearchQuery:
+  "twitterSearchQuery":
     {
-      geometry: <polygon: GeoJSON>,
-      searchWords: [<searchWord>, <searchWord>,...]
+      "geometry":
+
+        "geometry":
+          {
+            "type": "MultiPolygon",
+            "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
+          },
+      "searchWords": [<searchWord>, <searchWord>,...]
     },
-  dwd_id: <dwd_id: String>,
-  currentTimestamp: <timestamp: number>
+  "dwd_id": <dwd_id: String>,
+  "currentTimestamp": <timestamp: number>
 }
 ```  
 *body parameters*:  
