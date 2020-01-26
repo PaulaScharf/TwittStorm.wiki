@@ -344,7 +344,7 @@ POST /api/v1/twitter/tweets
 
 
 **Response**:   
-*On success*:
+*On success*:    
 The attributes .... are just included in the response in case existing tweets are returned. If there are no matching tweets available, the response will only consist of ...  .
 ```
 UNTERSCHEIDEN, OB TWEETS ENTHALTEN ODER KEINE, ERGIBT UNTERSCHIEDLICHE RESPONSE
