@@ -347,10 +347,12 @@ HTTP 1.1 200 OK
   "statuses":
     [
       {
-        "_id": <number>
+        "type": "Tweet",
+        "_id": <number - ne, String??>,
         "created_at": <Date>,
         "id": <number>,
-        "dwd_id": <dwd_id>
+        "dwd_id": <dwd_id>,
+        "requestTime": <timestamp>
       },
       ...
     ]
