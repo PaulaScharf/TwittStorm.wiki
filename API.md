@@ -409,22 +409,12 @@ POST /api/v1/twitter/tweets
       "geometry":
         {
           "type": "MultiPolygon",
-          "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
+          "coordinates": [[[[8.2374, 51.1039],[8.2264, 51.1218],[8.1992, 51.12],...]]]
         },
-      "searchWords": [<searchWord>, <searchWord>,...]
+      "searchWords": ["Blitzeis", "Glätte", "Glatteis", "glatt", "spiegelglatt", "Eisglätte", "gefrierender Regen", "icy", "black ice", "glaze ice", "freezing rain", "verglas"]
     },
-  "dwd_id": <dwd_id: String>,
-  "currentTimestamp": <timestamp: number>
-}
-
-{
-  "twitterSearchQuery":
-    {     
-      "geometry": {"coordinates":[[[[7.55859375,53.51418452077113],[6.2841796875,50.261253827584724],[7.8662109375,47.69497434186282],[12.7001953125,47.78363463526376],[14.809570312499998,51.31688050404585],[13.7109375,54.059387886623576],[9.3603515625,54.77534585936447],[7.55859375,53.51418452077113]]]]},     
-		"searchWords": ["Liebe", "Gott"]   
-		},   
-	"dwd_id": "2.49.0.1.276.0.DWD.PVW.1578258960000.cb58f881-c10e-4eae-a2b5-9634c367813c.DEU",   
-	"currentTimestamp": 1578303864352
+  "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580069820000.2190ce1f-4644-4686-a38a-3b80fc27ec28.DEU",
+  "currentTimestamp": 1580078136233
 }
 ```
 
