@@ -94,7 +94,7 @@ HTTP 1.1 200 OK
 ```  
  HTTP 1.1 404 Not Found
 {
-   err_msg: "Not Found"
+  err_msg: "Not Found"
 }
 ```  
 
@@ -253,7 +253,7 @@ HTTP 1.1 200 OK
 ```  
  HTTP 1.1 404 Not Found
 {
-   err_msg: "Parameters are not valid"
+  err_msg: "Parameters are not valid"
 }
 ```  
 
@@ -396,7 +396,7 @@ HTTP 1.1 200 OK
 ```  
  HTTP 1.1 404 Not Found
 {
-   err_msg: "Not Found"
+  err_msg: "Not Found"
 }
 ```  
 
@@ -502,7 +502,7 @@ HTTP 1.1 200 OK
 ```  
  HTTP 1.1 404 Not Found
 {
-   err_msg: "Not Found"
+  err_msg: "Not Found"
 }
 ```  
 
@@ -640,7 +640,7 @@ TODO: TWEETS fehlen noch
 ```  
  HTTP 1.1 404 Not Found
 {
-   err_msg: "Parameters are not valid"
+  err_msg: "Parameters are not valid"
 }
 ```  
 **Example Request**:
@@ -844,7 +844,7 @@ TODO: TWEETS fehlen noch
 ```  
  HTTP 1.1 404 Not Found
 {
-   err_msg: "Parameters are not valid"
+  err_msg: "Parameters are not valid"
 }
 ```  
 **Example Request**:
@@ -1004,16 +1004,18 @@ HTTP 1.1 200 OK
 ```  
  HTTP 1.1 404 Not Found
 {
-   err_msg: "Not Found"
+  err_msg: "Not Found"
 }
 ```  
 **Example Request**:
  ```  
 POST /api/v1/config
 {
+  "map.zoom": 6,
   "current_time": 500000
 }
 ```
 **Example Response**:
 ```  
+HTTP 1.1 200 OK
 ```
