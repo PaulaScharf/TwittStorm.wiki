@@ -405,6 +405,20 @@ HTTP 1.1 200 OK
 POST /api/v1/twitter/tweets
 {
   "twitterSearchQuery":
+    {
+      "geometry":
+        {
+          "type": "MultiPolygon",
+          "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
+        },
+      "searchWords": [<searchWord>, <searchWord>,...]
+    },
+  "dwd_id": <dwd_id: String>,
+  "currentTimestamp": <timestamp: number>
+}
+
+{
+  "twitterSearchQuery":
     {     
       "geometry": {"coordinates":[[[[7.55859375,53.51418452077113],[6.2841796875,50.261253827584724],[7.8662109375,47.69497434186282],[12.7001953125,47.78363463526376],[14.809570312499998,51.31688050404585],[13.7109375,54.059387886623576],[9.3603515625,54.77534585936447],[7.55859375,53.51418452077113]]]]},     
 		"searchWords": ["Liebe", "Gott"]   
@@ -417,6 +431,34 @@ POST /api/v1/twitter/tweets
 **Example Response**:
  ```  
 HTTP 1.1 200 OK
+{  
+  "statuses":
+    [
+      {
+        "type": "Tweet",
+        "_id": <String>,
+        "dwd_id": <dwd_id>,
+        "requestTime": <timestamp>,
+        "timestamp": <timestamp>,
+        "id": <number>,
+        "idstr": <String>,
+        "statusmessage": <String>,
+        "author": 
+          {
+            "id": <number>
+            "name": <String>
+            "location_home": <String>
+          },
+        "location_actual":
+          {
+            "type": "Point",
+            "coordinates": [<coordinate>, <coordinate>]
+          }
+      },
+      ...
+    ]
+}  
+
 {  
   "statuses":
     [
