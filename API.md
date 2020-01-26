@@ -507,7 +507,7 @@ HTTP 1.1 200 OK
 ```  
 
 **Example Request**:
- ```  
+```  
 DELETE /api/v1/twitter/tweet
 {
   "idstr": "1221553456500150272"
