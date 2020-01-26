@@ -502,6 +502,9 @@ GET /api/v1/previousWeather/warnings/{currentTimestamp}
 *On success*:  
 ```
 HTTP 1.1 200 OK
+
+TODO: TWEETS fehlen noch
+
 {
   "type": "SevereWeatherWarnings",
   <timestamp 1>:
@@ -606,6 +609,9 @@ GET /api/v1/previousWeather/warnings/1580066004235
 **Example Response**:
 ```  
 HTTP 1.1 200 OK
+
+TODO: TWEETS fehlen noch
+
 {
   "type":"severeWeatherWarnings",
   "1580066394232":
@@ -684,6 +690,9 @@ GET /api/v1/previousWeather/rainRadar/{currentTimestamp}
 *On success*:  
 ```
 HTTP 1.1 200 OK
+
+TODO: TWEETS fehlen noch
+
 {
   "type": "previousRainRadar",
   "length": <length of answer>,
@@ -759,8 +768,7 @@ GET /api/v1/previousWeather/rainRadar/1580068059583
 ```  
 HTTP 1.1 200 OK
 
-TODO: anpassen
-
+TODO: TWEETS fehlen noch
 
 {
   "type": "previousRainRadar",
@@ -802,7 +810,7 @@ TODO: anpassen
                   "geometry":
                     {
                       "type": "Polygon",
-                      "coordinates": [[ [10.8979, 54.9054 ],[ 10.9251, 54.9054 ],[ 10.9251, 54.8968 ], ...]]
+                      "coordinates": [[[10.8979, 54.9054],[10.9251, 54.9054],[10.9251, 54.8968],...]]
                     }
                 }
               ]
