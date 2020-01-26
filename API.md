@@ -528,7 +528,7 @@ HTTP 1.1 200 OK
             "certainty": <value>,
             "description": <value>,
             "instruction": <value>,
-            "sent": <timestamp>
+            "sent": <timestamp>,
             "onset": <timestamp>,
             "effective": <timestamp>,
             "expires": <timestamp>,
@@ -563,7 +563,7 @@ HTTP 1.1 200 OK
             "certainty": <value>,
             "description": <value>,
             "instruction": <value>,
-            "sent": <timestamp>
+            "sent": <timestamp>,
             "onset": <timestamp>,
             "effective": <timestamp>,
             "expires": <timestamp>,
@@ -635,7 +635,7 @@ TODO: anpassen und ... entfernen
             "onset": 1580062380000,
             "effective": 1580062380000,
             "expires": 1580108400000,
-            "class": "1580066394232" ??????
+            "class": "1580066394232"
           }
       },
       ...
@@ -665,7 +665,7 @@ TODO: anpassen und ... entfernen
             "onset": 1580062380000,
             "effective": 1580062380000,
             "expires": 1580108400000,
-            "class": "1580066694689" ??????
+            "class": "1580066694689"
           }
       }
     ]
