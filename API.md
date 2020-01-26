@@ -606,10 +606,6 @@ GET /api/v1/previousWeather/warnings/1580066004235
 **Example Response**:
 ```  
 HTTP 1.1 200 OK
-
-TODO: anpassen und ... entfernen
-
-
 {
   "type":"severeWeatherWarnings",
   "1580066394232":
@@ -639,8 +635,7 @@ TODO: anpassen und ... entfernen
             "expires": 1580108400000,
             "class": "1580066394232"
           }
-      },
-      ...
+      }
     ],
   "1580066694689":
     [
@@ -764,81 +759,95 @@ GET /api/v1/previousWeather/rainRadar/1578299486217
 ```  
 HTTP 1.1 200 OK
 
-TODO: anpassen und ... entfernen
+TODO: anpassen
 
 
 {
-  "type":"rainRadar",
+  "type":"previousRainRadar",
   "length": 2,
   "radProd": RY,
-  "1578299486217": [
-    {
-      "_id":"5e12f05e2276022aa43b2fb6",
-      "type":"rainRadar",
-      "radarProduct":"SF",
-      "date":"2020-01-06 12:50:00",
-      "timestamp":1578299486217,
-      "geometry": {
-         "type":"FeatureCollection",
-         "features": [
-           {
-             "type":"Feature",
-             "properties": {
-               "class":1
-             },
-             "geometry": {
-               "type":"Polygon",
-               "coordinates": [[ ... ]]
-             }
-           },
-           {
-             "type":"Feature",
-             "properties": {
-               "class":1
-             },
-             "geometry": {
-               "type":"Polygon",
-               "coordinates": [[ ... ]]
-             }
-           }
-         ]
-       }
-    }
-  ], "1578299912201": [
-    {
-      "_id":"5e12f05e2276022aa43b2fb6",
-      "type":"rainRadar",
-      "radarProduct":"SF",
-      "date":"2020-01-06 12:50:00",
-      "timestamp":1578299912201,
-      "geometry": {
-         "type":"FeatureCollection",
-         "features": [
-           {
-             "type":"Feature",
-             "properties": {
-               "class":1
-             },
-             "geometry": {
-               "type":"Polygon",
-               "coordinates": [[ ... ]]
-             }
-           },
-           {
-             "type":"Feature",
-             "properties": {
-               "class":1
-             },
-             "geometry": {
-               "type":"Polygon",
-               "coordinates": [[ ... ]]
-             }
-           }
-         ]
-       }
-    }
-  ],
-  ...
+  "1578299486217":
+    [
+      {
+        "_id":"5e12f05e2276022aa43b2fb6",
+        "type":"rainRadar",
+        "radarProduct":"SF",
+        "date":"2020-01-06 12:50:00",
+        "timestamp":1578299486217,
+        "geometry":
+          {
+            "type":"FeatureCollection",
+            "features":
+              [
+                {
+                  "type":"Feature",
+                  "properties":
+                    {
+                      "class":1
+                    },
+                  "geometry":
+                    {
+                      "type":"Polygon",
+                      "coordinates": [[ ... ]]
+                    }
+                },
+                {
+                  "type":"Feature",
+                  "properties":
+                    {
+                      "class":1
+                    },
+                  "geometry":
+                    {
+                      "type":"Polygon",
+                      "coordinates": [[ ... ]]
+                    }
+                }
+              ]
+          }
+      }
+    ],
+  "1578299912201":
+    [
+      {
+        "_id": "5e12f05e2276022aa43b2fb6",
+        "type": "rainRadar",
+        "radarProduct": "SF",
+        "date": "2020-01-06 12:50:00",
+        "timestamp": 1578299912201,
+        "geometry":
+          {
+            "type":"FeatureCollection",
+            "features":
+              [
+                {
+                  "type":"Feature",
+                  "properties":
+                    {
+                      "class":1
+                    },
+                  "geometry":
+                    {
+                      "type":"Polygon",
+                      "coordinates": [[ ... ]]
+                    }
+                },
+                {
+                  "type":"Feature",
+                  "properties":
+                    {
+                      "class":1
+                    },
+                  "geometry":
+                    {
+                      "type":"Polygon",
+                      "coordinates": [[ ... ]]
+                    }
+                }
+              ]
+          }
+      }
+    ]
 }
 ``` 
 ---
