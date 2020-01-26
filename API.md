@@ -502,16 +502,42 @@ GET /api/v1/previousWeather/warnings/{currentTimestamp}
 ```
 HTTP 1.1 200 OK
 {
-   "type": "SevereWeatherWarnings",
-   <timestamp 1>: [
-       {
-            "_id": <id>,
-            "type": "Unwetter"
+  "type": "SevereWeatherWarnings",
+  <timestamp 1>:
+    [
+      {
+        "_id": <id>,
+        "type": "unwetter"
+        "dwd_id": <dwd_id>,
+        "timestamps": [<timestamp>, <timestamp>, ...],
+        "geometry":
+          [
+            {
+              "type": "MultiPolygon",
+              "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
+            }, 
+            {
+              "type": "MultiPolygon",
+              "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
+            },
             ...
+          ],
+        "properties":
+          {
+            "event": <value>,
+            "ec_ii": <value>,
+            "certainty": <value>,
+            "description": <value>,
+            "instruction": <value>,
+            "sent": <timestamp>
+            "onset": <timestamp>,
+            "effective": <timestamp>,
+            "expires": <timestamp>
+          }
        },
        {
             "_id": <id>,
-            "type": "Unwetter",
+            "type": "unwetter",
             ...
        },
        ...
