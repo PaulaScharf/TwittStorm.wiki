@@ -710,7 +710,30 @@ TODO: TWEETS fehlen noch
             "type": "FeatureCollection",
             "features":
               [
-              ...
+                {
+                  "type": "Feature",
+                  "properties":
+                    {
+                      "class": <number>
+                    },
+                  "geometry":
+                    {
+                      "type": "Polygon",
+                      "coordinates": [[[<coordinate>, <coordinate>],[...],[...],...]]
+                    }
+                },
+                {
+                  "type":"Feature",
+                  "properties":
+                    {
+                      "class": <number>
+                    },
+                  "geometry":
+                    {
+                      "type": "Polygon",
+                      "coordinates": [[[<coordinate>, <coordinate>],[...],[...],...]]
+                    }
+                }
               ]
           }
       },
@@ -729,7 +752,30 @@ TODO: TWEETS fehlen noch
             "type": "FeatureCollection",
             "features":
               [
-              ...
+                {
+                  "type": "Feature",
+                  "properties":
+                    {
+                      "class": <number>
+                    },
+                  "geometry":
+                    {
+                      "type": "Polygon",
+                      "coordinates": [[[<coordinate>, <coordinate>],[...],[...],...]]
+                    }
+                },
+                {
+                  "type":"Feature",
+                  "properties":
+                    {
+                      "class": <number>
+                    },
+                  "geometry":
+                    {
+                      "type": "Polygon",
+                      "coordinates": [[[<coordinate>, <coordinate>],[...],[...],...]]
+                    }
+                }
               ]
           }
       },
