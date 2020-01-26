@@ -602,6 +602,10 @@ GET /api/v1/previousWeather/warnings/1578299486217
 **Example Response**:
 ```  
 HTTP 1.1 200 OK
+
+TODO: anpassen und ... entfernen
+
+
 {
   "type":"severeWeatherWarnings",
   "1578299486217": [
