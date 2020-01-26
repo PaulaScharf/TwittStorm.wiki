@@ -512,7 +512,7 @@ HTTP 1.1 200 OK
  ```  
 DELETE /api/v1/twitter/tweet
 {
-  id: 12345
+  "idstr": 12345
 }
 ```
 **Example Response**:
