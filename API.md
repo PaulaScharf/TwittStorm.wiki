@@ -322,8 +322,6 @@ POST /api/v1/twitter/tweets
   "twitterSearchQuery":
     {
       "geometry":
-
-        "geometry":
           {
             "type": "MultiPolygon",
             "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
