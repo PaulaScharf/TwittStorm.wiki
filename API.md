@@ -322,10 +322,10 @@ POST /api/v1/twitter/tweets
   "twitterSearchQuery":
     {
       "geometry":
-          {
-            "type": "MultiPolygon",
-            "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
-          },
+        {
+          "type": "MultiPolygon",
+          "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
+        },
       "searchWords": [<searchWord>, <searchWord>,...]
     },
   "dwd_id": <dwd_id: String>,
