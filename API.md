@@ -533,72 +533,12 @@ HTTP 1.1 200 OK
             "effective": <timestamp>,
             "expires": <timestamp>
           }
-       },
-       {
-        "_id": <id>,
-        "type": "unwetter"
-        "dwd_id": <dwd_id>,
-        "timestamps": [<timestamp>, <timestamp>, ...],
-        "geometry":
-          [
-            {
-              "type": "MultiPolygon",
-              "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
-            }, 
-            {
-              "type": "MultiPolygon",
-              "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
-            },
-            ...
-          ],
-        "properties":
-          {
-            "event": <value>,
-            "ec_ii": <value>,
-            "certainty": <value>,
-            "description": <value>,
-            "instruction": <value>,
-            "sent": <timestamp>
-            "onset": <timestamp>,
-            "effective": <timestamp>,
-            "expires": <timestamp>
-          }
       },
       ...
     ],
   <timestamp 2>:
     [
       {
-        "_id": <id>,
-        "type": "unwetter"
-        "dwd_id": <dwd_id>,
-        "timestamps": [<timestamp>, <timestamp>, ...],
-        "geometry":
-          [
-            {
-              "type": "MultiPolygon",
-              "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
-            }, 
-            {
-              "type": "MultiPolygon",
-              "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
-            },
-            ...
-          ],
-        "properties":
-          {
-            "event": <value>,
-            "ec_ii": <value>,
-            "certainty": <value>,
-            "description": <value>,
-            "instruction": <value>,
-            "sent": <timestamp>
-            "onset": <timestamp>,
-            "effective": <timestamp>,
-            "expires": <timestamp>
-          }
-       },
-       {
         "_id": <id>,
         "type": "unwetter"
         "dwd_id": <dwd_id>,
