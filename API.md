@@ -963,10 +963,10 @@ This endpoint updates the config.yaml.
 ```  
 POST /api/v1/config
 {
-   "map.center": <array with two elements (x and y extent)>,
-   "map.zoom": <zoomlevel>,
-   "max_age_tweets": <milliseconds>,
-   "current_time": <Epoch timestamp>
+  "map.center": <array with two elements (x and y extent)>,
+  "map.zoom": <zoomlevel>,
+  "max_age_tweets": <milliseconds>,
+  "current_time": <Epoch timestamp>
 }
 ``` 
 *body parameters:*
