@@ -120,11 +120,11 @@ HTTP 1.1 200 OK
           [
             {
               "type": "MultiPolygon",
-              "coordinates": [[[[6.1998, 50.5426],[6.1969, 50.5359],[6.1852, 50.5416],...]]]
+              "coordinates": [[[[9.9091, 47.5387],[9.879, 47.5466],[9.8689, 47.5578],...]]]
             }, 
             {
               "type": "MultiPolygon",
-              "coordinates": [[[[6.3799, 49.5509],[6.3588, 49.5737],[6.392, 49.6004],...]]]
+              "coordinates": [[[[9.985, 47.7521],[9.9683, 47.7442],[9.9382, 47.752],...]]]
             },
             ...
           ],
@@ -133,7 +133,7 @@ HTTP 1.1 200 OK
             "event": "LEICHTER SCHNEEFALL",
             "ec_ii": "70",
             "certainty": "Likely",
-            "description": "TODO!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!.",
+            "description": "Es tritt im Warnzeitraum oberhalb 800 m leichter Schneefall mit Mengen zwischen 5 cm und 10 cm auf. In Staulagen werden Mengen bis 15 cm erreicht. Die Schneefallgrenze fällt auf 800 Meter.",
             "instruction": null,
             "sent": 1578301740000,
             "onset": 1578301740000,
@@ -152,10 +152,6 @@ HTTP 1.1 200 OK
               "type": "MultiPolygon",
               "coordinates": [[[[10.0138, 53.8399],[9.9919, 53.8268],[9.9844, 53.8267],...]]]
             }, 
-            {
-              "type": "MultiPolygon",
-              "coordinates": [[[[7.0976, 53.5125],[7.1281, 53.4969],[7.1606, 53.5004],...]]]
-            },
             ...
           ],
         "properties": 
