@@ -426,26 +426,34 @@ HTTP 1.1 200 OK
     [
       {
         "type": "Tweet",
-        "_id": <String>,
-        "dwd_id": <dwd_id>,
-        "requestTime": <timestamp>,
-        "timestamp": <timestamp>,
-        "id": <number>,
-        "idstr": <String>,
-        "statusmessage": <String>,
-        "author": 
-          {
-            "id": <number>
-            "name": <String>
-            "location_home": <String>
-          },
-        "location_actual":
-          {
-            "type": "Point",
-            "coordinates": [<coordinate>, <coordinate>]
-          }
+        "_id": "5e2dfcb44895440012d66e55",
+        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580069820000.2190ce1f-4644-4686-a38a-3b80fc27ec28.DEU",
+        "requestTime": 1580072116522,
       },
-      ...
+      {
+        "type": "Tweet",
+        "_id": "5e2dfef16598f200127479b2",
+        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580069820000.2190ce1f-4644-4686-a38a-3b80fc27ec28.DEU",
+        "requestTime": 1580072690300,
+      },
+      {
+        "type": "Tweet",
+        "_id": "5e2e01206598f200127479cc",
+        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580069820000.2190ce1f-4644-4686-a38a-3b80fc27ec28.DEU",
+        "requestTime": 1580073249462,
+      },
+      {
+        "type": "Tweet",
+        "_id": "5e2e0d67c946d10012389c33",
+        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580069820000.2190ce1f-4644-4686-a38a-3b80fc27ec28.DEU",
+        "requestTime": 1580076392091,
+      },
+      {
+        "type": "Tweet",
+        "_id": "5e2e1350dca89700126bafc9",
+        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580069820000.2190ce1f-4644-4686-a38a-3b80fc27ec28.DEU",
+        "requestTime": 1580077903675,
+      }
     ]
 }  
 
