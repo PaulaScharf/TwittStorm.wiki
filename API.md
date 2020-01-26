@@ -31,7 +31,7 @@ This endpoint returns severe weather warning data (rain, snowfall, thunderstorm 
 GET /api/v1/warnings/{timestamp}
 ```  
 + Parameters
-    + timestamp (int) - a timestamp in Epoch milliseconds
+    + timestamp (number) - a timestamp in Epoch milliseconds
 
 **Response**:   
 *On success*:  
