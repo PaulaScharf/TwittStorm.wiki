@@ -110,7 +110,7 @@ Must contain:
 * `radar` - URL for retrieving rain radar images
 
   
-### Example (not real keys)
+### Example
 ```yaml
 dwd:
   warnings: >-
