@@ -750,13 +750,59 @@ HTTP 1.1 200 OK
               ...
               ]
           }
-      }
+      },
+      {
+        "_id": <id>,
+        "type": "rainRadar",
+        "radarProduct": <radarProduct>,
+        "date": <date>,
+        "timestamp": <timestamp>,
+        "geometry":
+          {
+            "type": "FeatureCollection",
+            "features":
+              [
+              ...
+              ]
+          }
+      },
+      ...
     ],
   <timestamp 2>:
-
-
-
-
+    [
+      {
+        "_id": <id>,
+        "type": "rainRadar",
+        "radarProduct": <radarProduct>,
+        "date": <date>,
+        "timestamp": <timestamp>,
+        "geometry":
+          {
+            "type": "FeatureCollection",
+            "features":
+              [
+              ...
+              ]
+          }
+      },
+      {
+        "_id": <id>,
+        "type": "rainRadar",
+        "radarProduct": <radarProduct>,
+        "date": <date>,
+        "timestamp": <timestamp>,
+        "geometry":
+          {
+            "type": "FeatureCollection",
+            "features":
+              [
+              ...
+              ]
+          }
+      },
+      ...
+    ],
+  ...
 }
 ```   
 *On error*:
