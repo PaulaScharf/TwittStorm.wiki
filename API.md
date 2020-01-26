@@ -621,7 +621,7 @@ HTTP 1.1 200 OK
 GET /api/v1/previousWeather/rainRadar/{currentTimestamp}
 ```  
 + Parameters
-   + currentTimestamp (number) - current time as Epoch timestamp
+   + currentTimestamp (number) - current time in Epoch milliseconds
 
 **Response**:   
 *On success*:  
