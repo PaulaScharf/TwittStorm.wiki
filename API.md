@@ -597,7 +597,7 @@ HTTP 1.1 200 OK
 ```  
 **Example Request**:
  ```  
-GET /api/v1/previousWeather/warnings/1578299486217
+GET /api/v1/previousWeather/warnings/1580066004235
 ```
 **Example Response**:
 ```  
@@ -608,26 +608,24 @@ TODO: anpassen und ... entfernen
 
 {
   "type":"severeWeatherWarnings",
-  "1578299486217": [
+  "1580066394232": [
      {
-        "_id":"5e12f05e2276022aa43b2fb6",
-        "type":"unwetter",
-        "dwd_id":"2.49.0.1.276.0.DWD.PVW.1578296520000.138ed431-3d4b-4931-bfb7-33f960924eee.DEU",
-        "timestamps":[1578299486217,1578299912201],
+        "_id": "5e2de65819514c001222447a",
+        "type": "unwetter",
+        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580062380000.ae18eb92-70f6-42df-8bc6-dfdba2034f85.DEU",
+        "timestamps": [1580066394232],
         "geometry": [...]
         "properties": {
-            "event":"NEBEL",
-            "ec_ii":"59",
-            "responseType":"Prepare",
-            "urgency":"Immediate",
-            "severity":"Minor",
-            "certainty":"Likely",
-            "description":"Es tritt gebietsweise Nebel mit Sichtweiten unter 150 Metern auf.",
-            "instruction":null,
-            "sent":1578296520000,
-            "onset":1578280140000,
-            "effective":1578296520000,
-            "expires":1578301200000
+            "event": "GLÄTTE",
+            "ec_ii": "84",
+            "certainty": "Likely",
+            "description": "Es muss mit Glätte durch verbreitet überfrierende Nässe gerechnet werden.",
+            "instruction": null,
+            "sent": 1580062380000,
+            "onset": 1580062380000,
+            "effective": 1580062380000,
+            "expires": 1580108400000,
+            "class": "1580066394232" ??????
         }
      },
      ...
