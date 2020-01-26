@@ -355,11 +355,24 @@ HTTP 1.1 200 OK
     [
       {
         "type": "Tweet",
-        "_id": <number - ne, String??>,
-        "created_at": <Date>,
-        "id": <number>,
+        "_id": <String>,
         "dwd_id": <dwd_id>,
-        "requestTime": <timestamp>
+        "requestTime": <timestamp>,
+        "timestamp": <timestamp>,
+        "id": <number>,
+        "idstr": <String>,
+        "statusmessage": <String>,
+        "author": 
+          {
+            "id": <number>
+            "name": <String>
+            "location_home": <String>
+          },
+        "location_actual":
+          {
+            "type": "Point",
+            "coordinates": [<coordinate>, <coordinate>]
+          }
       },
       ...
     ]
