@@ -455,20 +455,7 @@ HTTP 1.1 200 OK
         "requestTime": 1580077903675,
       }
     ]
-}  
-
-{  
-  "statuses":
-    [
-      {
-        "_id": 12345,
-        "created_at": "Tue Nov 05 13:20:47 +0000 2019",
-        "id": 1191706927539064835,
-        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1578258960000.cb58f881-c10e-4eae-a2b5-9634c367813c.DEU"
-      },
-      ...
-    ]
-}  
+}
 ```
 
 ## 3.2 DELETE tweet
@@ -482,7 +469,7 @@ This endpoint deletes an individual tweet.
 ```  
 DELETE /api/v1/twitter/tweet
 {
-  idstr: <id: string>
+  "idstr": <idstr: String>
 }
 ```  
 *body parameters:*
@@ -495,6 +482,8 @@ DELETE /api/v1/twitter/tweet
 *On success*:  
 ```
 HTTP 1.1 200 OK
+
+
 ```   
 *On error*:
 - in case the request attributes contain errors
