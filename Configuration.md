@@ -120,7 +120,8 @@ dwd:
   
 ---
 
-# structure
+# Server or Client side
+On which side(s) the keys are used.
 | **key**        | **server side**           | **client side**  |
 | ------------- | :-------------: | :-----: |
 | mongodb | x |  |
