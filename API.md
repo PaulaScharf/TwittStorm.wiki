@@ -345,10 +345,8 @@ POST /api/v1/twitter/tweets
 
 **Response**:   
 *On success*:    
-The attributes .... are just included in the response in case existing tweets are returned. If there are no matching tweets available, the response will only consist of ...  .
+The attributes "timestamp", "id", "idstr", "statusmessage", "author" and "location_actual" are just included in the response in case existing tweets are returned. If there are no matching tweets available, the response will only consist of the attributes "type", "_id", "dwd_id" and "requestTime".
 ```
-UNTERSCHEIDEN, OB TWEETS ENTHALTEN ODER KEINE, ERGIBT UNTERSCHIEDLICHE RESPONSE
-
 HTTP 1.1 200 OK
 {  
   "statuses":
