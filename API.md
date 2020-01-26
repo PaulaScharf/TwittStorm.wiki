@@ -342,6 +342,8 @@ POST /api/v1/twitter/tweets
 **Response**:   
 *On success*:  
 ```
+UNTERSCHEIDEN, OB TWEETS ENTHALTEN ODER KEINE, ERGIBT UNTERSCHIEDLICHE RESPONSE
+
 HTTP 1.1 200 OK
 {  
   "statuses":
