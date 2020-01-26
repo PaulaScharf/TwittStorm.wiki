@@ -753,7 +753,7 @@ HTTP 1.1 200 OK
 ```  
 **Example Request**:
  ```  
-GET /api/v1/previousWeather/rainRadar/1578299486217
+GET /api/v1/previousWeather/rainRadar/1580068059583
 ```
 **Example Response**:
 ```  
@@ -763,44 +763,46 @@ TODO: anpassen
 
 
 {
-  "type":"previousRainRadar",
+  "type": "previousRainRadar",
   "length": 2,
   "radProd": RY,
-  "1578299486217":
+  "1580067300000":
     [
       {
-        "_id":"5e12f05e2276022aa43b2fb6",
-        "type":"rainRadar",
-        "radarProduct":"SF",
-        "date":"2020-01-06 12:50:00",
-        "timestamp":1578299486217,
+        "_id": "5e2deaf819514c001222447e",
+        "type": "rainRadar",
+        "radarProduct": "RY",
+        "date": "2020-01-26 19:35:00",
+        "timestamp": 1580067300000,
+        "timestampOfAvailability": 1580071020000,
+        "timestampOfRequest": 1580067576674,
         "geometry":
           {
-            "type":"FeatureCollection",
+            "type": "FeatureCollection",
             "features":
               [
                 {
-                  "type":"Feature",
+                  "type": "Feature",
                   "properties":
                     {
-                      "class":1
+                      "class": 1
                     },
                   "geometry":
                     {
-                      "type":"Polygon",
-                      "coordinates": [[ ... ]]
+                      "type": "Polygon",
+                      "coordinates": [[[10.8843, 54.9054],[10.8979, 54.9054],[10.8979, 54.8968],...]]
                     }
                 },
                 {
                   "type":"Feature",
                   "properties":
                     {
-                      "class":1
+                      "class": 2
                     },
                   "geometry":
                     {
-                      "type":"Polygon",
-                      "coordinates": [[ ... ]]
+                      "type": "Polygon",
+                      "coordinates": [[ [10.8979, 54.9054 ],[ 10.9251, 54.9054 ],[ 10.9251, 54.8968 ], ...]]
                     }
                 }
               ]
@@ -810,38 +812,40 @@ TODO: anpassen
   "1578299912201":
     [
       {
-        "_id": "5e12f05e2276022aa43b2fb6",
+        "_id": "5e2dec2519514c0012224480",
         "type": "rainRadar",
-        "radarProduct": "SF",
-        "date": "2020-01-06 12:50:00",
-        "timestamp": 1578299912201,
+        "radarProduct": "RY",
+        "date": "2020-01-26 19:40:00",
+        "timestamp": 1580067600000,
+        "timestampOfAvailability": 1580071320000,
+        "timestampOfRequest": 1580067877189,
         "geometry":
           {
-            "type":"FeatureCollection",
+            "type": "FeatureCollection",
             "features":
               [
                 {
-                  "type":"Feature",
+                  "type": "Feature",
                   "properties":
                     {
-                      "class":1
+                      "class": 1
                     },
                   "geometry":
                     {
-                      "type":"Polygon",
-                      "coordinates": [[ ... ]]
+                      "type": "Polygon",
+                      "coordinates": [[[11.0883, 54.8711],[11.1155, 54.8711],[11.1155, 54.854],...]]
                     }
                 },
                 {
                   "type":"Feature",
                   "properties":
                     {
-                      "class":1
+                      "class": 1
                     },
                   "geometry":
                     {
-                      "type":"Polygon",
-                      "coordinates": [[ ... ]]
+                      "type": "Polygon",
+                      "coordinates": [[[11.1155, 54.854],[11.1427, 54.854],[11.1427, 54.8369],...]]
                     }
                 }
               ]
