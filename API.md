@@ -241,7 +241,7 @@ HTTP 1.1 200 OK
 ```  
  HTTP 1.1 422
 {  
-  err_msg: "Parameters are not valid"
+  err_msg: <error message:string>
 }
 ```  
 - in case of a server error
@@ -629,21 +629,21 @@ TODO: TWEETS fehlen noch
 ```  
  HTTP 1.1 422
 {  
-  err_msg: "Parameters are not valid"
+  err_msg: <error message: String>
 }
 ```  
 - in case of a server error
 ```  
  HTTP 1.1 500 Internal Server Error
 {  
-  err_msg: <error message:string>
+  err_msg: <error message: String>
 }
 ``` 
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
 {
-  err_msg: <error message:string>
+  err_msg: "Not Found"
 }
 ```  
 **Example Request**:
@@ -833,21 +833,21 @@ TODO: TWEETS fehlen noch
 ```  
  HTTP 1.1 422
 {  
-  err_msg: "Parameters are not valid"
+  err_msg: <error message: String>
 }
 ```  
 - in case of a server error
 ```  
  HTTP 1.1 500 Internal Server Error
 {  
-  err_msg: <error message:string>
+  err_msg: <error message: String>
 }
 ``` 
 - in case of not found
 ```  
  HTTP 1.1 404 Not Found
 {
-  err_msg: <error message:string>
+  err_msg: "Not Found"
 }
 ```  
 **Example Request**:
@@ -993,14 +993,14 @@ HTTP 1.1 200 OK
 ```  
  HTTP 1.1 422
 {  
-  err_msg: <error message:string>
+  err_msg: <error message: String>
 }
 ```  
 - in case of a server error
 ```  
  HTTP 1.1 500 Internal Server Error
 {  
-  err_msg: <error message:string>
+  err_msg: <error message: String>
 }
 ``` 
 - in case of not found
