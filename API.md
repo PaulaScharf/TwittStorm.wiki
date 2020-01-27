@@ -5,6 +5,8 @@ TODO: alle types einheitlich anpassen, Date und timestamp 1, timestamp 2
 
 TODO: Beschreibung, wann DWD und wann DB angefragt wird
 
+TODO: Content-Type: application/json; charset=utf-8
+
 This is the API documentation for our TwittStorm - dynamic weather data system.  
 This documentation consists of our three main data parts' endpoints plus the animation and the configuration endpoint:  
   
