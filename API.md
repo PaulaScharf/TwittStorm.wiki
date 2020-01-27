@@ -182,12 +182,12 @@ This endpoint returns precipitation radar data from the DWD in JSON format conta
 GET /api/v1/radar/{radarProduct}/{timestamp}
 ```  
 + Parameters
-    + radarProduct (String) - short radar product code;  
+    + `radarProduct` (String) - short radar product code;  
       see documentation: https://www.dwd.de/DE/leistungen/radolan/produktuebersicht/radolan_produktuebersicht_pdf.pdf?__blob=publicationFile&v=7
         + 'ry'&nbsp;&nbsp;sum of / every &nbsp;5 minutes
         + 'rw'&nbsp;sum of / every 60 minutes
         + 'sf'&nbsp;&nbsp;sum of / every 24 hours
-    + timestamp - timestamp in Epoch milliseconds
+    + `timestamp` - timestamp in Epoch milliseconds
 
 **Response**:   
 *On success*:  
@@ -537,7 +537,7 @@ It will retrieve weather data for up to 10 old timestamps.
 GET /api/v1/previousWeather/warnings/{currentTimestamp}
 ```  
 + Parameters
-   + currentTimestamp (number) - current time in Epoch milliseconds
+   + `currentTimestamp` (number) - current time in Epoch milliseconds
 
 **Response**:   
 *On success*:  
@@ -725,7 +725,7 @@ TODO: TWEETS fehlen noch
 GET /api/v1/previousWeather/rainRadar/{currentTimestamp}
 ```  
 + Parameters
-   + currentTimestamp (number) - current time in Epoch milliseconds
+   + `currentTimestamp` (number) - current time in Epoch milliseconds
 
 **Response**:   
 *On success*:  
