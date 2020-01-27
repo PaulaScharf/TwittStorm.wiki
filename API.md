@@ -322,9 +322,9 @@ POST /api/v1/twitter/tweets
       "geometry":
         {
           "type": "MultiPolygon",
-          "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
+          "coordinates": [[[[<coordinate: number>, <coordinate: number>],[...],[...],...]]]
         },
-      "searchWords": [<searchWord>, <searchWord>,...]
+      "searchWords": [<searchWord: String>, <searchWord: String>,...]
     },
   "dwd_id": <dwd_id: String>,
   "currentTimestamp": <timestamp: number>
@@ -351,24 +351,24 @@ HTTP 1.1 200 OK
   "statuses":
     [
       {
-        "type": "Tweet",
-        "_id": <String>,
-        "dwd_id": <dwd_id>,
-        "requestTime": <timestamp>,
-        "timestamp": <timestamp>,
-        "id": <number>,
-        "idstr": <String>,
-        "statusmessage": <String>,
+        "type": "tweet",
+        "_id": <_id: String>,
+        "dwd_id": <dwd_id: String>,
+        "requestTime": <requestTime: number>,
+        "timestamp": <timestamp: number>,
+        "id": <id: number>,
+        "idstr": <idstr: String>,
+        "statusmessage": <statusmessage: String>,
         "author": 
           {
-            "id": <number>
-            "name": <String>
-            "location_home": <String>
+            "id": <id: number>
+            "name": <name: String>
+            "location_home": <location_home: String>
           },
         "location_actual":
           {
             "type": "Point",
-            "coordinates": [<coordinate>, <coordinate>]
+            "coordinates": [<coordinate: number>, <coordinate: number>]
           }
       },
       ...
