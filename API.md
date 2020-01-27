@@ -738,16 +738,16 @@ TODO: TWEETS fehlen noch
 
 {
   "type": "previousRainRadar",
-  "length": <length of answer>,
-  "radProd": <radarProduct>,
-  <timestamp 1>:
+  "length": <length: number>,
+  "radProd": <radProd: String>,
+  <timestamp 1: number>:
     [
       {
-        "_id": <id>,
+        "_id": <_id: String>,
         "type": "rainRadar",
-        "radarProduct": <radarProduct>,
-        "date": <date>,
-        "timestamp": <timestamp>,
+        "radarProduct": <radarProduct: String>,
+        "date": <date: ?????????????????????????????>,
+        "timestamp": <timestamp: number>,
         "geometry":
           {
             "type": "FeatureCollection",
@@ -757,24 +757,24 @@ TODO: TWEETS fehlen noch
                   "type": "Feature",
                   "properties":
                     {
-                      "class": <number>
+                      "class": <class: number>
                     },
                   "geometry":
                     {
                       "type": "Polygon",
-                      "coordinates": [[[<coordinate>, <coordinate>],[...],[...],...]]
+                      "coordinates": [[[<coordinate: number>, <coordinate: number>],[...],[...],...]]
                     }
                 },
                 {
                   "type":"Feature",
                   "properties":
                     {
-                      "class": <number>
+                      "class": <class: number>
                     },
                   "geometry":
                     {
                       "type": "Polygon",
-                      "coordinates": [[[<coordinate>, <coordinate>],[...],[...],...]]
+                      "coordinates": [[[<coordinate: number>, <coordinate: number>],[...],[...],...]]
                     }
                 }
               ]
@@ -782,14 +782,14 @@ TODO: TWEETS fehlen noch
       },
       ...
     ],
-  <timestamp 2>:
+  <timestamp 2: number>:
     [
       {
-        "_id": <id>,
+        "_id": <_id: String>,
         "type": "rainRadar",
-        "radarProduct": <radarProduct>,
-        "date": <date>,
-        "timestamp": <timestamp>,
+        "radarProduct": <radarProduct: String>,
+        "date": <date: ??????????????????>,
+        "timestamp": <timestamp: number>,
         "geometry":
           {
             "type": "FeatureCollection",
@@ -799,24 +799,24 @@ TODO: TWEETS fehlen noch
                   "type": "Feature",
                   "properties":
                     {
-                      "class": <number>
+                      "class": <class: number>
                     },
                   "geometry":
                     {
                       "type": "Polygon",
-                      "coordinates": [[[<coordinate>, <coordinate>],[...],[...],...]]
+                      "coordinates": [[[<coordinate: number>, <coordinate: number>],[...],[...],...]]
                     }
                 },
                 {
                   "type":"Feature",
                   "properties":
                     {
-                      "class": <number>
+                      "class": <class: number>
                     },
                   "geometry":
                     {
                       "type": "Polygon",
-                      "coordinates": [[[<coordinate>, <coordinate>],[...],[...],...]]
+                      "coordinates": [[[<coordinate: number>, <coordinate: number>],[...],[...],...]]
                     }
                 }
               ]
@@ -862,8 +862,8 @@ TODO: TWEETS fehlen noch
 {
   "type": "previousRainRadar",
   "length": 2,
-  "radProd": RY,
-  "1580067300000":
+  "radProd": "RY",
+  "1580067300000": ????????????????????????????????????
     [
       {
         "_id": "5e2deaf819514c001222447e",
@@ -906,7 +906,7 @@ TODO: TWEETS fehlen noch
           }
       }
     ],
-  "1578299912201":
+  "1578299912201": ?????????????????????????????
     [
       {
         "_id": "5e2dec2519514c0012224480",
@@ -965,10 +965,9 @@ This endpoint updates the config.yaml.
 ```  
 POST /api/v1/config
 {
-  "map.center": <array with two elements (x and y extent)>,
-  "map.zoom": <zoomlevel>,
-  "max_age_tweets": <milliseconds>,
-  "current_time": <Epoch timestamp>
+  "map.center": <map.center: Array>,
+  "map.zoom": <map.zoom: number>,
+  "max_age_tweets": <max_age_tweets: number>
 }
 ``` 
 *body parameters:*
@@ -978,7 +977,6 @@ POST /api/v1/config
 | map.center | Array | Default map location, in format [long, lat]. | no | 
 | map.zoom | number | Default map zoom. | no | 
 | max_age_tweets | number| How far back tweets are being searched from now (in minutes). Maximum and default is one week back. If the value is 'null', the default is used. | no | 
-| current_time | number | Current time as a timestamp in Epoch milliseconds. If you put in 'null', the actual local current time will be used. | no | 
 
 Note: _If you put in different attributes than the ones specified above, they will be ignored._
 
@@ -1013,8 +1011,7 @@ HTTP 1.1 200 OK
  ```  
 POST /api/v1/config
 {
-  "map.zoom": 6,
-  "current_time": 500000
+  "map.zoom": 6
 }
 ```
 **Example Response**:
