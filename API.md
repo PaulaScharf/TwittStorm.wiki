@@ -193,11 +193,11 @@ GET /api/v1/radar/{radarProduct}/{timestamp}
 HTTP 1.1 200 OK
 {
   "type": "rainRadar",
-  "radarProduct": <radarProduct>,
-  "date": <date>,
-  "timestamp": <timestamp>,
-  "timestampOfRequest": <timestampOfRequest>,
-  "timestampOfAvailability": <timestampOfAvailability>,
+  "radarProduct": <radarProduct: String>,
+  "date": <date: ???????????????????????>,
+  "timestamp": <timestamp: number>,
+  "timestampOfRequest": <timestampOfRequest: number>,
+  "timestampOfAvailability": <timestampOfAvailability: number>,
   "geometry":
     {
       "type": "FeatureCollection",
@@ -207,24 +207,24 @@ HTTP 1.1 200 OK
             "type": "Feature",
             "properties":
               {
-                "class": <number>
+                "class": <class: number>
               },
             "geometry":
               {
                 "type": "Polygon",
-                "coordinates": [[[<coordinate>, <coordinate>],[...],[...]]]
+                "coordinates": [[[<coordinate: number>, <coordinate: number>],[...],[...]]]
               }
           },
           {
             "type": "Feature",
             "properties":
               {
-                "class": <number>
+                "class": <class: number>
               },
             "geometry":
               {
                 "type": "Polygon",
-                "coordinates": [[[<coordinate>, <coordinate>],[...],[...]]]
+                "coordinates": [[[<coordinate: number>, <coordinate: number>],[...],[...]]]
               }
           },
         ]
