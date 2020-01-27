@@ -544,6 +544,7 @@ GET /api/v1/previousWeather/warnings/{currentTimestamp}
 HTTP 1.1 200 OK
 
 TODO: TWEETS fehlen noch
+TODO: timestamp1, 2, .. String oder number ?????????????
 
 {
   "type": "SevereWeatherWarnings",
@@ -582,37 +583,37 @@ TODO: TWEETS fehlen noch
       },
       ...
     ],
-  <timestamp 2>:
+  <timestamp 2: number>:
     [
       {
-        "_id": <id>,
+        "_id": <_id: String>,
         "type": "unwetter"
-        "dwd_id": <dwd_id>,
-        "timestamps": [<timestamp>, <timestamp>, ...],
+        "dwd_id": <dwd_id: String>,
+        "timestamps": [<timestamp: number>, <timestamp: number>, ...],
         "geometry":
           [
             {
               "type": "MultiPolygon",
-              "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
+              "coordinates": [[[[<coordinate: number>, <coordinate: number>],[...],[...],...]]]
             }, 
             {
               "type": "MultiPolygon",
-              "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
+              "coordinates": [[[[<coordinate: number>, <coordinate: number>],[...],[...],...]]]
             },
             ...
           ],
         "properties":
           {
-            "event": <value>,
-            "ec_ii": <value>,
-            "certainty": <value>,
-            "description": <value>,
-            "instruction": <value>,
-            "sent": <timestamp>,
-            "onset": <timestamp>,
-            "effective": <timestamp>,
-            "expires": <timestamp>,
-            "class": <timestamp>
+            "event": <event: String>,
+            "ec_ii": <ec_ii: String>,
+            "certainty": <certainty: String>,
+            "description": <description: String>,
+            "instruction": <instruction: String>,
+            "sent": <sent: number>,
+            "onset": <onset: number>,
+            "effective": <effective: number>,
+            "expires": <expires: number>,
+            "class": <class: number>
           }
       },
       ...
@@ -651,7 +652,9 @@ GET /api/v1/previousWeather/warnings/1580066004235
 HTTP 1.1 200 OK
 
 TODO: TWEETS fehlen noch
+
 TODO: timestamp1, 2, .. String oder number ?????????????
+
 {
   "type":"severeWeatherWarnings",
   "1580066394232": ?????????????
