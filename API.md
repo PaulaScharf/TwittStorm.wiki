@@ -1,8 +1,6 @@
 # 0 Preface  
 Version 1
 
-TODO: Example Request der Tweets aktualisieren (SearchWords)
-
 TODO: /warnings heißt im Code noch /unwetter !!!
 
 This is the API documentation for our TwittStorm - dynamic weather data system.  
