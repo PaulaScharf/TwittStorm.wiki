@@ -239,7 +239,7 @@ HTTP 1.1 200 OK
 ```  
  HTTP 1.1 422
 {  
-  err_msg: <error message:string>
+  err_msg: "Parameters are not valid"
 }
 ```  
 - in case of a server error
@@ -253,7 +253,7 @@ HTTP 1.1 200 OK
 ```  
  HTTP 1.1 404 Not Found
 {
-  err_msg: "Parameters are not valid"
+  err_msg: <error message:string>
 }
 ```  
 
