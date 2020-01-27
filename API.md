@@ -42,32 +42,32 @@ HTTP 1.1 200 OK
   "events":
     [
       {
-        "_id": <id>,
+        "_id": <id: String>,
         "type": "unwetter",
-        "dwd_id": <dwd_id>,
-        "timestamps": [<timestamp>, <timestamp>, ...],
+        "dwd_id": <dwd_id: String>,
+        "timestamps": [<timestamp: number>, <timestamp: number>, ...],
         "geometry":
           [
             {
               "type": "MultiPolygon",
-              "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
+              "coordinates": [[[[<coordinate:number >, <coordinate: number>],[...],[...],...]]]
             }, 
             {
               "type": "MultiPolygon",
-              "coordinates": [[[[<coordinate>, <coordinate>],[...],[...],...]]]
+              "coordinates": [[[[<coordinate: number>, <coordinate: number>],[...],[...],...]]]
             }
           ],
         "properties":
           {
-            "event": <value>,
-            "ec_ii": <value>,
-            "certainty": <value>,
-            "description": <value>,
-            "instruction": <value>,
-            "sent": <timestamp>
-            "onset": <timestamp>,
-            "effective": <timestamp>,
-            "expires": <timestamp>
+            "event": <event: String>,
+            "ec_ii": <ec_ii: String>,
+            "certainty": <certainty: String>,
+            "description": <description: String>,
+            "instruction": <instruction: String>,
+            "sent": <timestamp: number>
+            "onset": <timestamp: number>,
+            "effective": <timestamp: number>,
+            "expires": <timestamp: number>
           }
       }
     ]
@@ -185,7 +185,7 @@ GET /api/v1/radar/{radarProduct}/{timestamp}
         + 'ry'&nbsp;&nbsp;sum of / every &nbsp;5 minutes
         + 'rw'&nbsp;sum of / every 60 minutes
         + 'sf'&nbsp;&nbsp;sum of / every 24 hours
-    + `timestamp` - timestamp in Epoch milliseconds
+    + `timestamp` (number) - timestamp in Epoch milliseconds
 
 **Response**:   
 *On success*:  
