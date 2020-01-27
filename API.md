@@ -5,6 +5,8 @@ TODO: /warnings heißt im Code noch /unwetter !!!
 
 TODO: types einheitlich anpassen
 
+TODO: error-messages abstimmen
+
 This is the API documentation for our TwittStorm - dynamic weather data system.  
 This documentation consists of our three main data parts' endpoints plus the animation and the configuration endpoint:  
   
