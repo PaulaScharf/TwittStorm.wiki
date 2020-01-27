@@ -1,7 +1,7 @@
 # Configuration Reference
 Below is a reference of all keys available in the `config.yaml`.  
 
-## `mongodb`  
+### `mongodb`  
 Configuration for the mongodb.  
 Must contain:
 * `host` - adress of the host
@@ -9,7 +9,7 @@ Must contain:
 * `db_name` - name of the database
 * `collection_name` - name of the collection  
   
-### Example
+#### Example
 ```yaml
 mongodb:
   host: localhost
@@ -19,13 +19,13 @@ mongodb:
 ```
   
 ---
-## `map`  
+### `map`  
 Default configuration for the map. Will be overwritten by parameters in the URL if present.  
 Must contain:
 * `center` - coordinates to the center of the map (first longitude than latitude)
 * `zoom` - level of zoom
   
-### Example
+#### Example
 ```yaml
 map:
   center:
@@ -35,41 +35,41 @@ map:
 ```
   
 ---
-## `refresh_rate`  
-Rate at which new weather events are requested from the server as milliseconds
+### `refresh_rate`  
+Rate at which new weather events are requested from the server as milliseconds.
   
-### Example
+#### Example
 ```yaml
 refresh_rate: 300000
 ```
     
 ---
-## `timestamp_last_warnings_request`  
-Timestamp of the last request for new severe weather warnings from the dwd
+### `timestamp_last_warnings_request`  
+Timestamp of the last request for new severe weather warnings from the DWD.
   
-### Example
+#### Example
 ```yaml
 timestamp_last_warnings_request: 1537514469040
 ```
     
 ---
-## `max_age_tweets`  
-How far back tweets are being searched from now in minutes. Maximum and default is one week back. the default is used if the value is `null`.
+### `max_age_tweets`  
+How far back tweets are being searched from now in minutes. Maximum and default is one week back. The default is used if the value is `null`.
   
-### Example
+#### Example
 ```yaml
 max_age_tweets: null
 ```
     
 ---
-## `demo`  
+### `demo`  
 Configuration for the demo data.  
 Must contain:
 * `timestamp_start` - beginning of the demo data as an epoch timestamp
 * `timestamp_end` - end of the demo data as an epoch timestamp
 * `location` - location of the demo data relative to the location of the repository
   
-### Example
+#### Example
 ```yaml
 demo:
   timestamp_start: 1537513200000
@@ -78,8 +78,8 @@ demo:
 ```
     
 ---
-## `keys`  
-User keys for third party libraries.
+### `keys`  
+User keys for third party libraries.    
 Must contain:
 * `twitter` - keys for twitter authentication
    * `consumer_key`
@@ -89,7 +89,7 @@ Must contain:
 * `mapbox` - keys for mapbox
    * `access_key`
   
-### Example (not real keys)
+#### Example (not real keys)
 ```yaml
 keys:
   twitter:
@@ -103,14 +103,14 @@ keys:
 ```
   
 ---
-## `dwd`  
-URLs from which weather information is requested.
+### `dwd`  
+URLs from which weather information is requested.    
 Must contain:
 * `warnings` - URL for retrieving severe weather warnings
 * `radar` - URL for retrieving rain radar images
 
   
-### Example
+#### Example
 ```yaml
 dwd:
   warnings: >-
@@ -120,7 +120,7 @@ dwd:
   
 ---
 
-# Server or Client side
+## Server or Client side
 On which side(s) the keys are used.  
 
 | **key**        | **server side**           | **client side**  |
