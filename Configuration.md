@@ -3,8 +3,8 @@
 This is the Configuration reference for our TwittStorm - dynamic weather data system.  
 This reference consists of our two configurable files:  
   
-[1. .env](https://github.com/PaulaScharf/TwittStorm/wiki/Permalink#1-map-map)  
-[2. config.yaml](https://github.com/PaulaScharf/TwittStorm/wiki/Permalink#2-animation-of-last-timesteps-animation)  
+[1. .env](https://github.com/PaulaScharf/TwittStorm/wiki/Configuration#env)  
+[2. config.yaml](https://github.com/PaulaScharf/TwittStorm/wiki/Configuration#configyaml)  
   
 ---
 
