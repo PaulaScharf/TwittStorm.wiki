@@ -63,6 +63,7 @@ GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={wtype}
 
 **Example Request:**
 ``` 
+GET /animation?base=satellite&wtype=radar&mapZoom=5&mapCenter=[10.5,51.2]&radProd=ry
 ``` 
 
 **Example Response:** HTTP 200 (text/html)
