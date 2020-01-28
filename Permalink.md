@@ -19,7 +19,7 @@ The sequence of the possible parameters appended might differ.
 
 **URL-Struktur:**
 ```
-GET /map?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&timestamp={timestamp}&aoi={aoi}
+GET /map?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={wtype}&radProd={radprod}&timestamp={timestamp}&aoi={aoi}
 ```
 
 + Parameters
@@ -27,7 +27,7 @@ GET /map?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radP
     + `mapZoom` - zoom layer of map (a single number between 0.5507467649252522 and 22)
     + `mapCenter` - center coordinates of map in format [long, lat]
     + `wtype` - type of weather to display {"radar", "warnings"}
-    + `radProd` - radar product {ry,rw,sf}, rw by default
+    + `radProd` - radar product {ry,rw,sf}, rw by default, just useful if wtype="radar"
     + `timestamp` - exact time for which the data should be displayed (a number in Epoch milliseconds)
     + `aoi` - coordinates of polygon that represents the Area Of Interest for tweet-search in format [[long,lat],[long,lat],[long,lat],...] - consider that the permissible length of the URL must not be exceeded
 
@@ -47,7 +47,7 @@ Screenshot einfügen, da HTML-Code hier keinen Mehrwert bietet
 
 **URL-Struktur:**
 ```
-GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype}&radProd={radprod}&timestamp={timestamp}
+GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={wtype}&radProd={radprod}&timestamp={timestamp}
 ```
 
 + Parameters
@@ -55,7 +55,7 @@ GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype
     + `mapZoom` - zoom layer of map (a single number between 0.5507467649252522 and 22)
     + `mapCenter` - center coordinates of map in format [long, lat]
     + `wtype` - type of weather to display {"radar", "warnings"}
-    + `radProd` - radar product {ry,rw,sf}, rw by default
+    + `radProd` - radar product {ry,rw,sf}, rw by default, just useful if wtype="radar"
     + `timestamp` - exact time for which the data should be displayed (a number in Epoch milliseconds)
 
 
