@@ -42,9 +42,9 @@ GET /map?base=streets&mapZoom=5&mapCenter=[10.5, 51.2]&wtype=warnings
 Screenshot einfügen, da HTML-Code hier keinen Mehrwert bietet
 
 Test:
-[[images/test.jpg]]
-``` 
 
+``` 
+[[images/test.jpg]]
 ---
 # 2 Animation of last timesteps [/animation]
 
