@@ -519,7 +519,7 @@ DELETE /api/v1/twitter/tweet
 HTTP 1.1 200 OK
 ```
 ---
-# 4 Animation
+# 4 Animation of last timesteps
 
 This endpoint retrieves past weather information, either 
 [past severe weather warnings (see 4.1)](https://github.com/PaulaScharf/TwittStorm/wiki/API#41-get-previousweatherwarnings)  
