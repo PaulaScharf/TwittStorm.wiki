@@ -38,9 +38,9 @@ GET /map?base=streets&wtype=warnings&mapZoom=7.7&mapCenter=[9.75,51.61]&aoi=[[10
 
 **Example Response:** HTTP 200 (text/html)    
 Screenshot of representation in browser:    
-```   
+
 [[images/map.JPG]]
-```   
+
 
 ---
 # 2 Animation of last timesteps [/animation]
