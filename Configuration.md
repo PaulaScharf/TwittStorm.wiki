@@ -102,7 +102,7 @@ demo:
 ##
 ### `mapbox_access_key`  
 Access token for Mapbox GL JS.    
-Although this attribute is a user specific key and therefore exists in `.env`, it is also included in `config.yaml` for forwarding it to the client-side. It should be set by the normal user only in `.env`.
+Although this attribute is a user specific key and therefore exists in `.env`, it is also included in `config.yaml` for forwarding it to the client-side. It should be set by normal users only in `.env`.
  
 #### Example (not real key)
 ```yaml
