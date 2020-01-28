@@ -9,7 +9,7 @@ This reference consists of our two configurable files:
 ---
 
 ## 1 `.env`
-This file is used for configuring the API keys. As the app uses Mapbox GL JS and Twitter API the following five variables are required for using the app.    
+This file is used for configuring the API keys. As the app uses Mapbox GL JS and Twitter API, the following five variables are required for using the app.    
 * `TWITTER_CONSUMER_KEY`
 * `TWITTER_CONSUMER_SECRET`
 * `TWITTER_ACCESS_TOKEN_KEY`
