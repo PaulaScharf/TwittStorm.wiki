@@ -38,9 +38,8 @@ GET /map?base=streets&wtype=warnings&mapZoom=7.7&mapCenter=[9.75,51.61]&aoi=[[10
 
 **Example Response:** HTTP 200 (text/html)    
 Screenshot of representation in browser:    
-
-[[images/map.jpg]]
-[[images/test.jpg]]
+    
+[[images/map.png]]
 
 ---
 # 2 Animation of last timesteps [/animation]
@@ -66,6 +65,7 @@ GET /animation?base=satellite&wtype=radar&mapZoom=5&mapCenter=[10.5,51.2]&radPro
 
 **Example Response:** HTTP 200 (text/html)    
 Screenshot of representation in browser:    
+    
 [[images/animation.png]]
 
 ---
@@ -83,7 +83,8 @@ GET /config
 
 **Example Response:** HTTP 200 (text/html)    
 Screenshot of representation in browser:    
-[[images/config.jpg]]
+    
+[[images/config.png]]
 
 ---
 # 4 User documentation / Help [/help]
@@ -100,4 +101,5 @@ GET /help
 
 **Example Response:** HTTP 200 (text/html)    
 Screenshot of representation in browser:    
-[[images/help.jpg]]
+    
+[[images/help.png]]
