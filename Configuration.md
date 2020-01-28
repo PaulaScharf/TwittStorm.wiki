@@ -8,7 +8,7 @@ This reference consists of our two configurable files:
   
 ---
 
-## 1 `.env`
+# 1 `.env`
 This file is used for configuring the API keys. As the app uses Mapbox GL JS and Twitter API, it contains the following five variables which are required for using the app.    
 * `TWITTER_CONSUMER_KEY`
 * `TWITTER_CONSUMER_SECRET`
@@ -19,7 +19,7 @@ This file is used for configuring the API keys. As the app uses Mapbox GL JS and
 To start the app, each key's value has to be set to the users own API key. See [How to get and use your own API-keys](https://github.com/PaulaScharf/TwittStorm/tree/master#how-to-get-and-use-your-own-api-keys) for information about how to create your API keys.
 
 ---
-## 2 `config.yaml`
+# 2 `config.yaml`
 
 Below is a reference of all keys available in the `config.yaml`.  
 
