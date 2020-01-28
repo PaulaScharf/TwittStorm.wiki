@@ -54,7 +54,7 @@ GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={?wtype
     + `base` - type of basemap {"streets", "satellite"}
     + `mapZoom` - zoom layer of map (a single number between 0.5507467649252522 and 22)
     + `mapCenter` - center coordinates of map in format [long, lat]
-    + `wtype` - type of weather to display {"radar", warnings ("unwetter")}
+    + `wtype` - type of weather to display {"radar", "warnings"}
     + `radProd` - radar product {ry,rw,sf}, rw by default
     + `timestamp` - exact time for which the data should be displayed (a number in Epoch milliseconds)
 
