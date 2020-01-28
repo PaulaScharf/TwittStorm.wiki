@@ -40,7 +40,7 @@ GET /map?base=streets&wtype=warnings&mapZoom=7.7&mapCenter=[9.75,51.61]&aoi=[[10
 Screenshot of representation in browser:    
 
 [[images/map.jpg]]
-
+[[images/test.jpg]]
 
 ---
 # 2 Animation of last timesteps [/animation]
