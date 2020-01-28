@@ -114,8 +114,8 @@ mapbox_access_key: >-
 ### `dwd`  
 URLs from which weather information is requested.    
 Must contain:
-* `warnings` - URL for retrieving severe weather warnings
-* `radar` - URL for retrieving rain radar images
+* `warnings` - URL for retrieving severe weather warning data
+* `radar` - URL for retrieving rain radar data
   
 #### Example
 ```yaml
