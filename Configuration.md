@@ -40,7 +40,6 @@ mongodb:
   collection_name: item
 ```
   
----
 ### `map`  
 Default configuration for the map. Will be overwritten by parameters in the URL if present.  
 Must contain:
@@ -56,7 +55,6 @@ map:
   zoom: 5
 ```
   
----
 ### `refresh_rate`  
 Rate at which new weather events are requested from the server as milliseconds.
   
@@ -65,7 +63,6 @@ Rate at which new weather events are requested from the server as milliseconds.
 refresh_rate: 300000
 ```
     
----
 ### `timestamp_last_warnings_request`  
 Timestamp of the last request for new severe weather warnings from the DWD.
   
@@ -74,7 +71,6 @@ Timestamp of the last request for new severe weather warnings from the DWD.
 timestamp_last_warnings_request: 1537514469040
 ```
     
----
 ### `max_age_tweets`  
 How far back tweets are being searched from now in minutes. Maximum and default is one week back. The default is used if the value is `null`.
   
@@ -83,7 +79,6 @@ How far back tweets are being searched from now in minutes. Maximum and default 
 max_age_tweets: null
 ```
     
----
 ### `demo`  
 Configuration for the demo data.  
 Must contain:
@@ -99,7 +94,6 @@ demo:
   location: ../demo/
 ```
     
----
 ### `mapbox_access_key`  
 Access token for Mapbox GL JS.
   
@@ -111,7 +105,6 @@ mapbox_access_key: >-
       pk.eyJ1Ijoib3VhZ2Fkb3Vnb3UiLCJhIjoiX2pvZTNodGRzMnY4cTNxbmx2eXF6czExcCJ9.pqbCaR8fTaR9q1dipdthAA
 ```
   
----
 ### `dwd`  
 URLs from which weather information is requested.    
 Must contain:
