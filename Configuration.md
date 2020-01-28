@@ -128,7 +128,7 @@ dwd:
 ---
 
 ## Server or Client side?
-On which side(s) the keys are used:  
+On which side(s) the keys in `config.yaml` are used:  
 
 | **key**        | **server side**           | **client side**  |
 | ------------- | :-------------: | :-----: |
