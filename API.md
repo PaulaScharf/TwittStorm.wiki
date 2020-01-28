@@ -545,7 +545,7 @@ GET /api/v1/previousWeather/warnings/{currentTimestamp}
 HTTP 1.1 200 OK
 {
   "type": "SevereWeatherWarnings",
-  <timestamp 1: number>:
+  <timestamp 1: Array>:
     [
       {
         "_id": <_id: String>,
@@ -603,7 +603,7 @@ HTTP 1.1 200 OK
       },
       ...
     ],
-  <timestamp 2: number>:
+  <timestamp 2: Array>:
     [
       {
         "_id": <_id: String>,
@@ -693,12 +693,9 @@ GET /api/v1/previousWeather/warnings/1580066004235
 **Example Response**:
 ```  
 HTTP 1.1 200 OK
-
-TODO: timestamp1, 2, .. String oder number ?????????????
-
 {
   "type":"severeWeatherWarnings",
-  "1580066394232": ?????????????
+  "1580066394232":
     [
       {
         "_id": "5e2de65819514c001222447a",
@@ -796,14 +793,11 @@ GET /api/v1/previousWeather/rainRadar/{currentTimestamp}
 *On success*:  
 ```
 HTTP 1.1 200 OK
-
-TODO: TWEETS fehlen noch
-
 {
   "type": "previousRainRadar",
   "length": <length: number>,
   "radProd": <radProd: String>,
-  <timestamp 1: number>:
+  <timestamp 1: Array>:
     [
       {
         "_id": <_id: String>,
@@ -845,7 +839,7 @@ TODO: TWEETS fehlen noch
       },
       ...
     ],
-  <timestamp 2: number>:
+  <timestamp 2: Array>:
     [
       {
         "_id": <_id: String>,
@@ -918,15 +912,12 @@ GET /api/v1/previousWeather/rainRadar/1580068059583
 ```
 **Example Response**:
 ```  
-HTTP 1.1 200 OK
-
-TODO: TWEETS fehlen noch
-
+HTTP 1.1 200 OK    
 {
   "type": "previousRainRadar",
   "length": 2,
   "radProd": "RY",
-  "1580067300000": ????????????????????????????????????
+  "1580067300000":
     [
       {
         "_id": "5e2deaf819514c001222447e",
@@ -969,7 +960,7 @@ TODO: TWEETS fehlen noch
           }
       }
     ],
-  "1578299912201": ?????????????????????????????
+  "1578299912201":
     [
       {
         "_id": "5e2dec2519514c0012224480",
