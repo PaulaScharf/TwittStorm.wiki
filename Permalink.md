@@ -36,7 +36,7 @@ GET /map?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={wtype}&radPr
 GET /map?base=streets&wtype=warnings&mapZoom=7.7&mapCenter=[9.75,51.61]&aoi=[[10.884000667863717,52.15315621550823],[9.089395341091944,52.07090982307923],[8.705474798548948,51.50760364822386],[9.241177881166863,51.45756208893678],[9.223321111746372,51.077693623922556],[10.017947350963084,50.90347529909337],[10.223300199300496,51.31268899174819],[12.000048756651779,51.46868718105583],[10.884000667863717,52.15315621550823]]
 ```   
 
-**Example Response:** HTTP 200 (text/html)
+**Example Response:** HTTP 200 (text/html)    
 [[images/GET_map.jpg]]
 
 ---
@@ -61,7 +61,7 @@ GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={wtype}
 GET /animation?base=satellite&wtype=radar&mapZoom=5&mapCenter=[10.5,51.2]&radProd=ry
 ``` 
 
-**Example Response:** HTTP 200 (text/html)
+**Example Response:** HTTP 200 (text/html)    
 [[images/GET_animation.jpg]]
 
 ---
@@ -77,7 +77,7 @@ GET /config
 GET /config
 ``` 
 
-**Example Response:** HTTP 200 (text/html)
+**Example Response:** HTTP 200 (text/html)    
 [[images/GET_config.jpg]]
 
 ---
@@ -93,5 +93,5 @@ GET /help
 GET /help 
 ``` 
 
-**Example Response:** HTTP 200 (text/html)
+**Example Response:** HTTP 200 (text/html)    
 [[images/GET_help.jpg]]
