@@ -8,9 +8,9 @@ This reference consists of our two configurable files:
   
 ---
 
-## .env
+# 1 .env
 
-## config.yaml
+# 2 config.yaml
 
 Below is a reference of all keys available in the `config.yaml`.  
 
