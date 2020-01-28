@@ -2,9 +2,6 @@
 Version 1
 
 **TODO:** Beschreibung, wann DWD und wann DB angefragt wird    
-    
-    
-    
 
 This is the API documentation for our TwittStorm - dynamic weather data system.  
 This documentation consists of our three main data parts' endpoints plus the animation and the configuration endpoint:  
