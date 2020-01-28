@@ -102,9 +102,9 @@ demo:
 ### `keys`  
 User keys for third party libraries.    
 Must contain:
-* `mapbox` - keys for mapbox
-   * `access_key`
+* `mapbox_access_key:` - key for Mapbox GL JS
   
+This attribute exists in `config.yaml` but should be set by the noprmal user only in `.env`.
 The Twitter keys are not found in `config.yaml` because they are included in `.env` and not needed on the client-side. 
 
 #### Example (not real keys)
