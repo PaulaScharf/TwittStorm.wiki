@@ -838,6 +838,29 @@ HTTP 1.1 200 OK
           }
       },
       ...
+      {
+        "type": "tweet",
+        "_id": <_id: String>,
+        "dwd_id": <dwd_id: String>,
+        "requestTime": <requestTime: number>,
+        "class": <class: number>,
+        "timestamp": <timestamp: number>,
+        "id": <id: number>,
+        "idstr": <idstr: String>,
+        "statusmessage": <statusmessage: String>,
+        "author": 
+          {
+            "id": <id: number>
+            "name": <name: String>
+            "location_home": <location_home: String>
+          },
+        "location_actual":
+          {
+            "type": "Point",
+            "coordinates": [<coordinate: number>, <coordinate: number>]
+          }
+      },
+      ...
     ],
   <timestamp 2: Array>:
     [
@@ -877,6 +900,29 @@ HTTP 1.1 200 OK
                     }
                 }
               ]
+          }
+      },
+      ...
+      {
+        "type": "tweet",
+        "_id": <_id: String>,
+        "dwd_id": <dwd_id: String>,
+        "requestTime": <requestTime: number>,
+        "class": <class: number>,
+        "timestamp": <timestamp: number>,
+        "id": <id: number>,
+        "idstr": <idstr: String>,
+        "statusmessage": <statusmessage: String>,
+        "author": 
+          {
+            "id": <id: number>
+            "name": <name: String>
+            "location_home": <location_home: String>
+          },
+        "location_actual":
+          {
+            "type": "Point",
+            "coordinates": [<coordinate: number>, <coordinate: number>]
           }
       },
       ...
