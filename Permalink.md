@@ -37,6 +37,7 @@ GET /map?base=streets&wtype=warnings&mapZoom=7.7&mapCenter=[9.75,51.61]&aoi=[[10
 ```   
 
 **Example Response:** HTTP 200 (text/html)    
+Screenshot of representation in browser:    
 [[images/GET_map.jpg]]
 
 ---
@@ -62,6 +63,7 @@ GET /animation?base=satellite&wtype=radar&mapZoom=5&mapCenter=[10.5,51.2]&radPro
 ``` 
 
 **Example Response:** HTTP 200 (text/html)    
+Screenshot of representation in browser:    
 [[images/GET_animation.jpg]]
 
 ---
@@ -78,6 +80,7 @@ GET /config
 ``` 
 
 **Example Response:** HTTP 200 (text/html)    
+Screenshot of representation in browser:    
 [[images/GET_config.jpg]]
 
 ---
@@ -94,4 +97,5 @@ GET /help
 ``` 
 
 **Example Response:** HTTP 200 (text/html)    
+Screenshot of representation in browser:    
 [[images/GET_help.jpg]]
