@@ -1,8 +1,6 @@
 # 0 Preface  
 Version 1
 
-TODO: types timestamp 1, timestamp 2
-
 TODO: Beschreibung, wann DWD und wann DB angefragt wird
 
 This is the API documentation for our TwittStorm - dynamic weather data system.  
@@ -525,7 +523,7 @@ This endpoint returns past weather information, either
 [past severe weather warnings (see 4.1)](https://github.com/PaulaScharf/TwittStorm/wiki/API#41-get-previousweatherwarnings)  
 or 
 [past precipitation radar data (see 4.2)](https://github.com/PaulaScharf/TwittStorm/wiki/API#42-get-previousweatherrainradar).    
-In addition, in both cases corresponding tweets are returned, too.
+In addition, in both cases corresponding tweets are returned, too.    
 This endpoint returns weather data for up to 10 old timestamps.    
 
 <b>TODO:</b> formulieren, dass nicht direkt vom DWD, sondern aus DB?    
@@ -545,9 +543,6 @@ GET /api/v1/previousWeather/warnings/{currentTimestamp}
 *On success*:  
 ```
 HTTP 1.1 200 OK
-
-TODO: timestamp1, 2, .. String oder number ?????????????
-
 {
   "type": "SevereWeatherWarnings",
   <timestamp 1: number>:
