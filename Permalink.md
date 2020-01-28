@@ -66,7 +66,7 @@ GET /animation?base=satellite&wtype=radar&mapZoom=5&mapCenter=[10.5,51.2]&radPro
 
 **Example Response:** HTTP 200 (text/html)    
 Screenshot of representation in browser:    
-[[images/animation.jpg]]
+[[images/animation.png]]
 
 ---
 # 3 Configuration [/config]
