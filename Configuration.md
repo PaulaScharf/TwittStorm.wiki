@@ -107,7 +107,7 @@ Although this attribute is a user specific key and therefore exists in `.env`, i
 #### Example (not real key)
 ```yaml
 mapbox_access_key: >-
-      pk.eyJ1Ijoib3VhZ2Fkb3Vnb3UiLCJhIjoiX2pvZTNodGRzMnY4cTNxbmx2eXF6czExcCJ9.pqbCaR8fTaR9q1dipdthAA
+      zk.eiJ1Ijoib3VhZ2Fkb3Vnb3UiLCJhIjoiX2pvZTNodGRzMnY4cTNxbmx2eXF6czExcCJ9.pqbCaR8fTaR9q1dipdthAA
 ```
   
 ##
@@ -138,5 +138,5 @@ On which side(s) the keys are used:
 | timestamp_last_warnings_request | x |  |
 | max_age_tweets | x |  |
 | demo | x |  |
-| keys | x | x |
+| mapbox_access_key |  | x |
 | dwd | x |  |
