@@ -65,6 +65,7 @@ Rate at which new weather events are requested from the server as milliseconds.
 refresh_rate: 300000
 ```
     
+##
 ### `timestamp_last_warnings_request`  
 Timestamp of the last request for new severe weather warnings from the DWD.
   
@@ -73,6 +74,7 @@ Timestamp of the last request for new severe weather warnings from the DWD.
 timestamp_last_warnings_request: 1537514469040
 ```
     
+##
 ### `max_age_tweets`  
 How far back tweets are being searched from now in minutes. Maximum and default is one week back. The default is used if the value is `null`.
   
@@ -81,6 +83,7 @@ How far back tweets are being searched from now in minutes. Maximum and default 
 max_age_tweets: null
 ```
     
+##
 ### `demo`  
 Configuration for the demo data.  
 Must contain:
@@ -96,9 +99,9 @@ demo:
   location: ../demo/
 ```
     
+##
 ### `mapbox_access_key`  
-Access token for Mapbox GL JS.
-  
+Access token for Mapbox GL JS.    
 Although this attribute is a user specific key and therefore exists in `.env`, it is also included in `config.yaml` for forwarding it to the client-side. It should be set by the normal user only in `.env`.
  
 #### Example (not real key)
@@ -107,12 +110,12 @@ mapbox_access_key: >-
       pk.eyJ1Ijoib3VhZ2Fkb3Vnb3UiLCJhIjoiX2pvZTNodGRzMnY4cTNxbmx2eXF6czExcCJ9.pqbCaR8fTaR9q1dipdthAA
 ```
   
+##
 ### `dwd`  
 URLs from which weather information is requested.    
 Must contain:
 * `warnings` - URL for retrieving severe weather warnings
 * `radar` - URL for retrieving rain radar images
-
   
 #### Example
 ```yaml
