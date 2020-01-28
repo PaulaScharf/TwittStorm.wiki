@@ -525,8 +525,8 @@ This endpoint returns past weather information, either
 [past severe weather warnings (see 4.1)](https://github.com/PaulaScharf/TwittStorm/wiki/API#41-get-previousweatherwarnings)  
 or 
 [past precipitation radar data (see 4.2)](https://github.com/PaulaScharf/TwittStorm/wiki/API#42-get-previousweatherrainradar).    
-It will retrieve weather data for up to 10 old timestamps.    
-In both cases (warnings and radar data) corresponding tweets are returned, too.
+In addition, in both cases corresponding tweets are returned, too.
+This endpoint returns weather data for up to 10 old timestamps.    
 
 <b>TODO:</b> formulieren, dass nicht direkt vom DWD, sondern aus DB?    
 
