@@ -44,7 +44,7 @@ mongodb:
 ### `map`  
 Default configuration for the map. Will be overwritten by parameters in the URL if present.  
 Must contain:
-* `center` - coordinates to the center of the map (first longitude than latitude)
+* `center` - coordinates to the center of the map (first longitude, second latitude)
 * `zoom` - level of zoom
   
 #### Example
