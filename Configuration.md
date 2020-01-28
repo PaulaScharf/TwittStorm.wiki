@@ -1,4 +1,7 @@
 # Configuration Reference
+
+TODO: Aufteilen in .env und config.yaml    
+
 Below is a reference of all keys available in the `config.yaml`.  
 
 ### `mongodb`  
