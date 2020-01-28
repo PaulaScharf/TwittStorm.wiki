@@ -134,7 +134,7 @@ On which side(s) the keys in `config.yaml` are used:
 | ------------- | :-------------: | :-----: |
 | mongodb | x |  |
 | map |   | x |
-| refresh_rate |   | x |
+| refresh_rate | x | x |
 | timestamp_last_warnings_request | x |  |
 | max_age_tweets | x |  |
 | demo | x |  |
