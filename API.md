@@ -666,7 +666,7 @@ TODO: timestamp1, 2, .. String oder number ?????????????
       {
         "_id": "5e2de65819514c001222447a",
         "type": "unwetter",
-        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580062380000.ae18eb92-70f6-42df-8bc6-dfdba2034f85.DEU",
+        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580179920000.5cc42ef7-6a14-43a7-93b5-828d6b4a9ef5.DEU",
         "timestamps": [1580066394232],
         "geometry":
           [
@@ -677,10 +677,10 @@ TODO: timestamp1, 2, .. String oder number ?????????????
           ],
         "properties":
           {
-            "event": "GLÄTTE",
-            "ec_ii": "84",
+            "event": "LEICHTER SCHNEEFALL",
+            "ec_ii": "70",
             "certainty": "Likely",
-            "description": "Es muss mit Glätte durch verbreitet überfrierende Nässe gerechnet werden.",
+            "description": "Es tritt im Warnzeitraum oberhalb 600 m leichter Schneefall mit Mengen zwischen 2 cm und 6 cm auf. Die Schneefallgrenze fällt auf 400 Meter. Verbreitet wird es glatt.",
             "instruction": null,
             "sent": 1580062380000,
             "onset": 1580062380000,
