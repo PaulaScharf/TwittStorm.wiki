@@ -58,7 +58,7 @@ map:
   
 ##
 ### `refresh_rate`  
-Rate at which new weather events are requested from the server as milliseconds.
+Rate at which new weather and tweet events are requested from server as milliseconds.
   
 #### Example
 ```yaml
@@ -85,7 +85,7 @@ max_age_tweets: null
     
 ##
 ### `demo`  
-Configuration for the demo data.  
+Configuration for the demo szenario data.  
 Must contain:
 * `timestamp_start` - beginning of the demo data as a timestamp in Epoch milliseconds
 * `timestamp_end` - end of the demo data as a timestamp in Epoch milliseconds
