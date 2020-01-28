@@ -11,7 +11,7 @@ This documentation consists of our three main data parts' endpoints plus the ani
 [1. Severe weather warning events from the DWD](https://github.com/PaulaScharf/TwittStorm/wiki/API#1-severe-weather-warnings-dwd)  
 [2. Precipitation radar data from the DWD](https://github.com/PaulaScharf/TwittStorm/wiki/API#2-precipitation-radar-dwd)  
 [3. Social media data from Twitter](https://github.com/PaulaScharf/TwittStorm/wiki/API#3-tweets)  
-[4. Animation](https://github.com/PaulaScharf/TwittStorm/wiki/API#4-animation)  
+[4. Animation](https://github.com/PaulaScharf/TwittStorm/wiki/API#4-animation-of-last-timesteps)  
 [5. Configuration](https://github.com/PaulaScharf/TwittStorm/wiki/API#5-config)  
 
 ### Base URL  
