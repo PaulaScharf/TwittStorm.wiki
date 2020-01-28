@@ -39,8 +39,8 @@ mongodb:
   db_name: itemdb
   collection_name: item
 ```
----
-  
+
+##  
 ### `map`  
 Default configuration for the map. Will be overwritten by parameters in the URL if present.  
 Must contain:
@@ -56,6 +56,7 @@ map:
   zoom: 5
 ```
   
+##
 ### `refresh_rate`  
 Rate at which new weather events are requested from the server as milliseconds.
   
