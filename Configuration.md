@@ -67,7 +67,7 @@ refresh_rate: 300000
     
 ##
 ### `timestamp_last_warnings_request`  
-Timestamp of the last request for new severe weather warnings from the DWD.
+Timestamp (in Epoch milliseconds) of the last request for new severe weather warnings from the DWD.
   
 #### Example
 ```yaml
