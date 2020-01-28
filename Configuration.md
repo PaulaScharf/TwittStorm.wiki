@@ -9,6 +9,13 @@ This reference consists of our two configurable files:
 ---
 
 # 1 .env
+This file is used for configuring the API keys. As the app uses Mapbox GL JS and Twitter API the following five variables are required for using the app.    
+TWITTER_CONSUMER_KEY
+TWITTER_CONSUMER_SECRET
+TWITTER_ACCESS_TOKEN_KEY
+TWITTER_ACCESS_TOKEN_SECRET    
+MAPBOX_ACCESS_KEY
+To start the app, each key's value has to be set to the users own API key. See [How to get and use your own API-keys](https://github.com/PaulaScharf/TwittStorm/tree/master#how-to-get-and-use-your-own-api-keys) for information about how to create your API keys.
 
 # 2 config.yaml
 
@@ -94,14 +101,11 @@ demo:
 ### `keys`  
 User keys for third party libraries.    
 Must contain:
-* `twitter` - keys for twitter authentication
-   * `consumer_key`
-   * `consumer_secret`
-   * `access_token_key`
-   * `access_token_secret`
 * `mapbox` - keys for mapbox
    * `access_key`
   
+The Twitter keys are not found in config.yaml because they are included in .env and not needed on the client-side. 
+
 #### Example (not real keys)
 ```yaml
 keys:
