@@ -586,6 +586,28 @@ TODO: timestamp1, 2, .. String oder number ?????????????
           }
       },
       ...
+      {
+        "type": "tweet",
+        "_id": <_id: String>,
+        "dwd_id": <dwd_id: String>,
+        "requestTime": <requestTime: number>,
+        "timestamp": <timestamp: number>,
+        "id": <id: number>,
+        "idstr": <idstr: String>,
+        "statusmessage": <statusmessage: String>,
+        "author": 
+          {
+            "id": <id: number>
+            "name": <name: String>
+            "location_home": <location_home: String>
+          },
+        "location_actual":
+          {
+            "type": "Point",
+            "coordinates": [<coordinate: number>, <coordinate: number>]
+          }
+      },
+      ...
     ],
   <timestamp 2: number>:
     [
@@ -618,6 +640,28 @@ TODO: timestamp1, 2, .. String oder number ?????????????
             "effective": <effective: number>,
             "expires": <expires: number>,
             "class": <class: number>
+          }
+      },
+      ...
+      {
+        "type": "tweet",
+        "_id": <_id: String>,
+        "dwd_id": <dwd_id: String>,
+        "requestTime": <requestTime: number>,
+        "timestamp": <timestamp: number>,
+        "id": <id: number>,
+        "idstr": <idstr: String>,
+        "statusmessage": <statusmessage: String>,
+        "author": 
+          {
+            "id": <id: number>
+            "name": <name: String>
+            "location_home": <location_home: String>
+          },
+        "location_actual":
+          {
+            "type": "Point",
+            "coordinates": [<coordinate: number>, <coordinate: number>]
           }
       },
       ...
@@ -688,7 +732,32 @@ TODO: timestamp1, 2, .. String oder number ?????????????
             "expires": 1580108400000,
             "class": "1580066394232"
           }
+      },
+
+
+      {
+        "type": "tweet",
+        "_id": <_id: String>,
+        "dwd_id": <dwd_id: String>,
+        "requestTime": <requestTime: number>,
+        "timestamp": <timestamp: number>,
+        "id": <id: number>,
+        "idstr": <idstr: String>,
+        "statusmessage": <statusmessage: String>,
+        "author": 
+          {
+            "id": <id: number>
+            "name": <name: String>
+            "location_home": <location_home: String>
+          },
+        "location_actual":
+          {
+            "type": "Point",
+            "coordinates": [<coordinate: number>, <coordinate: number>]
+          }
       }
+
+
     ],
   "1580066694689":
     [
@@ -696,7 +765,7 @@ TODO: timestamp1, 2, .. String oder number ?????????????
         "_id": "5e2de65819514c001222447a",
         "type": "unwetter",
         "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580062380000.ae18eb92-70f6-42df-8bc6-dfdba2034f85.DEU",
-        "timestamps": [1580066394232],
+        "timestamps": [1580066694689],
         "geometry":
           [
             {
