@@ -99,19 +99,14 @@ demo:
 ```
     
 ---
-### `keys`  
-User keys for third party libraries.    
-Must contain:
-* `mapbox_access_key:` - key for Mapbox GL JS
+### `mapbox_access_key`  
+Access token for Mapbox GL JS.
   
-This attribute exists in `config.yaml` but should be set by the noprmal user only in `.env`.
-The Twitter keys are not found in `config.yaml` because they are included in `.env` and not needed on the client-side. 
-
-#### Example (not real keys)
+Although this attribute is a user specific key and therefore exists in `.env`, it is also included in `config.yaml` for forwarding it to the client-side. It should be set by the normal user only in `.env`.
+ 
+#### Example (not real key)
 ```yaml
-keys:
-  mapbox:
-    access_key: >-
+mapbox_access_key: >-
       pk.eyJ1Ijoib3VhZ2Fkb3Vnb3UiLCJhIjoiX2pvZTNodGRzMnY4cTNxbmx2eXF6czExcCJ9.pqbCaR8fTaR9q1dipdthAA
 ```
   
