@@ -40,6 +40,9 @@ GET /map?base=streets&mapZoom=5&mapCenter=[10.5, 51.2]&wtype=warnings
 **Example Response:** HTTP 200 (text/html)
 ``` 
 Screenshot einfügen, da HTML-Code hier keinen Mehrwert bietet
+
+Test:
+[[images/test.jpg]]
 ``` 
 
 ---
