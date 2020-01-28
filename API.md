@@ -547,7 +547,6 @@ GET /api/v1/previousWeather/warnings/{currentTimestamp}
 ```
 HTTP 1.1 200 OK
 
-TODO: TWEETS fehlen noch
 TODO: timestamp1, 2, .. String oder number ?????????????
 
 {
@@ -591,6 +590,7 @@ TODO: timestamp1, 2, .. String oder number ?????????????
         "_id": <_id: String>,
         "dwd_id": <dwd_id: String>,
         "requestTime": <requestTime: number>,
+        "class": <class: number>,
         "timestamp": <timestamp: number>,
         "id": <id: number>,
         "idstr": <idstr: String>,
@@ -648,6 +648,7 @@ TODO: timestamp1, 2, .. String oder number ?????????????
         "_id": <_id: String>,
         "dwd_id": <dwd_id: String>,
         "requestTime": <requestTime: number>,
+        "class": <class: number>,
         "timestamp": <timestamp: number>,
         "id": <id: number>,
         "idstr": <idstr: String>,
@@ -699,8 +700,6 @@ GET /api/v1/previousWeather/warnings/1580066004235
 ```  
 HTTP 1.1 200 OK
 
-TODO: TWEETS fehlen noch
-
 TODO: timestamp1, 2, .. String oder number ?????????????
 
 {
@@ -710,7 +709,7 @@ TODO: timestamp1, 2, .. String oder number ?????????????
       {
         "_id": "5e2de65819514c001222447a",
         "type": "unwetter",
-        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580179920000.5cc42ef7-6a14-43a7-93b5-828d6b4a9ef5.DEU",
+        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580062380000.5cc42ef7-6a14-43a7-93b5-828d6b4a9ef5.DEU",
         "timestamps": [1580066394232],
         "geometry":
           [
@@ -733,31 +732,28 @@ TODO: timestamp1, 2, .. String oder number ?????????????
             "class": "1580066394232"
           }
       },
-
-
       {
         "type": "tweet",
-        "_id": <_id: String>,
-        "dwd_id": <dwd_id: String>,
-        "requestTime": <requestTime: number>,
-        "timestamp": <timestamp: number>,
-        "id": <id: number>,
-        "idstr": <idstr: String>,
-        "statusmessage": <statusmessage: String>,
+        "_id": "5e30661010c03c00128eddd3",
+        "dwd_id": "2.49.0.1.276.0.DWD.PVW.1580062380000.5cc42ef7-6a14-43a7-93b5-828d6b4a9ef5.DEU",
+        "requestTime": 1580065969000,
+        "class": "1580066394232",
+        "timestamp": 1580063661000,
+        "id": 1222136416819392500,
+        "idstr": "1222136416819392512",
+        "statusmessage": "Current #weather in #Walkes, snow with a #temperature of 4 degrees celsius. Keep track of the weather in Walkes -&gt; https://t.co/lwivUdIJx9",
         "author": 
           {
-            "id": <id: number>
-            "name": <name: String>
-            "location_home": <location_home: String>
+            "id": 1124226109464293400
+            "name": "Bowvie Weather"
+            "location_home": ""
           },
         "location_actual":
           {
             "type": "Point",
-            "coordinates": [<coordinate: number>, <coordinate: number>]
+            "coordinates": [9.95, 50.63]
           }
       }
-
-
     ],
   "1580066694689":
     [
