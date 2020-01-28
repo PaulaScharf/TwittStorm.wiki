@@ -10,9 +10,9 @@ This documentation consists of our four main pages:
 
 ### Base URL  
 
-The Base URL of the App is [http://localhost:3000](http://localhost:3000).
+The base URL of the app is [http://localhost:3000](http://localhost:3000).
 All other URLs in this document depend on this root URL and need to be added to the end of this base URL.<br>
-The sequence of the possible parameters appended might differ.
+The sequence of the possible parameters appended might differ. Not all parameters are used at all times. Without any parameters appended, each of those four permalinks will give a valid response as well.
 
 ---
 # 1 Map [/map]
