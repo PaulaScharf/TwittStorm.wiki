@@ -86,8 +86,8 @@ max_age_tweets: null
 ### `demo`  
 Configuration for the demo data.  
 Must contain:
-* `timestamp_start` - beginning of the demo data as an epoch timestamp
-* `timestamp_end` - end of the demo data as an epoch timestamp
+* `timestamp_start` - beginning of the demo data as a timestamp in Epoch milliseconds
+* `timestamp_end` - end of the demo data as a timestamp in Epoch milliseconds
 * `location` - location of the demo data relative to the location of the repository
   
 #### Example
@@ -105,16 +105,11 @@ Must contain:
 * `mapbox` - keys for mapbox
    * `access_key`
   
-The Twitter keys are not found in config.yaml because they are included in .env and not needed on the client-side. 
+The Twitter keys are not found in `config.yaml` because they are included in `.env` and not needed on the client-side. 
 
 #### Example (not real keys)
 ```yaml
 keys:
-  twitter:
-    consumer_key: 6Fj10fMp8EMNJPA5DzdE1RASa
-    consumer_secret: NEWEkcmMyAKHCDUMTnzOCQkAX898lLpZYk13DtFVFFW1HncEBa
-    access_token_key: 1219561525809164322-0OOX3rRj84BsXedBhscV4d7gEOIAak
-    access_token_secret: QEhuKDgcqWo9X8VgG34LvWo4J1Hxp2hV8dDWoiZb1nw3t
   mapbox:
     access_key: >-
       pk.eyJ1Ijoib3VhZ2Fkb3Vnb3UiLCJhIjoiX2pvZTNodGRzMnY4cTNxbmx2eXF6czExcCJ9.pqbCaR8fTaR9q1dipdthAA
