@@ -198,7 +198,7 @@ HTTP 1.1 200 OK
 {
   "type": "rainRadar",
   "radarProduct": <radarProduct: String>,
-  "date": <date: ???????????????????????>,
+  "date": <date: String>,
   "timestamp": <timestamp: number>,
   "timestampOfRequest": <timestampOfRequest: number>,
   "timestampOfAvailability": <timestampOfAvailability: number>,
@@ -750,7 +750,7 @@ TODO: TWEETS fehlen noch
         "_id": <_id: String>,
         "type": "rainRadar",
         "radarProduct": <radarProduct: String>,
-        "date": <date: ?????????????????????????????>,
+        "date": <date: String>,
         "timestamp": <timestamp: number>,
         "geometry":
           {
@@ -792,7 +792,7 @@ TODO: TWEETS fehlen noch
         "_id": <_id: String>,
         "type": "rainRadar",
         "radarProduct": <radarProduct: String>,
-        "date": <date: ??????????????????>,
+        "date": <date: String>,
         "timestamp": <timestamp: number>,
         "geometry":
           {
