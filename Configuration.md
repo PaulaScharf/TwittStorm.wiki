@@ -130,13 +130,13 @@ dwd:
 ## Server or Client side?
 On which side(s) the keys in `config.yaml` are used:  
 
-| **key**        | **server side**           | **client side**  |
-| ------------- | :-------------: | :-----: |
-| mongodb | x |  |
-| map |   | x |
-| refresh_rate | x | x |
-| timestamp_last_warnings_request | x |  |
-| max_age_tweets | x |  |
-| demo | x |  |
-| mapbox_access_key |  | x |
-| dwd | x |  |
+| **key**        | **server side**           | **client side**  | **required?**
+| ------------- | :-------------: | :-----: | :-----: |
+| mongodb | x |  | yes |
+| map |   | x | yes |
+| refresh_rate | x | x | yes |
+| timestamp_last_warnings_request | x |  | yes |
+| max_age_tweets | x |  | yes |
+| demo | x |  | yes |
+| mapbox_access_key |  | x | yes |
+| dwd | x |  | yes |
