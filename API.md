@@ -173,7 +173,7 @@ HTTP 1.1 200 OK
 This endpoint returns precipitation radar data from the server in JSON format containing GeoJSON collection of classified polygons. The data is classified using the precipitation definition from the DWD: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906. If the database of the server already contains radar data it will be returned. Otherwise new data will be requested from the dwd.  
   
 _Special case: Demo Data_  
-If the given timestamp corresponds to the timestamp of the demodata, the dwd will not be requested, but instead the local demo warnings will be requested.  
+If the given timestamp corresponds to the timestamp of the demodata, the dwd will not be requested, but instead the local demo radar data will be requested.  
 
 
 **Status**: specified / implemented  
