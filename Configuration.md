@@ -22,8 +22,7 @@ To start the app, each key's value has to be set to the users own API key. See [
 # 2 `config.yaml`
 
 Below is a reference of all keys available in the `config.yaml`.  
-  
-##  
+
 ## Server or Client side?
 On which side(s) the keys in `config.yaml` are used:  
 
