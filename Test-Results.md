@@ -1,4 +1,4 @@
-# Testing with Jmeter
+# Testing with JMeter
 ## Device Specification
 * screen resolution: 1920x1080
 * Download speed: 95'000 kbit/s
