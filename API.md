@@ -19,9 +19,9 @@ All other URLs in this document depend on this root URL and need to be added to 
 
 ## 1.1 GET severe weather warnings
 
-This endpoint returns severe weather warning data (rain, snowfall, thunderstorm and black ice events) from the server on local authority level in JSON format. If the server has already stored relevant warnings in its database they will be returned. Otherwise new warnings will be requested from the dwd.  
+This endpoint returns severe weather warning data (rain, snowfall, thunderstorm and black ice events) from the server on local authority level in JSON format. If the server has already stored relevant warnings in its database they will be returned. Otherwise new warnings will be requested from the DWD.  
 _Special case: Demo Data_  
-If the given timestamp corresponds to the timestamp of the demodata, the dwd will not be requested, but instead the local demo warnings will be requested.  
+If the given timestamp corresponds to the timestamp of the demodata, the DWD will not be requested, but instead the local demo warnings will be requested.  
 
 **Status**: specified / implemented  
 
@@ -170,10 +170,11 @@ HTTP 1.1 200 OK
 
 ## 2.1 GET precipitation data
 
-This endpoint returns precipitation radar data from the server in JSON format containing GeoJSON collection of classified polygons. The data is classified using the precipitation definition from the DWD: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906. If the database of the server already contains radar data it will be returned. Otherwise new data will be requested from the dwd.  
+This endpoint returns precipitation radar data from the server in JSON format containing GeoJSON collection of classified polygons. The data is classified using the precipitation definition from the DWD: https://www.dwd.de/DE/service/lexikon/Functions/glossar.html?lv2=101812&lv3=101906.    
+If the database of the server already contains radar data it will be returned. Otherwise new data will be requested from the DWD.  
   
 _Special case: Demo Data_  
-If the given timestamp corresponds to the timestamp of the demodata, the dwd will not be requested, but instead the local demo radar data will be requested.  
+If the given timestamp corresponds to the timestamp of the demodata, the DWD will not be requested, but instead the local demo radar data will be requested.  
 
 
 **Status**: specified / implemented  
