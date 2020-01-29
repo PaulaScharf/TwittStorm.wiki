@@ -4,3 +4,4 @@ Welcome to the TwittStorm Wiki!
 - [[Documentation for the API|API]]
 - [[Documentation for the Configuration|Configuration]]
 - [[Documentation for the Permalink|Permalink]]
+- [[Documentation of our Test Results|Test Results]]
