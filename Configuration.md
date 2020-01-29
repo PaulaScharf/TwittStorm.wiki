@@ -22,7 +22,24 @@ To start the app, each key's value has to be set to the users own API key. See [
 # 2 `config.yaml`
 
 Below is a reference of all keys available in the `config.yaml`.  
+  
+##  
+## Server or Client side?
+On which side(s) the keys in `config.yaml` are used:  
 
+| **key**        | **server side**           | **client side**  | **required?**
+| ------------- | :-------------: | :-----: | :-----: |
+| mongodb | x |  | yes |
+| map |   | x | yes |
+| refresh_rate | x | x | yes |
+| timestamp_last_warnings_request | x |  | yes |
+| max_age_tweets | x |  | yes |
+| demo | x |  | yes |
+| mapbox_access_key |  | x | yes |
+| dwd | x |  | yes |
+
+
+##  
 ### `mongodb`  
 Configuration for the mongodb.  
 Must contain:
@@ -124,19 +141,3 @@ dwd:
     https://maps.dwd.de/geoserver/dwd/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=dwd%3AWarnungen_Gemeinden_vereinigt&maxFeatures=200&outputFormat=application%2Fjson
   radar: 'ftp://ftp-cdc.dwd.de/weather/radar/radolan/'
 ```
-  
----
-
-## Server or Client side?
-On which side(s) the keys in `config.yaml` are used:  
-
-| **key**        | **server side**           | **client side**  | **required?**
-| ------------- | :-------------: | :-----: | :-----: |
-| mongodb | x |  | yes |
-| map |   | x | yes |
-| refresh_rate | x | x | yes |
-| timestamp_last_warnings_request | x |  | yes |
-| max_age_tweets | x |  | yes |
-| demo | x |  | yes |
-| mapbox_access_key |  | x | yes |
-| dwd | x |  | yes |
