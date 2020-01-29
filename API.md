@@ -1,7 +1,5 @@
 # 0 Preface  
-Version 1
-
-**TODO:** Beschreibung, wann DWD und wann DB angefragt wird    
+Version 1 
 
 This is the API documentation for our TwittStorm - dynamic weather data system.  
 This documentation consists of our three main data parts' endpoints plus the animation and the configuration endpoint:  
@@ -523,9 +521,7 @@ This endpoint returns past weather information, either
 or 
 [past precipitation radar data (see 4.2)](https://github.com/PaulaScharf/TwittStorm/wiki/API#42-get-previousweatherrainradar).    
 In addition, in both cases corresponding tweets are returned, too.    
-This endpoint returns weather data for up to 10 old timestamps.    
-
-<b>TODO:</b> formulieren, dass nicht direkt vom DWD, sondern aus DB?    
+This endpoint returns weather data that the server has stored in its database for up to 10 old timestamps.       
 
 ## 4.1 GET previousWeather/warnings
 
