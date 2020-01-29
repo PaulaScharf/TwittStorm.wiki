@@ -6,6 +6,7 @@
 
 ### API
   
+Date of test run: 29.01.2020  
 
 | label | Anzahl der Proben | Durchschnitt (ms) | Min (ms) | Max (ms) | Std. Dev. (ms) | % Fehler | Durchsatz | Kb/s | sent Kb/s | Durchschnittliche Bytes | 
 | ------------- | ------------- | ----- | -----| --- | -- | -- | -- | -- | -- | -- |
@@ -17,7 +18,8 @@ Gesamt	|15	|410	|3	|1378	|414.091691402869	|0.0	|4.144791378833932	|506.82676283
 
 ### Client
   
-
+Date of test run: 29.01.2020  
+  
 | label | Anzahl der Proben | Durchschnitt (ms) | Min (ms) | Max (ms) | Std. Dev. (ms) | % Fehler | Durchsatz | Kb/s | sent Kb/s | Durchschnittliche Bytes | 
 | ------------- | ------------- | ----- | -----| --- | -- | -- | -- | -- | -- | -- |
 load main page and draw aoi	|5	|5309	|4337	|6292	|620.9281439909144	|0.0	|0.10772611711983453	|1.5733904371525833	|0.0	|14956.0|
