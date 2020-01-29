@@ -528,7 +528,7 @@ This endpoint returns past weather information, either
 or 
 [past precipitation radar data (see 4.2)](https://github.com/PaulaScharf/TwittStorm/wiki/API#42-get-previousweatherrainradar).    
 In addition, in both cases corresponding tweets are returned, too.    
-This endpoint returns weather data that the server has stored in its database for up to 10 old timestamps.       
+This endpoint returns weather data and tweets that the server has stored in its database for up to 10 old timestamps.       
 
 ## 4.1 GET previousWeather/warnings
 
