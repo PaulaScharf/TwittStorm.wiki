@@ -28,7 +28,7 @@ GET /map?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={wtype}&radPr
     + `mapCenter` - center coordinates of map in format [long, lat]
     + `wtype` - type of weather to display {"radar", "warnings"}
     + `radProd` - radar product {ry,rw,sf}, rw by default, just useful if wtype="radar"
-    + `timestamp` - exact time for which the data should be displayed (a number in Epoch milliseconds)
+    + `timestamp` - time for which the data should be displayed (a number in Epoch milliseconds)
     + `aoi` - coordinates of polygon that represents the Area Of Interest for tweet-search in format [[long,lat],[long,lat],[long,lat],...] - consider that the permissible length of the URL must not be exceeded
 
 **Example Request:**
@@ -55,7 +55,7 @@ GET /animation?base={base}&mapZoom={mapZoom}&mapCenter={mapCenter}&wtype={wtype}
     + `mapCenter` - center coordinates of map in format [long, lat]
     + `wtype` - type of weather to display {"radar", "warnings"}
     + `radProd` - radar product {ry,rw,sf}, rw by default, just useful if wtype="radar"
-    + `timestamp` - exact time for which the data should be displayed (a number in Epoch milliseconds)
+    + `timestamp` - time for which the data should be displayed (a number in Epoch milliseconds)
 
 
 **Example Request:**
