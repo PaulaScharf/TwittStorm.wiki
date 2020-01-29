@@ -342,7 +342,7 @@ POST /api/v1/twitter/tweets
 | geometry | Object | This Object contains the coordinates part of a GeoJSON-Polygon. Only tweets in the given polygon will be returned. | yes |
 | searchWords | Array of Strings      |   Each String contains a searchword or -phrase for the request to twitter. The request will only return tweets that contain at least one of the given searchstrings.  | yes |
 | dwd_id | String | All found tweets will be referenced to the weather event they belong to, with this ID. | yes |
-| currentTimestamp | number      |    The time in Epoch milliseconds for the request. If there are already tweets in the database, within 5 minutes of the given timestamp, they will be returned. Otherwise new tweets will be requested from twitter. | yes |
+| currentTimestamp | number      |    The time in Epoch milliseconds for the request. If there are already tweets in the database, within the refresh rate (default: 5 minutes) of the given timestamp, they will be returned. Otherwise new tweets will be requested from twitter. | yes |
 
 
 **Response**:   
